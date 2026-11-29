@@ -206,25 +206,32 @@
     {
       "ancora": "eco",
       "produto": "CaraCore Eco",
-      "versao": "Previsão de chegada até 01/12/2026",
-      "rotuloVersao": "Previsão de chegada até 01/12/2026 · vitrine online",
-      "estagio": "desenvolvimento",
+      "versao": "v1.0.0",
+      "rotuloVersao": "v1.0.0 · Android 7.0+ (API 24) · APK assinado",
+      "estagio": "disponivel",
       "categoria": "satelite",
       "plataformas": ["android"],
       "loja": "https://eco.caracore.com.br",
       "wiki": "https://wiki.caracore.com.br/projeto-eco.html",
       "downloads": [
         {
-          "rotulo": "Quero ser avisado",
+          "rotulo": "APK (Android)",
           "plataforma": "android",
           "principal": true,
-          "url": "https://eco.caracore.com.br",
-          "sha256": null
+          "url": "eco/caracore-eco-1.0.0.apk",
+          "sha256": "a81589fe94c51f16f8c681bd84fb09cf0943d30a731ae3af65f402471183e650"
         }
       ],
-      "sha256": [],
+      "sha256": [
+        {
+          "rotulo": "SHA-256 (caracore-eco-1.0.0.apk)",
+          "valor": "a81589fe94c51f16f8c681bd84fb09cf0943d30a731ae3af65f402471183e650"
+        }
+      ],
       "avisos": [
-        "Em desenvolvimento: sem APK nesta central e sem link de download antes da publicação.",
+        "Publicado em 29/11/2026: pacote assinado com a chave da casa. A impressão do certificado está em eco/CERT-FINGERPRINT.txt.",
+        "O aviso de atualização dentro do app ainda está desarmado nesta build: a versão nova continua saindo aqui, na central.",
+        "Instalar fora da Play Store exige autorizar fontes desconhecidas no aparelho. Não desative SmartScreen, Defender ou antivírus.",
         "Gratuito e de código aberto (MIT). A vitrine está em eco.caracore.com.br."
       ]
     },

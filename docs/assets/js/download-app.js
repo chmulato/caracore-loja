@@ -58,8 +58,8 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 'produtos-verticais',
       eyebrow: 'Produtos verticais',
       title: 'Ferramentas de nicho',
-      description: 'Estação de tratamento e bioinsumos, com loja própria.',
-      cards: ['ete', 'bioreator40']
+      description: 'Estação de tratamento, bioinsumos e ocupação de mesas, cada um com sua loja ou pacote próprio.',
+      cards: ['ete', 'bioreator40', 'eco']
     },
     {
       id: 'educacao',
@@ -80,7 +80,7 @@ document.addEventListener('DOMContentLoaded', () => {
       eyebrow: 'Em breve',
       title: 'Sem arquivo publicado',
       description: 'Itens em desenvolvimento. Nenhum botão de download, só o aviso de lançamento.',
-      cards: ['cso-transportes', 'eco', 'helianto']
+      cards: ['cso-transportes', 'helianto']
     }
   ];
 
