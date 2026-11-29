@@ -499,7 +499,7 @@
       "ancora": "rebeldia",
       "produto": "A Rebeldia da Mecatrônica",
       "versao": "Livro publicado",
-      "rotuloVersao": "Livro publicado · leitura online",
+      "rotuloVersao": "Livro publicado · leitura online e PDF",
       "estagio": "disponivel",
       "categoria": "educacao",
       "plataformas": ["web"],
@@ -512,12 +512,25 @@
           "principal": true,
           "url": "https://eng.caracore.com.br/",
           "sha256": null
+        },
+        {
+          "rotulo": "PDF (A5, 176 páginas)",
+          "plataforma": "web",
+          "principal": false,
+          "url": "https://eng.caracore.com.br/romance_instrutivo.pdf",
+          "sha256": "6300a39c6c6bae3c673a3edf01ae267c8ced34350953fbcde7129989529f565a"
         }
       ],
-      "sha256": [],
+      "sha256": [
+        {
+          "rotulo": "SHA-256 (romance_instrutivo.pdf)",
+          "valor": "6300a39c6c6bae3c673a3edf01ae267c8ced34350953fbcde7129989529f565a"
+        }
+      ],
       "avisos": [
         "Romance instrutivo de tecnologia e sociedade: 13 capítulos e 3 apêndices.",
         "Leitura online e PDF abertos; o app Universo Rebeldia está em piloto.",
+        "O PDF tem 18.208.590 bytes e fica no site do livro, não nesta central.",
         "Produto educacional da Cara Core Informática; não consome a cota de Agent."
       ]
     },
