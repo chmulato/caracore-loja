@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CaraCore Eco | Central de Downloads</title>
+  <meta name="description" content="CaraCore Eco em desenvolvimento: previsão de chegada até 1º de dezembro de 2026. Gratuito, código aberto (MIT), para Android. Sem arquivo publicado nesta central.">
+  <link rel="canonical" href="https://download.caracore.com.br/eco/">
+  <meta property="og:title" content="CaraCore Eco | Central de Downloads">
+  <meta property="og:description" content="Em desenvolvimento — previsão de chegada até 1º de dezembro de 2026. Gratuito, código aberto (MIT), Android.">
+  <meta property="og:url" content="https://download.caracore.com.br/eco/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://download.caracore.com.br/assets/img/og-download-1200x630.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="Cara Core Informática">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Fonts & Icons -->
+  <link rel="stylesheet" href="../assets/css/fonts.css">
+  <link rel="stylesheet" href="../assets/vendor/fontawesome/css/all.min.css">
+
+  <!-- Marca (mesmos arquivos das demais páginas da central) -->
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="../assets/brand/favicon.svg">
+  <link rel="apple-touch-icon" href="../assets/brand/caracore-logo.svg">
+  <meta name="theme-color" content="#111827">
+
+  <link rel="stylesheet" href="../assets/css/portal-style.css">
+  <link rel="stylesheet" href="../assets/css/download-theme.css">
+  <link rel="stylesheet" href="../assets/css/central-theme.css">
+
+  <script>
+    /* aplica o tema salvo antes da primeira pintura (evita flash) */
+    try {
+      var savedTheme = localStorage.getItem('caracore_theme');
+      if (savedTheme === 'dark' || savedTheme === 'light') {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      }
+    } catch (err) { /* file:// com storage bloqueado: segue no claro */ }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://download.caracore.com.br/eco/#webpage",
+    "url": "https://download.caracore.com.br/eco/",
+    "name": "CaraCore Eco | Central de Downloads",
+    "description": "CaraCore Eco em desenvolvimento: previsão de chegada até 1º de dezembro de 2026. Gratuito, código aberto (MIT), para Android.",
+    "inLanguage": "pt-BR",
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://download.caracore.com.br/#website",
+      "name": "Central de Downloads — Cara Core",
+      "url": "https://download.caracore.com.br/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://caracore.com.br/#organization",
+      "name": "Cara Core Informática",
+      "url": "https://caracore.com.br/"
+    }
+  }
+  </script>
+  <link rel="stylesheet" href="../assets/vendor/tailwind.css">
+</head>
+<body class="smooth-scroll bg-gray-50">
+
+  <nav class="breadcrumb container mx-auto px-4 sm:px-6 lg:px-8 pt-3 text-sm text-gray-600" aria-label="Navegação institucional">
+    <a href="https://www.caracore.com.br/" class="hover:text-blue-700">Cara Core Informática</a>
+    <span> · </span>
+    <a href="https://www.caracore.com.br/portfolio.html" class="hover:text-blue-700" rel="noopener">Portfólio</a>
+    <span> · </span>
+    <a href="../index.html" class="hover:text-blue-700">Central de Downloads</a>
+    <span> · </span>
+    <span class="text-gray-900">CaraCore Eco</span>
+  </nav>
+
+  <!-- HEADER -->
+  <header class="portal-header bg-white shadow-sm sticky top-0 z-50">
+    <nav class="container mx-auto px-4 sm:px-6 lg:px-8" aria-label="Menu da central">
+      <div class="flex justify-between items-center h-20">
+        <a href="../index.html" class="flex items-center space-x-3">
+          <img src="../assets/brand/caracore-logo.svg" alt="Cara Core Informática" width="48" height="48" class="w-12 h-12 rounded-lg">
+          <div>
+            <p class="text-xl font-bold text-gray-900">Cara Core · Central de Downloads</p>
+            <p class="text-xs text-gray-600">Central de versões</p>
+          </div>
+        </a>
+
+        <div class="central-nav" aria-label="Seções da central">
+          <a href="../download.html#catalogo" class="central-nav-link">Produtos</a>
+          <a href="../download.html#instalar" class="central-nav-link">Como instalar</a>
+          <a href="../download.html#ajuda-integridade" class="central-nav-link">Verificar SHA-256</a>
+          <a href="../download.html#seguranca" class="central-nav-link">Segurança</a>
+          <a href="https://wa.me/5541999097797" class="cta-link text-sm font-medium transition" target="_blank" rel="noopener">Falar no WhatsApp</a>
+          <a href="../download.html#eco" class="cta-btn text-white px-6 py-2 rounded-lg font-semibold hover:shadow-lg transition text-center">Ver no catálogo</a>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <button id="theme-toggle" class="text-gray-700 px-2 py-1" aria-label="Ativar modo escuro" title="Alternar tema escuro/claro">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button id="menu-toggle" class="lg:hidden text-gray-700" aria-label="Abrir menu" aria-controls="mobile-menu" aria-expanded="false">
+            <i class="fas fa-bars text-2xl"></i>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="mobile-menu">
+        <a href="../download.html#catalogo">Produtos</a>
+        <a href="../download.html#instalar">Como instalar</a>
+        <a href="../download.html#ajuda-integridade">Verificar SHA-256</a>
+        <a href="../download.html#seguranca">Segurança</a>
+        <a href="https://wa.me/5541999097797" rel="noopener">Falar no WhatsApp</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="portal-hero central-hero green-bg text-white">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-20">
+      <div class="max-w-3xl mx-auto text-center">
+        <p class="text-sm uppercase tracking-wide text-blue-100 mb-4">Produto em desenvolvimento</p>
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+          CaraCore Eco
+        </h1>
+        <p class="text-lg md:text-xl text-blue-50 mb-4">
+          Em desenvolvimento — previsão de chegada até 1º de dezembro de 2026.
+        </p>
+        <p class="text-base text-blue-50 mb-8">
+          Acompanhamento leve da ocupação de mesas e espaços, para Android.
+          Gratuito e de código aberto (MIT). Nenhum instalador é distribuído aqui antes da publicação.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-3 justify-center">
+          <a href="https://eco.caracore.com.br" class="hero-cta-primary" target="_blank" rel="noopener">
+            <i class="fas fa-bell" aria-hidden="true"></i> Acompanhar na vitrine
+          </a>
+          <a href="../download.html#eco" class="hero-cta-secondary">
+            Ver no catálogo da central
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main id="conteudo" class="page-shell">
+
+    <section class="page-card" id="estado" aria-labelledby="estado-title">
+      <div class="catalog-section-heading">
+        <p class="catalog-eyebrow">Estado do produto</p>
+        <h2 id="estado-title">O que já existe e o que ainda não existe</h2>
+        <p>
+          A vitrine do Eco está no ar e apresenta o produto. Nesta central, o espaço do Eco está
+          reservado: quando o app for publicado, a página do catálogo e esta rota passam a receber o botão
+          de download com os arquivos oficiais.
+        </p>
+      </div>
+
+      <ul class="space-y-2 text-sm md:text-base">
+        <li><i class="fas fa-circle-info" aria-hidden="true"></i> Situação: Em desenvolvimento · previsão de chegada até 01/12/2026.</li>
+        <li><i class="fas fa-eye" aria-hidden="true"></i> Plataforma: Android. O app roda no celular da loja, sozinho, sem conta e sem serviço contratado.</li>
+        <li><i class="fas fa-book" aria-hidden="true"></i> Licença: gratuito e de código aberto (MIT).</li>
+        <li><i class="fas fa-clock" aria-hidden="true"></i> A data é previsão de chegada, não garantia de disponibilidade.</li>
+      </ul>
+    </section>
+
+    <section class="page-card" id="arquivos" aria-labelledby="arquivos-title">
+      <div class="catalog-section-heading">
+        <p class="catalog-eyebrow">Arquivos</p>
+        <h2 id="arquivos-title">Sem download antes da publicação</h2>
+        <p>
+          Não há APK publicado, portanto esta página não oferece botão de download nem aponta para
+          arquivos de soma ou certificado que ainda não existem. Na publicação, o instalador assinado
+          vem acompanhado do SHA-256 do arquivo e da marca da chave usada, divulgados na vitrine
+          do produto e no catálogo desta central.
+        </p>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn-ghost" href="https://eco.caracore.com.br" target="_blank" rel="noopener"><i class="fas fa-store" aria-hidden="true"></i> Vitrine do Eco</a>
+        <a class="btn-ghost" href="../download.html#eco"><i class="fas fa-search" aria-hidden="true"></i> Catálogo da central</a>
+        <a class="btn-ghost" href="https://wiki.caracore.com.br/projeto-eco.html" target="_blank" rel="noopener"><i class="fas fa-book" aria-hidden="true"></i> Documentação na wiki</a>
+        <a class="btn-ghost" href="mailto:suporte@caracore.com.br"><i class="fas fa-envelope" aria-hidden="true"></i> suporte@caracore.com.br</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-gray-300 py-12">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-5 mb-8">
+        <div class="lg:col-span-2">
+          <div class="flex items-center space-x-3 mb-3">
+            <img src="../assets/brand/caracore-logo.svg" alt="" width="40" height="40" class="w-10 h-10 rounded-lg" aria-hidden="true">
+            <p class="text-white font-bold">Cara Core Informática</p>
+          </div>
+          <p class="text-sm text-gray-400 mb-3">
+            Alocação técnica dedicada ou consultoria por projeto — modelo B2B, código transparente no ambiente do cliente. Processos padronizados e gestão orientada a desempenho.
+          </p>
+          <p class="text-xs text-gray-500">
+            <strong>CNPJ:</strong> 23.969.028/0001-37<br>
+            Campo Largo / Curitiba — Paraná, Brasil
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-white font-bold mb-3">Produtos principais</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="https://pdv.caracore.com.br" class="hover:text-white" target="_blank" rel="noopener">CaraCore PDV 4</a></li>
+            <li><a href="https://hub.caracore.com.br" class="hover:text-white" target="_blank" rel="noopener">CaraCore Hub</a></li>
+            <li><a href="https://cso-transp.caracore.com.br" class="hover:text-white" target="_blank" rel="noopener">CaraCore CSO Frotas</a></li>
+            <li><a href="https://ink.caracore.com.br" class="hover:text-white" target="_blank" rel="noopener">CaraCore Ink Agenda</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-white font-bold mb-3">Ecossistema</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="https://eco.caracore.com.br" class="hover:text-white" target="_blank" rel="noopener">CaraCore Eco</a></li>
+            <li><a href="../download.html#gaspar" class="hover:text-white">Gaspar (ferramenta do PDV 4)</a></li>
+            <li><a href="https://ete.caracore.com.br" class="hover:text-white" target="_blank" rel="noopener">Minerador ETE 4.0</a></li>
+            <li><a href="https://ru.caracore.com.br/bioreator.html" class="hover:text-white" target="_blank" rel="noopener">BioReator 4.0</a></li>
+            <li><a href="https://seed.caracore.com.br/" class="hover:text-white" target="_blank" rel="noopener">Cara Core Seed</a></li>
+            <li><a href="https://helianto.caracore.com.br/" class="hover:text-white" target="_blank" rel="noopener">Helianto</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-white font-bold mb-3">Canais de suporte</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="mailto:suporte@caracore.com.br" class="hover:text-white"><i class="fas fa-envelope"></i> suporte@caracore.com.br</a></li>
+            <li><a href="https://wa.me/5541999097797" class="hover:text-white" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> +55 41 9 9909-7797</a></li>
+            <li><a href="https://t.me/chmulato" class="hover:text-white" target="_blank" rel="noopener"><i class="fab fa-telegram"></i> @chmulato</a></li>
+            <li><a href="https://wiki.caracore.com.br" class="hover:text-white" target="_blank" rel="noopener"><i class="fas fa-book"></i> Documentação Wiki</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-gray-800 pt-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-sm text-gray-400">
+        <p>&copy; 2024–2026 Cara Core Informática · CNPJ 23.969.028/0001-37 · <a href="https://www.caracore.com.br" class="hover:text-white" target="_blank" rel="noopener">www.caracore.com.br</a></p>
+        <p class="flex flex-wrap gap-x-3 gap-y-1">
+          <a href="../index.html" class="hover:text-white">Início</a>
+          <span aria-hidden="true">·</span>
+          <a href="../mapa.html" class="hover:text-white">Mapa</a>
+          <span aria-hidden="true">·</span>
+          <a href="../roadmap.html" class="hover:text-white">Roadmap</a>
+          <span aria-hidden="true">·</span>
+          <a href="../download.html" class="hover:text-white">Catálogo</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="../assets/js/central-ui.js"></script>
+<script defer src="/assets/js/analytics.js"></script>
+</body>
+</html>

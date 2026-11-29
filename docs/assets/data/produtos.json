@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "atualizado": "2026-11-14",
+  "atualizado": "2026-11-29",
   "moeda": "BRL",
   "produtos": [
     {
@@ -201,6 +201,31 @@
       "avisos": [
         "Em desenvolvimento: sem arquivo nesta central e sem contratação antecipada.",
         "O Transportes integra a solução CSO, com a vitrine em cso-transp.caracore.com.br."
+      ]
+    },
+    {
+      "ancora": "eco",
+      "produto": "CaraCore Eco",
+      "versao": "Previsão de chegada até 01/12/2026",
+      "rotuloVersao": "Previsão de chegada até 01/12/2026 · vitrine online",
+      "estagio": "desenvolvimento",
+      "categoria": "satelite",
+      "plataformas": ["android"],
+      "loja": "https://eco.caracore.com.br",
+      "wiki": "https://wiki.caracore.com.br/projeto-eco.html",
+      "downloads": [
+        {
+          "rotulo": "Quero ser avisado",
+          "plataforma": "android",
+          "principal": true,
+          "url": "https://eco.caracore.com.br",
+          "sha256": null
+        }
+      ],
+      "sha256": [],
+      "avisos": [
+        "Em desenvolvimento: sem APK nesta central e sem link de download antes da publicação.",
+        "Gratuito e de código aberto (MIT). A vitrine está em eco.caracore.com.br."
       ]
     },
     {

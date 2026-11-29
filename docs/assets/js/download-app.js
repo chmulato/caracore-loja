@@ -80,7 +80,7 @@ document.addEventListener('DOMContentLoaded', () => {
       eyebrow: 'Em breve',
       title: 'Sem arquivo publicado',
       description: 'Itens em desenvolvimento. Nenhum botão de download, só o aviso de lançamento.',
-      cards: ['cso-transportes', 'helianto']
+      cards: ['cso-transportes', 'eco', 'helianto']
     }
   ];
 
