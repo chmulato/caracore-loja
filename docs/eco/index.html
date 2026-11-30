@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CaraCore Eco | Central de Downloads</title>
-  <meta name="description" content="CaraCore Eco 1.0.1 nesta central: APK para Android 7.0 ou mais novo, gratuito e de código aberto (MIT), assinado com a mesma chave da 1.0.0 (instala por cima sem perder dados). SHA-256 do pacote, impressão do certificado e passo a passo de instalação na página.">
+  <meta name="description" content="CaraCore Eco 1.0.1 nesta central: APK para Android 7.0 ou mais novo, gratuito e de código aberto (MIT), assinado com a mesma chave da 1.0.0. SHA-256 do pacote, impressão do certificado e passo a passo de instalação na página.">
   <link rel="canonical" href="https://download.caracore.com.br/eco/">
   <meta property="og:title" content="CaraCore Eco | Central de Downloads">
   <meta property="og:description" content="Versão 1.0.1 (30/11/2026): APK assinado para Android 7.0 ou mais novo, gratuito e de código aberto (MIT). Mesma chave da 1.0.0, que continua listada como versão anterior. SHA-256 e impressão do certificado na página.">
@@ -125,7 +125,7 @@
           CaraCore Eco
         </h1>
         <p class="text-lg md:text-xl text-blue-50 mb-4">
-          1.0.1 de 30/11/2026 — APK assinado para Android 7.0 ou mais novo. Instala por cima da 1.0.0 sem perder dados.
+          1.0.1 de 30/11/2026 — APK assinado para Android 7.0 ou mais novo. A mesma chave da 1.0.0 assina o pacote, então instalar por cima não pede desinstalar antes.
         </p>
         <p class="text-base text-blue-50 mb-8">
           Acompanhamento leve da ocupação de mesas e espaços. Gratuito e de código aberto (MIT).
@@ -133,7 +133,7 @@
         </p>
         <div class="flex flex-col sm:flex-row gap-3 justify-center">
           <a href="caracore-eco-1.0.1.apk" class="hero-cta-primary">
-            <i class="fab fa-android" aria-hidden="true"></i> Baixar o APK 1.0.1
+            <i class="fas fa-download" aria-hidden="true"></i> Baixar o APK 1.0.1
           </a>
           <a href="../download.html#eco" class="hero-cta-secondary">
             Ver no catálogo da central
@@ -158,10 +158,10 @@
       </div>
 
       <ul class="space-y-2 text-sm md:text-base">
-        <li><i class="fas fa-circle-check" aria-hidden="true"></i> Situação: disponível · versão 1.0.1 de 30/11/2026 · versão anterior 1.0.0, de 29/11/2026.</li>
+        <li><i class="fas fa-clipboard-check" aria-hidden="true"></i> Situação: disponível · versão 1.0.1 de 30/11/2026 · versão anterior 1.0.0, de 29/11/2026.</li>
         <li><i class="fas fa-eye" aria-hidden="true"></i> Plataforma: Android 7.0 ou mais novo (API 24). O app roda no celular da loja, sozinho, sem conta e sem serviço contratado.</li>
         <li><i class="fas fa-book" aria-hidden="true"></i> Licença: gratuito e de código aberto (MIT). O código está em <a href="https://github.com/chmulato/caracore-eco" target="_blank" rel="noopener">github.com/chmulato/caracore-eco</a>.</li>
-        <li><i class="fas fa-database" aria-hidden="true"></i> Os dados ficam no aparelho. Atualizar por cima não apaga o que já foi registrado; desinstalar apaga.</li>
+        <li><i class="fas fa-database" aria-hidden="true"></i> Os dados ficam no aparelho, e desinstalar apaga. A 1.0.1 entra por cima da 1.0.0 sem desinstalar antes, porque a mesma chave assina os dois pacotes — medido no aparelho de teste; que os registros já gravados seguem intactos ainda não foi ensaiado em aparelho.</li>
         <li><i class="fas fa-clock" aria-hidden="true"></i> Ressalva: nesta build o aviso de atualização dentro do app ainda está desarmado. A versão nova sai aqui, nesta central.</li>
       </ul>
     </section>
@@ -177,7 +177,7 @@
       </div>
 
       <div class="cta-row">
-        <a class="btn-ghost" href="caracore-eco-1.0.1.apk"><i class="fab fa-android" aria-hidden="true"></i> Baixar caracore-eco-1.0.1.apk</a>
+        <a class="btn-ghost" href="caracore-eco-1.0.1.apk"><i class="fas fa-download" aria-hidden="true"></i> Baixar caracore-eco-1.0.1.apk</a>
         <a class="btn-ghost" href="caracore-eco-1.0.0.apk"><i class="fas fa-box-archive" aria-hidden="true"></i> Versão anterior: caracore-eco-1.0.0.apk</a>
         <a class="btn-ghost" href="SHA256SUMS.txt"><i class="fas fa-clipboard-check" aria-hidden="true"></i> SHA256SUMS.txt</a>
         <a class="btn-ghost" href="CERT-FINGERPRINT-1.0.1.txt"><i class="fas fa-fingerprint" aria-hidden="true"></i> CERT-FINGERPRINT-1.0.1.txt</a>
@@ -199,12 +199,12 @@
       </dl>
 
       <h4>Como conferir antes de instalar</h4>
-      <p class="text-sm">No Windows, na pasta do arquivo baixado:</p>
+      <p class="text-sm">O Android não calcula SHA-256, então a conferência se faz no computador para onde o arquivo foi copiado. No Windows, na pasta do arquivo baixado:</p>
       <div class="code-block">certutil -hashfile caracore-eco-1.0.1.apk SHA256</div>
       <p class="text-sm">No Linux ou macOS, com o <code>SHA256SUMS.txt</code> na mesma pasta:</p>
       <div class="code-block">sha256sum -c SHA256SUMS.txt</div>
       <p class="text-sm">
-        Os 64 caracteres têm de bater com a ficha acima e com a linha do <code>SHA256SUMS.txt</code>.
+        Os 64 caracteres têm de bater com a ficha acima e com a linha do <code>SHA256SUMS.txt</code>. O hash confere a integridade do arquivo; a origem atesta a impressão da chave, publicada nesta ficha.
         Se qualquer número diferir: não instale, apague o arquivo e fale com
         <a href="mailto:suporte@caracore.com.br">suporte@caracore.com.br</a>.
       </p>
@@ -213,8 +213,8 @@
       <ol>
         <li>Baixe o APK neste celular e abra o arquivo.</li>
         <li>Se o Android perguntar, autorize a instalação de fontes desconhecidas para o navegador usado.</li>
-        <li>Toque em Instalar. Nas próximas versões, instalar por cima mantém os dados do aparelho, porque a mesma chave assina os pacotes da linha.</li>
-        <li>Não é preciso desativar SmartScreen, Defender ou antivírus.</li>
+        <li>Toque em Instalar. Se a 1.0.0 já estiver no aparelho, a 1.0.1 entra por cima sem desinstalar antes — é a mesma chave nos dois pacotes.</li>
+        <li>SmartScreen, Defender e antivírus são avisos do Windows: no celular não há nada para desativar.</li>
       </ol>
 
       <div class="cta-row">

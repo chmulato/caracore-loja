@@ -241,9 +241,9 @@
       ],
       "avisos": [
         "1.0.1 de 30/11/2026: pacote assinado com a mesma chave da 1.0.0, que continua nesta central como versão anterior. As duas assinaturas baixáveis têm a impressão do certificado publicada (eco/CERT-FINGERPRINT-1.0.1.txt e eco/CERT-FINGERPRINT.txt).",
-        "Instalar a 1.0.1 por cima da 1.0.0 mantém os dados do aparelho, porque a mesma chave assina os dois pacotes — medido no aparelho de teste (adb install -r = Success).",
+        "A 1.0.1 entra por cima da 1.0.0 sem desinstalar antes, porque a mesma chave assina os dois pacotes — medido no aparelho de teste (adb install -r = Success). Que os registros já gravados continuam intactos ainda não foi ensaiado em aparelho.",
         "O aviso de atualização dentro do app ainda está desarmado nesta build: a versão nova continua saindo aqui, na central.",
-        "Instalar fora da Play Store exige autorizar fontes desconhecidas no aparelho. Não desative SmartScreen, Defender ou antivírus.",
+        "Instalar fora da Play Store exige autorizar fontes desconhecidas no aparelho. SmartScreen, Defender e antivírus são avisos do Windows e não se aplicam ao APK.",
         "Gratuito e de código aberto (MIT). A vitrine está em eco.caracore.com.br."
       ]
     },

@@ -789,7 +789,7 @@
         <div class="card-top">
           <div class="product-identity">
             <div class="product-icon-wrap">
-              <i class="fas fa-desktop"></i>
+              <i class="fas fa-clock"></i>
             </div>
             <div class="product-titles">
               <h3>CaraCore Eco</h3>
@@ -817,20 +817,24 @@
 
         <div class="specs-box">
           <div class="spec-line"><i class="fas fa-circle-info"></i> <span>O aviso de atualização dentro do app ainda está desarmado nesta build: a versão nova continua saindo aqui, na central.</span></div>
-          <div class="spec-line"><i class="fas fa-key"></i> <span>Assinado com a chave da casa (certificado SHA-256 <code>5d9d9d24a96dfeaeca3a9308b1dd3374518f5abe634cd4a61b1c727df411f51c</code>). A mesma chave assina a 1.0.0 e a 1.0.1, então instalar a nova por cima da antiga não exige desinstalar — medido no aparelho de teste.</span></div>
-          <div class="spec-line"><i class="fas fa-shield-halved"></i> <span>Instalar fora da Play Store exige autorizar fontes desconhecidas no aparelho. Não desative SmartScreen, Defender ou antivírus.</span></div>
-          <div class="spec-line"><i class="fab fa-android"></i> <span><strong>APK</strong> — caracore-eco-1.0.1.apk — 226.192 bytes</span></div>
+          <div class="spec-line"><i class="fas fa-key"></i> <span>Assinado com a chave da casa (certificado SHA-256 <code>5d9d9d24a96dfeaeca3a9308b1dd3374518f5abe634cd4a61b1c727df411f51c</code>). A mesma chave assina a 1.0.0 e a 1.0.1, então instalar a nova por cima da antiga não exige desinstalar — medido no aparelho de teste. Que os dados já gravados ficam intactos ainda não foi ensaiado em aparelho: a assinatura sozinha não comprova isso.</span></div>
+          <div class="spec-line"><i class="fas fa-shield-halved"></i> <span>Instalar fora da Play Store exige autorizar a instalação a partir do navegador usado, no próprio aparelho. Não é preciso desativar a proteção do Android.</span></div>
+          <div class="spec-line"><i class="fas fa-file-archive"></i> <span><strong>APK</strong> — caracore-eco-1.0.1.apk — 226.192 bytes</span></div>
           <div class="spec-line"><i class="fas fa-box-archive"></i> <span><strong>Versão anterior</strong> — caracore-eco-1.0.0.apk — 225.956 bytes — mesma chave, continua baixável nesta central</span></div>
         </div>
 
         <div class="card-actions">
           <a href="eco/caracore-eco-1.0.1.apk" class="btn-download-primary" title="Baixar o APK do CaraCore Eco 1.0.1">
-            <i class="fab fa-android"></i> Baixar APK Android 1.0.1 (.APK)
+            <i class="fas fa-download"></i> Baixar APK Android 1.0.1 (.APK)
           </a>
           <div class="btn-alt-downloads">
             <a href="eco/caracore-eco-1.0.0.apk" class="btn-sub-dl" title="Baixar a versão anterior, o APK do CaraCore Eco 1.0.0">
               <i class="fas fa-box-archive"></i> Versão anterior 1.0.0
             </a>
+            <a href="eco/" class="btn-sub-dl" title="Página do CaraCore Eco nesta central"><i class="fas fa-eye"></i> Página do Eco</a>
+            <a href="eco/SHA256SUMS.txt" class="btn-sub-dl" title="Lista de SHA-256 publicada junto com os pacotes"><i class="fas fa-clipboard-check"></i> SHA256SUMS.txt</a>
+            <a href="eco/CERT-FINGERPRINT-1.0.1.txt" class="btn-sub-dl" title="Impressão do certificado que assina o APK 1.0.1"><i class="fas fa-fingerprint"></i> Chave 1.0.1</a>
+            <a href="eco/CERT-FINGERPRINT.txt" class="btn-sub-dl" title="Impressão do certificado que assina o APK 1.0.0"><i class="fas fa-fingerprint"></i> Chave 1.0.0</a>
           </div>
 
           <div class="checksum-box">
@@ -854,10 +858,6 @@
         </div>
 
         <div class="card-links-sub">
-          <a href="eco/index.html" class="card-link-item"><i class="fas fa-eye"></i> Página do Eco nesta central</a>
-          <a href="eco/SHA256SUMS.txt" class="card-link-item"><i class="fas fa-clipboard-check"></i> SHA256SUMS.txt</a>
-          <a href="eco/CERT-FINGERPRINT-1.0.1.txt" class="card-link-item"><i class="fas fa-fingerprint"></i> Impressão da chave (1.0.1)</a>
-          <a href="eco/CERT-FINGERPRINT.txt" class="card-link-item"><i class="fas fa-fingerprint"></i> Impressão da chave (1.0.0)</a>
           <a href="https://github.com/chmulato/caracore-eco/releases/tag/v1.0.0" class="card-link-item" target="_blank" rel="noopener"><i class="fab fa-github"></i> Release no GitHub (v1.0.0)</a>
           <a href="https://eco.caracore.com.br" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-store"></i> Vitrine do Eco</a>
           <a href="https://wiki.caracore.com.br/projeto-eco.html" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-book"></i> Wiki</a>
@@ -1614,7 +1614,7 @@
         <li>Baixe o pacote da plataforma em que você vai usar.</li>
         <li>Confira o SHA-256 do arquivo baixado com as instruções de <a href="#ajuda-integridade">verificação de integridade</a>.</li>
         <li>Extraia o ZIP ou execute o instalador em uma pasta com permissão de escrita. Quando o card exigir JDK 25, instale o Java antes de abrir.</li>
-        <li>Produto de celular, como o CaraCore Eco, vem em <code>.apk</code>: baixe no próprio aparelho e abra o arquivo. O Android pede para autorizar fontes desconhecidas no navegador usado. Não desative SmartScreen, Defender nem o antivírus.</li>
+        <li>Produto de celular, como o CaraCore Eco, vem em <code>.apk</code>: baixe no próprio aparelho e abra o arquivo. O Android pede para autorizar fontes desconhecidas no navegador usado, e basta isso. SmartScreen, Defender e antivírus são avisos do Windows e não se aplicam ao pacote Android.</li>
         <li>Produto de acesso online, como o CSO Frotas, não tem instalador: entre pelo navegador com a conta da empresa.</li>
       </ol>
       <p>
@@ -1638,8 +1638,11 @@
       <h4><i class="fab fa-linux" aria-hidden="true"></i> Linux / macOS (terminal Bash)</h4>
       <div class="code-block">sha256sum arquivo.zip</div>
 
+      <h4><i class="fas fa-file-archive" aria-hidden="true"></i> Android (o pacote .APK, no celular)</h4>
+      <p>O Android não traz comando para calcular SHA-256 no aparelho. Copie o arquivo baixado para um computador e use um dos caminhos acima, ou compare caractere por caractere com a linha do <code>SHA256SUMS.txt</code> publicado na pasta do produto.</p>
+
       <p>
-        Os instaladores para Windows publicados hoje não têm assinatura digital; o APK do CaraCore Eco é assinado com a chave da casa, e a impressão do certificado está publicada na página do produto. O SHA-256 confere a integridade do download, não a origem do arquivo nem a segurança do conteúdo.
+        Os instaladores para Windows publicados hoje não têm assinatura digital; o APK do CaraCore Eco é assinado com a chave da casa, e a impressão do certificado está no card do Eco e na <a href="eco/">página do Eco nesta central</a>. O SHA-256 confere a integridade do download, não a origem do arquivo nem a segurança do conteúdo.
       </p>
     </section>
 
