@@ -58,7 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 'produtos-verticais',
       eyebrow: 'Produtos verticais',
       title: 'Ferramentas de nicho',
-      description: 'Estação de tratamento, bioinsumos e ocupação de mesas, cada um com sua loja ou pacote próprio.',
+      description: 'Estação de tratamento, bioinsumos e medição de presença no recinto, cada um com sua loja ou pacote próprio.',
       cards: ['ete', 'bioreator40', 'eco']
     },
     {
