@@ -68,7 +68,7 @@
         "@type": "ItemList",
         "name": "Produtos Cara Core",
         "itemListOrder": "https://schema.org/ItemListOrderAscending",
-        "numberOfItems": 16,
+        "numberOfItems": 17,
         "publisher": { "@id": "https://caracore.com.br/#organization" },
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "CaraCore PDV 4", "url": "https://pdv.caracore.com.br/" },
@@ -86,7 +86,8 @@
           { "@type": "ListItem", "position": 13, "name": "CaraCore Seed", "url": "https://seed.caracore.com.br/" },
           { "@type": "ListItem", "position": 14, "name": "Helianto Condominium", "url": "https://helianto.caracore.com.br/" },
           { "@type": "ListItem", "position": 15, "name": "Gaspar — ferramenta do PDV 4", "url": "https://download.caracore.com.br/download.html#gaspar" },
-          { "@type": "ListItem", "position": 16, "name": "CaraCore Eco", "url": "https://eco.caracore.com.br/" }
+          { "@type": "ListItem", "position": 16, "name": "CaraCore Eco", "url": "https://eco.caracore.com.br/" },
+          { "@type": "ListItem", "position": 17, "name": "Gasparzinho — app do celular", "url": "https://download.caracore.com.br/download.html#gasparzinho" }
         ]
       }
     ]
@@ -204,6 +205,7 @@
           <ul>
             <li><a href="#pdv-v4">CaraCore PDV 4 v4.0.0</a> · lançada em 08/11/2026 · Windows x64</li>
             <li><a href="#gaspar">Gaspar</a> · ferramenta do PDV 4 · versão e instaladores na loja do Gaspar</li>
+            <li><a href="#gasparzinho">Gasparzinho</a> · app do celular · 1.7 publicada, linha 2.0 em evolução gradual</li>
             <li><a href="#pdv-java">CaraCore PDV Java 3.2.12</a> · versão anterior, com os pacotes ainda disponíveis</li>
             <li><a href="#cso-frotas">CaraCore CSO Frotas</a> · acesso online, sem instalador</li>
             <li><a href="#ink">CaraCore Ink Agenda v2.2.1</a> · Windows e Linux</li>
@@ -477,7 +479,7 @@
 
         <div class="specs-box">
           <div class="spec-line"><i class="fas fa-triangle-exclamation"></i> <span>Não precisa instalar Java: ele vem dentro do ZIP. Sem assinatura Authenticode — o aviso "editor desconhecido" do Windows é esperado.</span></div>
-          <div class="spec-line"><i class="fas fa-clipboard-check"></i> <span>T032 17/17, matriz de homologação com 11 itens medidos e 11 aprovados (a medição de desempenho, M11, não foi feita), "banco 3.2.12 migrado" 9/9 e sonda de promessas 20 aprovadas, 0 reprovadas, 1 não coberta, 0 bloqueadas — tudo medido neste ZIP (<code>9557e0b1…</code>), em 06/11/2026. SCA por OSV datado de 06/11/2026 (275 pacotes, 1 achado alto triado por byte); NVD não medido.</span></div>
+          <div class="spec-line"><i class="fas fa-clipboard-check"></i> <span>T032 17/17, matriz de homologação com 11 itens, sendo 10 medidos e aprovados (o item M11, de desempenho, não foi medido), "banco 3.2.12 migrado" 9/9 e sonda de promessas 20 aprovadas, 0 reprovadas, 1 não coberta, 0 bloqueadas — tudo medido neste ZIP (<code>9557e0b1…</code>), em 06/11/2026. SCA por OSV datado de 06/11/2026 (275 pacotes, 1 achado alto triado por byte); NVD não medido.</span></div>
           <div class="spec-line"><i class="fas fa-calendar-check"></i> <span>Lançada em 08/11/2026. A 3.2.12-free é a versão anterior, com manutenção de transição encerrada na mesma data.</span></div>
           <div class="spec-line"><i class="fas fa-database"></i> <span><strong>Backup antes de migrar.</strong> Copie o banco da 3.2.12 (<code>%APPDATA%\caracore\caracore-pdv.db</code>) para <code>data\caracore-pdv.db</code> na pasta da v4 <strong>antes da primeira abertura</strong>; o esquema sobe de 047 para 052 e não volta atrás.</span></div>
           <div class="spec-line"><i class="fas fa-rotate-left"></i> <span>Venda finalizada não pode ser cancelada nem editada nesta versão. Numa loja migrada da 3.2.12 não existe estorno de venda paga.</span></div>
@@ -511,7 +513,7 @@
       <article class="product-card" id="gaspar"
                data-title="Gaspar Recado no Celular Ferramenta do PDV 4 Sem Mensalidade"
                data-category="pdv"
-               data-platforms="windows linux android"
+               data-platforms="windows linux"
                data-maturity="disponivel"
                data-goal="vender"
                data-tags="gaspar mascote pdv aviso sms celular android desktop windows linux ferramenta venda">
@@ -529,13 +531,13 @@
         </div>
 
         <p class="card-desc">
-          Leva o recado do caixa até o celular da loja pelo chip e pelo plano que você já tem — sem mensalidade e sem servidor de terceiros — e ainda faz presença discreta no canto da tela. É ferramenta do PDV 4, mas instala separado e tem acesso próprio.
+          Leva o recado do caixa até o celular da loja pelo chip e pelo plano que você já tem — sem mensalidade e sem servidor de terceiros — e ainda faz presença discreta no canto da tela. É o programa do computador: ferramenta do PDV 4, instala separado e tem acesso próprio. O app do celular, que envia a mensagem, tem cartão próprio logo abaixo.
         </p>
         <ul class="use-case">
           <li>Recado do caixa enviado no celular da loja, sem mensalidade por mensagem</li>
           <li>Mascote discreto no canto da tela, com pausa em tela cheia e opção «Gaspar flutuante» para tirar da tela</li>
           <li>Windows 10/11 e Linux (Debian, Ubuntu e AppImage)</li>
-          <li>Celular Android com o aplicativo de aviso, instalado por cabo</li>
+          <li>Painel «Celular / SMS», onde o celular é pareado por QR na rede da loja</li>
           <li>Dados e configurações no computador; o recado circula na rede Wi-Fi da loja</li>
         </ul>
         <figure class="screen-schema">
@@ -552,17 +554,18 @@
           <div><dt>Atualização</dt><dd>aviso automático, instalação manual</dd></div>
           <div><dt>Status</dt><dd>Disponível</dd></div>
           <div><dt>Tecnologia</dt><dd>Python</dd></div>
-          <div><dt>Plataforma</dt><dd>Windows, Linux e Android</dd></div>
+          <div><dt>Plataforma</dt><dd>Windows e Linux</dd></div>
         </dl>
 
         <div class="specs-box">
           <div class="spec-line"><i class="fas fa-circle-info"></i> <span><strong>Ferramenta do PDV 4 com instalação separada:</strong> o PDV 4.0.0 publicado ainda não chama o Gaspar. A chamada é uma possibilidade futura, sem compromisso de inclusão na v4.1.0 e sem data definida.</span></div>
-          <div class="spec-line"><i class="fas fa-bell"></i> <span>Recado no celular <strong>opcional</strong> e chamado por você no painel do Gaspar: só envia com o aplicativo do celular (instalado por cabo, fora da Play Store) pareado na mesma rede Wi-Fi.</span></div>
+          <div class="spec-line"><i class="fas fa-bell"></i> <span>Recado no celular <strong>opcional</strong> e chamado por você no painel do Gaspar: só envia com o app do celular pareado na mesma rede Wi-Fi. O app tem cartão próprio nesta página: <a href="#gasparzinho">Gasparzinho</a>.</span></div>
           <div class="spec-line"><i class="fas fa-shield"></i> <span>O número aparece mascarado na tela e o recado viaja cifrado até o aplicativo do celular. Já vem de fábrica com teto de 20 envios por minuto e 300 por dia, para a operadora não bloquear o chip da loja, e o botão «Apagar histórico» remove tudo.</span></div>
           <div class="spec-line"><i class="fas fa-triangle-exclamation"></i> <span>Instaladores sem assinatura digital: o SmartScreen do Windows pode avisar. Não desative SmartScreen, Defender ou antivírus.</span></div>
           <div class="spec-line"><i class="fas fa-arrows-rotate"></i> <span>O aviso de versão nova já funciona, mas a instalação automática ainda não é confiável: por enquanto, a atualização é feita à mão.</span></div>
           <div class="spec-line"><i class="fas fa-shield-halved"></i> <span>Não interfere no pagamento nem na nota fiscal do PDV (Mercado Pago e PlugNotas/Tecnospeed); a única saída de rede é o celular na rede local e o canal de atualização.</span></div>
-          <div class="spec-line"><i class="fas fa-desktop"></i> <span>Instaladores para Windows e Linux e aplicativo para o celular Android: a versão publicada e os arquivos ficam na loja do Gaspar, que é a fonte única dos instaladores. Cada versão publica o <code>SHA256SUMS.txt</code>, para conferir se o arquivo chegou inteiro.</span></div>
+          <div class="spec-line"><i class="fas fa-desktop"></i> <span>Instaladores para Windows e Linux: a versão publicada e os arquivos ficam na loja do Gaspar, que é a fonte única dos instaladores. Cada versão publica o <code>SHA256SUMS.txt</code>, para conferir se o arquivo chegou inteiro.</span></div>
+          <div class="spec-line"><i class="fas fa-clock"></i> <span>A linha <strong>2.0</strong> está em evolução gradual, sem data de lançamento marcada. O que se baixa hoje é a <strong>1.7.4</strong>, e nada muda no computador de quem já usa o programa.</span></div>
         </div>
 
         <div class="card-actions">
@@ -575,6 +578,75 @@
           <a href="https://wiki.caracore.com.br/gaspar/instalacao.html" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-book"></i> Instalação e ajuda</a>
           <a href="https://wiki.caracore.com.br/gaspar/index.html" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-circle-question"></i> Dúvidas sobre o Gaspar</a>
           <a href="https://github.com/chmulato/caracore-mascote/releases" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-file-shield"></i> SHA256SUMS por versão</a>
+        </div>
+      </article>
+
+      <!-- 2c. GASPARZINHO (APP DO CELULAR) -->
+      <article class="product-card" id="gasparzinho"
+               data-title="Gasparzinho App do Celular Comunicacao Local na Rede Ferramenta do PDV 4"
+               data-category="pdv"
+               data-platforms="android"
+               data-maturity="disponivel"
+               data-goal="vender"
+               data-tags="gasparzinho gaspar mascote pdv aviso sms celular android rede wifi pareamento qr chip local">
+        <div class="card-top">
+          <div class="product-identity">
+            <div class="product-icon-wrap">
+              <i class="fas fa-wifi"></i>
+            </div>
+            <div class="product-titles">
+              <h3>Gasparzinho</h3>
+              <span class="version-tag">App do celular · v1.7 publicada · linha 2.0 em evolução gradual</span>
+            </div>
+          </div>
+          <span class="status-badge status-disponivel">Disponível</span>
+        </div>
+
+        <p class="card-desc">
+          É o app que envia, pelo celular, os recados que o Gaspar pede no computador. A conversa entre os dois acontece na rede Wi-Fi da loja, sem servidor de terceiros, e o SMS sai pelo chip e pelo plano que você já tem. Instala separado do PDV e do Gaspar.
+        </p>
+        <ul class="use-case">
+          <li>Android 7.0 ou mais novo; no Android 13 o app pede também a permissão de notificações</li>
+          <li>Pareamento por QR no painel «Celular / SMS» do Gaspar, com os dois na mesma rede</li>
+          <li>O recado sai pelo chip do celular da loja, no plano que a loja já paga</li>
+          <li>Teto de 300 mensagens por dia no aparelho, para a operadora não bloquear o chip</li>
+          <li>Não passa por servidor de internet e não lê as mensagens recebidas no celular</li>
+        </ul>
+        <figure class="screen-schema">
+          <div class="schema-chrome" aria-hidden="true"><span></span><span></span><span></span> Gasparzinho · celular</div>
+          <div class="schema-body" aria-hidden="true">
+            <div class="schema-line">O caixa pede no computador</div>
+            <div class="schema-row">O app recebe pela rede da loja</div>
+            <div class="schema-total">Sai pelo chip do celular</div>
+          </div>
+          <figcaption>Esquema do caminho do recado, do balcão ao celular.</figcaption>
+        </figure>
+        <dl class="trust-metrics">
+          <div><dt>Versão</dt><dd>1.7 publicada</dd></div>
+          <div><dt>Atualização</dt><dd>manual, pelo arquivo do celular</dd></div>
+          <div><dt>Status</dt><dd>Disponível</dd></div>
+          <div><dt>Tecnologia</dt><dd>Android (Java)</dd></div>
+          <div><dt>Plataforma</dt><dd>Android 7.0+</dd></div>
+        </dl>
+
+        <div class="specs-box">
+          <div class="spec-line"><i class="fas fa-wifi"></i> <span><strong>Comunicação local na rede da loja:</strong> o computador entrega o pedido ao app pelo mesmo Wi-Fi e o app envia pelo chip. Sem os dois na mesma rede, o recado não sai.</span></div>
+          <div class="spec-line"><i class="fas fa-shield"></i> <span>Nenhum servidor de internet no meio do caminho: o número aparece mascarado e o app não lê as mensagens recebidas. O comprovante de entrega vem da confirmação da operadora.</span></div>
+          <div class="spec-line"><i class="fas fa-triangle-exclamation"></i> <span>Fora da Play Store: o arquivo é o APK publicado na release, e o Android pede permissão para instalar de origem desconhecida. É o caminho normal do app, não um defeito do arquivo.</span></div>
+          <div class="spec-line"><i class="fas fa-clock"></i> <span>A linha <strong>2.0</strong> está em evolução gradual, <strong>sem data definida</strong> de lançamento e <strong>sem pacote publicado</strong>. Quem instala a 1.7 segue usando o app normalmente.</span></div>
+          <div class="spec-line"><i class="fas fa-circle-info"></i> <span>É o celular da dupla: o programa do computador tem cartão próprio logo acima, em <a href="#gaspar">Gaspar</a>. Os dois se pareiam, mas cada um instala separado e tem acesso próprio.</span></div>
+        </div>
+
+        <div class="card-actions">
+          <a href="https://gaspar.caracore.com.br/" class="btn-download-primary" target="_blank" rel="noopener" title="Abrir a loja do Gaspar">
+            <i class="fas fa-store"></i> Abrir a loja do Gaspar
+          </a>
+        </div>
+
+        <div class="card-links-sub">
+          <a href="https://github.com/chmulato/caracore-mascote/releases/tag/android-v1.7" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-box-archive"></i> App 1.7 do celular</a>
+          <a href="https://wiki.caracore.com.br/gaspar/sms.html" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-book"></i> Guia do envio por SMS</a>
+          <a href="https://wiki.caracore.com.br/gaspar/privacidade.html" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-eye"></i> Privacidade dos dados</a>
         </div>
       </article>
 
@@ -784,7 +856,7 @@
                data-category="cobertura"
                data-platforms="android"
                data-maturity="disponivel"
-               data-goal="cobertura"
+               data-goal="vender"
                data-tags="eco cobertura recinto presenca fluxo residencia aparelho android gratuito codigo aberto mit 1.0.1 1.0.0 apk assinado publicado 2026">
         <div class="card-top">
           <div class="product-identity">
@@ -821,6 +893,7 @@
           <div class="spec-line"><i class="fas fa-shield-halved"></i> <span>Instalar fora da Play Store exige autorizar a instalação a partir do navegador usado, no próprio aparelho. Não é preciso desativar a proteção do Android.</span></div>
           <div class="spec-line"><i class="fas fa-file-archive"></i> <span><strong>APK</strong> — caracore-eco-1.0.1.apk — 226.192 bytes</span></div>
           <div class="spec-line"><i class="fas fa-box-archive"></i> <span><strong>Versão anterior</strong> — caracore-eco-1.0.0.apk — 225.956 bytes — mesma chave, continua baixável nesta central</span></div>
+          <div class="spec-line"><i class="fas fa-circle-info"></i> <span>Os arquivos de conferência desta central são os da própria central: o <code>SHA256SUMS.txt</code> (178 bytes) soma os dois APKs servidos aqui, e a certidão da 1.0.1 (6.443 bytes) foi medida nesta pasta — a da 1.0.0 (2.707 bytes) é igual à do release. No release do GitHub, os arquivos de mesmo nome somam só o pacote daquela etiqueta: <code>SHA256SUMS.txt</code> com 89 bytes e a certidão da 1.0.1 com 6.049 bytes. A diferença é de texto, não de pacote — os APKs são byte a byte iguais, com os SHA-256 mostrados abaixo.</span></div>
         </div>
 
         <div class="card-actions">
@@ -858,7 +931,7 @@
         </div>
 
         <div class="card-links-sub">
-          <a href="https://github.com/chmulato/caracore-eco/releases/tag/v1.0.0" class="card-link-item" target="_blank" rel="noopener"><i class="fab fa-github"></i> Release no GitHub (v1.0.0)</a>
+          <a href="https://github.com/chmulato/caracore-eco/releases" class="card-link-item" target="_blank" rel="noopener"><i class="fab fa-github"></i> Releases no GitHub</a>
           <a href="https://eco.caracore.com.br" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-store"></i> Vitrine do Eco</a>
           <a href="https://wiki.caracore.com.br/projeto-eco.html" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-book"></i> Wiki</a>
         </div>
@@ -1545,7 +1618,7 @@
                data-category="condominio"
                data-platforms="web"
                data-maturity="desenvolvimento"
-               data-goal="condominio"
+               data-goal="vender"
                data-tags="helianto condominio condominial moradores boletos sindico saas 2029 em breve">
         <div class="card-top">
           <div class="product-identity">
@@ -1757,6 +1830,7 @@
           <ul class="space-y-2 text-sm">
             <li><a href="https://pdv-rust.caracore.com.br" class="hover:text-white" target="_blank" rel="noopener">PDV Rust (piloto)</a></li>
             <li><a href="#gaspar" class="hover:text-white">Gaspar (ferramenta do PDV 4)</a></li>
+            <li><a href="#gasparzinho" class="hover:text-white">Gasparzinho (app do celular)</a></li>
             <li><a href="https://ete.caracore.com.br" class="hover:text-white" target="_blank" rel="noopener">Minerador ETE 4.0</a></li>
             <li><a href="https://ru.caracore.com.br/bioreator.html" class="hover:text-white" target="_blank" rel="noopener">BioReator 4.0</a></li>
             <li><a href="https://oidc.caracore.com.br" class="hover:text-white" target="_blank" rel="noopener">Reino OIDC</a></li>

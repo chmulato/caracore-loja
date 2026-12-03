@@ -44,8 +44,8 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 'ferramenta-pdv',
       eyebrow: 'Ferramenta do PDV 4',
       title: 'O Gaspar acompanha o caixa',
-      description: 'O recado do caixa sai no celular da loja, no chip e no plano que você já tem, com instalação separada do PDV 4 e acesso próprio.',
-      cards: ['gaspar']
+      description: 'O recado do caixa sai no celular da loja, no chip e no plano que você já tem. O Gaspar fica no computador, o Gasparzinho fica no celular: cada um instala separado e tem acesso próprio.',
+      cards: ['gaspar', 'gasparzinho']
     },
     {
       id: 'caixa-anterior',
