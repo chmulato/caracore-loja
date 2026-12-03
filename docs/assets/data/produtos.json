@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "atualizado": "2026-11-30",
+  "atualizado": "2026-12-03",
   "moeda": "BRL",
   "produtos": [
     {
@@ -106,6 +106,25 @@
         "O aviso de versão nova já funciona, mas a instalação automática ainda não é confiável: por enquanto, a atualização é feita à mão.",
         "Não interfere no pagamento nem na nota fiscal do PDV (Mercado Pago e PlugNotas/Tecnospeed); a única saída de rede é o celular na rede local e o canal de atualização.",
         "Versão publicada e instaladores ficam na loja do Gaspar; cada versão publica o SHA256SUMS.txt, para conferir se o arquivo chegou inteiro."
+      ]
+    },
+    {
+      "ancora": "gasparzinho",
+      "produto": "Gasparzinho — app do celular",
+      "versao": "v1.7",
+      "rotuloVersao": "App do celular · v1.7 publicada · linha 2.0 em evolução gradual",
+      "estagio": "disponivel",
+      "categoria": "satelite",
+      "plataformas": ["android"],
+      "loja": "https://download.caracore.com.br/download.html#gasparzinho",
+      "wiki": "https://wiki.caracore.com.br/gaspar/index.html",
+      "avisos": [
+        "App do celular da dupla: o programa do computador (Gaspar) tem cartão próprio nesta central. Os dois se pareiam, mas cada um instala separado e tem acesso próprio.",
+        "O arquivo é o APK publicado na release, fora da Play Store: o Android pede permissão para instalar de origem desconhecida. É o caminho normal do app, não um defeito do arquivo.",
+        "Comunicação local na rede da loja: o computador entrega o pedido ao app pelo mesmo Wi-Fi e o app envia pelo chip. Sem os dois na mesma rede, o recado não sai.",
+        "Nenhum servidor de internet no meio do caminho: o número aparece mascarado e o app não lê as mensagens recebidas. Teto de 300 mensagens por dia no aparelho, para a operadora não bloquear o chip.",
+        "Requer Android 7.0 ou mais novo; no Android 13 o app pede também a permissão de notificações.",
+        "A linha 2.0 está em evolução gradual, sem data definida de lançamento e sem pacote publicado. O que se baixa hoje é a 1.7 (tag android-v1.7)."
       ]
     },
     {
