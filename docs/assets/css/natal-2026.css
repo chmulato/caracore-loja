@@ -1,0 +1,109 @@
+/* Cara Core — camada sazonal de fim de ano (dez/2026), Central de Downloads.
+
+   Mesma estrutura da matriz (`assets/css/natal-2026.css`): fita, filete e selo.
+   Só decoração — nenhuma versão, tamanho, hash, preço, data ou estado de
+   disponibilidade muda por este arquivo, e nada aqui carrega recurso externo.
+
+   Opt-in por elemento: recebem `.cc-natal` os cartões #oidc, #circuito e #ete.
+   Os demais, inclusive BioReator 4.0 e A Rebeldia da Mecatrônica, seguem como
+   estavam. O arquivo é lido depois de `central-theme.css`, então o seletor de
+   tema escuro aqui vence o fundo do cartão sem reescrevê-lo. */
+
+:root {
+  --cc-natal-pin: #1f4d3d;
+  --cc-natal-latao: #a8873f;
+}
+
+.cc-natal {
+  position: relative;
+}
+
+.cc-natal::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  border-radius: 18px 18px 0 0;
+  background: linear-gradient(90deg,
+    rgba(31, 77, 61, 0) 0%,
+    var(--cc-natal-pin) 14%,
+    var(--cc-natal-latao) 50%,
+    var(--cc-natal-pin) 86%,
+    rgba(31, 77, 61, 0) 100%);
+  pointer-events: none;
+}
+
+.cc-natal::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 1.5rem;
+  right: 1.5rem;
+  height: 1px;
+  background: linear-gradient(90deg,
+    rgba(168, 135, 63, 0) 0%,
+    rgba(168, 135, 63, 0.55) 50%,
+    rgba(168, 135, 63, 0) 100%);
+  pointer-events: none;
+}
+
+/* Sobre o fundo escuro do cartão (#111827) o latão puro fica baixo, então a
+   fita troca o meio por pinheiro claro e o filete ganha opacidade. O selo é o
+   mesmo nos dois temas: branco sobre pinheiro continua em 9,6:1. */
+html[data-theme="dark"] .cc-natal::before {
+  background: linear-gradient(90deg,
+    rgba(126, 184, 156, 0) 0%,
+    rgba(126, 184, 156, 0.85) 14%,
+    var(--cc-natal-latao) 50%,
+    rgba(126, 184, 156, 0.85) 86%,
+    rgba(126, 184, 156, 0) 100%);
+}
+
+html[data-theme="dark"] .cc-natal::after {
+  background: linear-gradient(90deg,
+    rgba(168, 135, 63, 0) 0%,
+    rgba(200, 169, 106, 0.5) 50%,
+    rgba(168, 135, 63, 0) 100%);
+}
+
+.cc-natal-selo {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  vertical-align: middle;
+  gap: 0.4rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: var(--cc-natal-pin);
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.cc-natal-selo::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--cc-natal-latao);
+}
+
+@media (max-width: 420px) {
+  .cc-natal-selo {
+    font-size: 0.68rem;
+    padding: 0.18rem 0.5rem;
+  }
+}
+
+@media print {
+  .cc-natal::before,
+  .cc-natal::after,
+  .cc-natal-selo {
+    display: none;
+  }
+}
