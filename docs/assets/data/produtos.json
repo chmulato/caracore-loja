@@ -204,13 +204,13 @@
       "rotuloVersao": "v1.0.0 · pacote publicado em 06/12/2026",
       "estagio": "disponivel",
       "categoria": "nucleo",
-      "plataformas": ["windows", "linux", "macos"],
+      "plataformas": ["windows", "linux"],
       "loja": "https://cso-transp.caracore.com.br",
       "wiki": "https://wiki.caracore.com.br/projeto-cso.html",
       "downloads": [
         {
           "rotulo": "Pacote 1.0.0",
-          "plataforma": "windows linux macos",
+          "plataforma": "windows linux",
           "principal": true,
           "url": "https://github.com/chmulato/caracore-transporte-releases/releases/latest",
           "sha256": null
@@ -232,9 +232,9 @@
       ],
       "sha256": [],
       "avisos": [
-        "O download é um pacote ZIP com o arquivo oficial de conferência na mesma página. Não é instalador .exe nem .msi: você descompacta a pasta e abre pelo lançador que vem nela.",
-        "A montagem na máquina da empresa é combinada com a Cara Core antes do primeiro uso.",
-        "O programa organiza entregas, clientes, entregadores, preços e avisos no dia a dia. Não faz roteirização automática, não mostra mapa e não rastreia o veículo em tempo real.",
+        "O download é um pacote ZIP com a árvore do projeto e os lançadores, com o arquivo oficial de conferência na mesma página. Não é instalador .exe nem .msi: você descompacta a pasta e abre pelos lançadores que vêm nela, publicados para Windows e Linux.",
+        "O pacote não traz o programa compilado nem o Java embutido: na primeira subida o lançador pede mvn -DskipTests package, que precisa de Java 25 e Maven na máquina. A montagem é combinada com a Cara Core antes do primeiro uso.",
+        "O programa organiza entregas, clientes, entregadores, preços e avisos no dia a dia. Não faz roteirização automática, não mostra mapa e não rastreia o veículo em tempo real. Traz as telas de mensagens, mas o aviso automático ao cliente por WhatsApp ainda não está na 1.0.0.",
         "Localizar o veículo pelo celular do motorista é frente separada, em desenvolvimento, com alvo em 08/11/2028.",
         "Os dados ficam no computador da empresa. A vitrine está em cso-transp.caracore.com.br."
       ]
