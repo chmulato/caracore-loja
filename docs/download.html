@@ -204,13 +204,14 @@
         <article class="info-card" id="disponivel">
           <p class="card-label"><i class="maturity-dot dot-disponivel" aria-hidden="true"></i> Disponível</p>
           <h3>Publicado para uso</h3>
-          <p>Release pública com download ou acesso ativo na loja do produto. O SHA-256 do arquivo fica no card, com a ressalva de homologação quando existe.</p>
+          <p>Release pública com download ou acesso ativo na loja do produto. O arquivo de conferência fica no card ou junto do pacote, com a ressalva de homologação quando existe.</p>
           <ul>
             <li><a href="#pdv-v4">CaraCore PDV 4 v4.0.0</a> · lançada em 08/11/2026 · Windows x64</li>
             <li><a href="#gaspar">Gaspar</a> · ferramenta do PDV 4 · versão e instaladores na loja do Gaspar</li>
             <li><a href="#gasparzinho">Gasparzinho</a> · app do celular · 1.7 publicada, linha 2.0 em evolução gradual</li>
             <li><a href="#pdv-java">CaraCore PDV Java 3.2.12</a> · versão anterior, com os pacotes ainda disponíveis</li>
             <li><a href="#cso-frotas">CaraCore CSO Frotas</a> · acesso online, sem instalador</li>
+            <li><a href="#cso-transportes">CaraCore CSO Transportes v1.0.0</a> · pacote ZIP publicado em 06/12/2026 · Windows, Linux e macOS</li>
             <li><a href="#ink">CaraCore Ink Agenda v2.2.1</a> · Windows e Linux</li>
             <li><a href="#ete">Minerador ETE v1.2.3</a></li>
             <li><a href="#oidc">Reino OIDC v2.0.2-free</a></li>
@@ -245,7 +246,6 @@
           <h3>Data pública, sem arquivo</h3>
           <p>Em construção ou na Garagem. Sem contratação antecipada e sem instalador publicado.</p>
           <ul>
-            <li><a href="#cso-transportes">CaraCore CSO Transportes</a> · GA previsto 08/11/2028</li>
             <li><a href="#helianto">Helianto Condominium</a> · lançamento previsto 30/12/2029</li>
           </ul>
         </article>
@@ -800,14 +800,14 @@
         </div>
       </article>
 
-      <!-- CSO TRANSPORTES — EM DESENVOLVIMENTO -->
+      <!-- CSO TRANSPORTES — PACOTE PUBLICADO -->
       <article class="product-card" id="cso-transportes"
                data-title="CaraCore CSO Transportes"
                data-category="frota"
-               data-platforms="web"
-               data-maturity="desenvolvimento"
+               data-platforms="windows linux macos"
+               data-maturity="disponivel"
                data-goal="frota"
-               data-tags="cso transportes transportadora frete operacao logistica em breve 2028">
+               data-tags="cso transportes transportadora frete operacao logistica entregas clientes entregadores precos avisos zip 1.0.0">
         <div class="card-top">
           <div class="product-identity">
             <div class="product-icon-wrap icon-cso">
@@ -815,39 +815,45 @@
             </div>
             <div class="product-titles">
               <h3>CaraCore CSO Transportes</h3>
-              <span class="version-tag">GA previsto 08/11/2028 · vitrine online</span>
+              <span class="version-tag">v1.0.0 · pacote publicado em 06/12/2026</span>
             </div>
           </div>
-          <span class="status-badge status-desenvolvimento">Em desenvolvimento</span>
+          <span class="status-badge status-disponivel">Disponível</span>
         </div>
 
         <p class="card-desc">
-          Aplicação do CSO para operação de transporte, em desenvolvimento. A vitrine está no ar; não há instalador nesta central nem contratação antecipada.
+          O dia a dia da transportadora em um programa só, no computador da empresa: entregas, clientes, entregadores, preços e avisos. Os dados ficam gravados na própria máquina da loja.
         </p>
         <ul class="use-case">
-          <li>Operação de transporte</li>
-          <li>Integra a solução CSO, ao lado do Frotas</li>
-          <li>Sem arquivo nesta central</li>
+          <li>Entregas, clientes, entregadores, preços e avisos em um só lugar</li>
+          <li>Uso no dia a dia da transportadora, direto no computador da empresa</li>
+          <li>Completa o CSO Frotas na mesma solução de gestão</li>
         </ul>
         <dl class="trust-metrics">
-          <div><dt>Status</dt><dd>Em desenvolvimento</dd></div>
-          <div><dt>Previsão</dt><dd>GA 08/11/2028</dd></div>
-          <div><dt>Plataforma</dt><dd>Web (vitrine)</dd></div>
-          <div><dt>Download</dt><dd>Sem arquivo publicado</dd></div>
+          <div><dt>Versão</dt><dd>v1.0.0</dd></div>
+          <div><dt>Status</dt><dd>Disponível · publicado em 06/12/2026</dd></div>
+          <div><dt>Plataforma</dt><dd>Windows, Linux e macOS</dd></div>
+          <div><dt>Download</dt><dd>Pacote ZIP na página oficial de releases</dd></div>
         </dl>
 
         <div class="specs-box">
-          <div class="spec-line"><i class="fas fa-clock"></i> <span>Data pública de GA; o produto não está disponível para instalação hoje.</span></div>
-          <div class="spec-line"><i class="fas fa-diagram-project"></i> <span>Duas aplicações, uma solução: Frotas no ar e Transportes em desenvolvimento.</span></div>
+          <div class="spec-line"><i class="fas fa-box-archive"></i> <span><strong>Pacote</strong> — arquivo ZIP de 33.300.657 bytes, com o arquivo oficial de conferência na mesma página. Não é instalador .exe nem .msi: você descompacta a pasta e abre pelo lançador que vem nela.</span></div>
+          <div class="spec-line"><i class="fas fa-desktop"></i> <span>A montagem na máquina da empresa é combinada com a Cara Core antes do primeiro uso.</span></div>
+          <div class="spec-line"><i class="fas fa-circle-info"></i> <span>O foco é a operação de entregas: não faz roteirização automática, não mostra mapa e não rastreia o veículo em tempo real. Localizar a frota pelo celular do motorista é frente separada, em desenvolvimento, com alvo em 08/11/2028.</span></div>
         </div>
 
         <div class="card-actions">
-          <a href="https://cso-transp.caracore.com.br" class="btn-download-primary" target="_blank" rel="noopener" title="Acompanhar o CSO Transportes na vitrine">
-            <i class="fas fa-bell"></i> Quero ser avisado
+          <a href="https://github.com/chmulato/caracore-transporte-releases/releases/latest" class="btn-download-primary" target="_blank" rel="noopener" title="Baixar o pacote do CSO Transportes 1.0.0">
+            <i class="fas fa-download"></i> Baixar o pacote 1.0.0
           </a>
+          <div class="btn-alt-downloads">
+            <a href="https://cso-transp.caracore.com.br/disponibilidade.html" class="btn-sub-dl" target="_blank" rel="noopener" title="Ver o que vem no pacote do CSO Transportes"><i class="fas fa-eye"></i> O que vem no pacote</a>
+            <a href="https://github.com/chmulato/caracore-transporte-releases/releases/tag/v1.0.0" class="btn-sub-dl" target="_blank" rel="noopener" title="Arquivo oficial de conferência publicado com o pacote 1.0.0"><i class="fas fa-clipboard-check"></i> Arquivo de conferência</a>
+          </div>
         </div>
 
         <div class="card-links-sub">
+          <a href="https://github.com/chmulato/caracore-transporte-releases/releases" class="card-link-item" target="_blank" rel="noopener"><i class="fab fa-github"></i> Releases no GitHub</a>
           <a href="https://cso-transp.caracore.com.br" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-store"></i> Vitrine do CSO</a>
           <a href="https://wiki.caracore.com.br/projeto-cso.html" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-book"></i> Wiki</a>
         </div>
@@ -1673,7 +1679,7 @@
 
     </section>
 
-    <p class="roadmap-catalog-link">O CSO Transportes e o Helianto seguem em desenvolvimento e não têm arquivo nesta central. Consulte o <a href="roadmap.html">roadmap de próximos lançamentos</a>.</p>
+    <p class="roadmap-catalog-link">O Helianto segue em desenvolvimento e não tem arquivo nesta central. Consulte o <a href="roadmap.html">roadmap de próximos lançamentos</a>.</p>
 
     <!-- NO RESULTS FALLBACK -->
     <div id="no-results-state" style="display: none;">

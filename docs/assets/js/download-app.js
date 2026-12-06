@@ -37,8 +37,8 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 'nucleo',
       eyebrow: 'Núcleo',
       title: 'Os quatro produtos que conduzem a operação',
-      description: 'PDV 4 (caixa), Hub (encomendas), CSO (frota) e Ink Agenda (agenda), cada um com o próprio acesso.',
-      cards: ['pdv-v4', 'hub', 'cso-frotas', 'ink']
+      description: 'PDV 4 (caixa), Hub (encomendas), CSO (frota e transportes) e Ink Agenda (agenda), cada um com o próprio acesso.',
+      cards: ['pdv-v4', 'hub', 'cso-frotas', 'cso-transportes', 'ink']
     },
     {
       id: 'ferramenta-pdv',
@@ -80,7 +80,7 @@ document.addEventListener('DOMContentLoaded', () => {
       eyebrow: 'Em breve',
       title: 'Sem arquivo publicado',
       description: 'Itens em desenvolvimento. Nenhum botão de download, só o aviso de lançamento.',
-      cards: ['cso-transportes', 'helianto']
+      cards: ['helianto']
     }
   ];
 

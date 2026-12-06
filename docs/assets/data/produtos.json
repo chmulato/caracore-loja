@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "atualizado": "2026-12-03",
+  "atualizado": "2026-12-06",
   "moeda": "BRL",
   "produtos": [
     {
@@ -200,26 +200,43 @@
     {
       "ancora": "cso-transportes",
       "produto": "CaraCore CSO Transportes",
-      "versao": "Planejado para 08/11/2028",
-      "rotuloVersao": "GA planejado para 08/11/2028 · vitrine online",
-      "estagio": "desenvolvimento",
+      "versao": "v1.0.0",
+      "rotuloVersao": "v1.0.0 · pacote publicado em 06/12/2026",
+      "estagio": "disponivel",
       "categoria": "nucleo",
-      "plataformas": ["web"],
+      "plataformas": ["windows", "linux", "macos"],
       "loja": "https://cso-transp.caracore.com.br",
       "wiki": "https://wiki.caracore.com.br/projeto-cso.html",
       "downloads": [
         {
-          "rotulo": "Quero ser avisado",
-          "plataforma": "web",
+          "rotulo": "Pacote 1.0.0",
+          "plataforma": "windows linux macos",
           "principal": true,
-          "url": "https://cso-transp.caracore.com.br",
+          "url": "https://github.com/chmulato/caracore-transporte-releases/releases/latest",
+          "sha256": null
+        },
+        {
+          "rotulo": "O que vem no pacote",
+          "plataforma": "web",
+          "principal": false,
+          "url": "https://cso-transp.caracore.com.br/disponibilidade.html",
+          "sha256": null
+        },
+        {
+          "rotulo": "Arquivo oficial de conferência",
+          "plataforma": "web",
+          "principal": false,
+          "url": "https://github.com/chmulato/caracore-transporte-releases/releases/tag/v1.0.0",
           "sha256": null
         }
       ],
       "sha256": [],
       "avisos": [
-        "Em desenvolvimento: sem arquivo nesta central e sem contratação antecipada.",
-        "O Transportes integra a solução CSO, com a vitrine em cso-transp.caracore.com.br."
+        "O download é um pacote ZIP com o arquivo oficial de conferência na mesma página. Não é instalador .exe nem .msi: você descompacta a pasta e abre pelo lançador que vem nela.",
+        "A montagem na máquina da empresa é combinada com a Cara Core antes do primeiro uso.",
+        "O programa organiza entregas, clientes, entregadores, preços e avisos no dia a dia. Não faz roteirização automática, não mostra mapa e não rastreia o veículo em tempo real.",
+        "Localizar o veículo pelo celular do motorista é frente separada, em desenvolvimento, com alvo em 08/11/2028.",
+        "Os dados ficam no computador da empresa. A vitrine está em cso-transp.caracore.com.br."
       ]
     },
     {
