@@ -201,7 +201,7 @@
       "ancora": "cso-transportes",
       "produto": "CaraCore CSO Transportes",
       "versao": "v1.0.0",
-      "rotuloVersao": "v1.0.0 · pacote publicado em 06/12/2026",
+      "rotuloVersao": "v1.0.0 · publicada em 06/12/2026 · Windows e Linux",
       "estagio": "disponivel",
       "categoria": "nucleo",
       "plataformas": ["windows", "linux"],
@@ -209,11 +209,18 @@
       "wiki": "https://wiki.caracore.com.br/projeto-cso.html",
       "downloads": [
         {
-          "rotulo": "Pacote 1.0.0",
-          "plataforma": "windows linux",
+          "rotulo": "Windows — instalador (setup .exe)",
+          "plataforma": "windows",
           "principal": true,
-          "url": "https://github.com/chmulato/caracore-transporte-releases/releases/latest",
-          "sha256": null
+          "url": "https://github.com/chmulato/caracore-transporte-releases/releases/download/v1.0.0/cso-transporte-1.0.0-windows-setup.exe",
+          "sha256": "0caddc47a0ad3f05598c39604729ab317da10a21c91b6985839cf94f9c14fb6b"
+        },
+        {
+          "rotulo": "ZIP portable (Windows e Linux)",
+          "plataforma": "windows linux",
+          "principal": false,
+          "url": "https://github.com/chmulato/caracore-transporte-releases/releases/download/v1.0.0/cso-transporte-1.0.0.zip",
+          "sha256": "b6c701cffef61a18206502169afe5bf8a57242fc5327df5f2a4c697424e23783"
         },
         {
           "rotulo": "O que vem no pacote",
@@ -226,16 +233,43 @@
           "rotulo": "Arquivo oficial de conferência",
           "plataforma": "web",
           "principal": false,
-          "url": "https://github.com/chmulato/caracore-transporte-releases/releases/tag/v1.0.0",
-          "sha256": null
+          "url": "https://github.com/chmulato/caracore-transporte-releases/releases/download/v1.0.0/SHA256SUMS.txt",
+          "sha256": "dc0e58eb418686259073c5eb143a39c69d34e8453576d527126cfc37ab47ad51"
+        },
+        {
+          "rotulo": "Windows — instalador (.msi)",
+          "plataforma": "windows",
+          "principal": false,
+          "url": "https://github.com/chmulato/caracore-transporte-releases/releases/download/v1.0.0/cso-transporte-1.0.0-windows.msi",
+          "sha256": "a54414caf69707de8527d51de1756749931e80826011e898649474bd2567ffc5"
+        },
+        {
+          "rotulo": "Linux — instalador (.deb)",
+          "plataforma": "linux",
+          "principal": false,
+          "url": "https://github.com/chmulato/caracore-transporte-releases/releases/download/v1.0.0/cso-transporte-1.0.0-linux-amd64.deb",
+          "sha256": "b3f67da1c42427def5d2efa01cbf6efb408af205b659ef5bdfb07b87fc1a9faf"
+        },
+        {
+          "rotulo": "Linux — instalador (.rpm)",
+          "plataforma": "linux",
+          "principal": false,
+          "url": "https://github.com/chmulato/caracore-transporte-releases/releases/download/v1.0.0/cso-transporte-1.0.0-linux-x86_64.rpm",
+          "sha256": "7eac11275f0bad4f79592eae3734fd062724239d8d6f8e0e8810de08d784e7c6"
         }
       ],
-      "sha256": [],
+      "sha256": [
+        {
+          "rotulo": "SHA-256 (Windows — setup .exe)",
+          "valor": "0caddc47a0ad3f05598c39604729ab317da10a21c91b6985839cf94f9c14fb6b"
+        }
+      ],
       "avisos": [
-        "O download é um pacote ZIP com a árvore do projeto e os lançadores, com o arquivo oficial de conferência na mesma página. Não é instalador .exe nem .msi: você descompacta a pasta e abre pelos lançadores que vêm nela, publicados para Windows e Linux.",
-        "O pacote não traz o programa compilado nem o Java embutido: na primeira subida o lançador pede mvn -DskipTests package, que precisa de Java 25 e Maven na máquina. A montagem é combinada com a Cara Core antes do primeiro uso.",
+        "Publicada em 06/12/2026: há quatro instaladores — Windows: setup .exe e .msi; Linux: .deb e .rpm — e um pacote ZIP portable, todos com tamanho e conferência na página da versão.",
+        "No instalador, o programa já vem montado: o .deb foi aberto aqui na loja e o ambiente de execução vai dentro, sem pedir ferramentas de programador. No ZIP, o ambiente Java não vem embutido e a primeira subida é combinada com a gente.",
+        "A homologação na máquina da empresa ainda não foi feita: baixe, confira o arquivo pelo SHA256SUMS.txt (com assinatura na mesma página) e fale com a gente antes do uso.",
         "O programa organiza entregas, clientes, entregadores, preços e avisos no dia a dia. Não faz roteirização automática, não mostra mapa e não rastreia o veículo em tempo real. Traz as telas de mensagens, mas o aviso automático ao cliente por WhatsApp ainda não está na 1.0.0.",
-        "Localizar o veículo pelo celular do motorista é frente separada, em desenvolvimento, com alvo em 08/11/2028.",
+        "Localizar o veículo pelo celular do motorista (Virtual Tracker) é frente separada, em desenvolvimento, com alvo em 08/11/2028.",
         "Os dados ficam no computador da empresa. A vitrine está em cso-transp.caracore.com.br."
       ]
     },

@@ -815,7 +815,7 @@
             </div>
             <div class="product-titles">
               <h3>CaraCore CSO Transportes</h3>
-              <span class="version-tag">v1.0.0 · pacote publicado em 06/12/2026</span>
+              <span class="version-tag">v1.0.0 · publicada em 06/12/2026 · Windows e Linux</span>
             </div>
           </div>
           <span class="status-badge status-disponivel">Disponível</span>
@@ -833,22 +833,34 @@
           <div><dt>Versão</dt><dd>v1.0.0</dd></div>
           <div><dt>Status</dt><dd>Disponível · publicado em 06/12/2026</dd></div>
           <div><dt>Plataforma</dt><dd>Windows e Linux</dd></div>
-          <div><dt>Download</dt><dd>Pacote ZIP na página oficial de releases</dd></div>
+          <div><dt>Download</dt><dd>4 instaladores (Windows e Linux) + ZIP portable</dd></div>
         </dl>
 
         <div class="specs-box">
-          <div class="spec-line"><i class="fas fa-box-archive"></i> <span><strong>Pacote</strong> — arquivo ZIP de 33.300.657 bytes, com o arquivo oficial de conferência na mesma página. Não é instalador .exe nem .msi: você descompacta a pasta e abre pelos lançadores que vêm nela, publicados para Windows e Linux — não há lançador para macOS na 1.0.0.</span></div>
-          <div class="spec-line"><i class="fas fa-desktop"></i> <span><strong>Primeira subida</strong> — o pacote não traz o programa compilado nem o Java embutido: o lançador avisa e pede <code>mvn -DskipTests package</code>, que precisa de Java 25 e Maven na máquina. A montagem é combinada com a Cara Core antes do primeiro uso.</span></div>
+          <div class="spec-line"><i class="fas fa-box-archive"></i> <span><strong>Instaladores</strong> — quatro na versão 1.0.0: Windows com setup .exe (103.462.912 bytes) e .msi (102.868.212 bytes); Linux com .deb (106.821.814 bytes) e .rpm (106.883.737 bytes). No instalador, o programa já vem montado: o .deb foi aberto aqui na loja e o ambiente de execução vai dentro, sem pedir ferramentas de programador.</span></div>
+          <div class="spec-line"><i class="fas fa-desktop"></i> <span><strong>ZIP portable</strong> — pacote de 33.300.657 bytes para quem prefere uma pasta solta. O ambiente Java não vem embutido no ZIP e a primeira subida é combinada com a gente.</span></div>
           <div class="spec-line"><i class="fas fa-circle-info"></i> <span>O foco é a operação de entregas: não faz roteirização automática, não mostra mapa e não rastreia o veículo em tempo real. Traz as telas de mensagens, mas o aviso automático ao cliente por WhatsApp ainda não está na 1.0.0. Localizar a frota pelo celular do motorista é frente separada, em desenvolvimento, com alvo em 08/11/2028.</span></div>
         </div>
 
         <div class="card-actions">
-          <a href="https://github.com/chmulato/caracore-transporte-releases/releases/latest" class="btn-download-primary" target="_blank" rel="noopener" title="Baixar o pacote do CSO Transportes 1.0.0">
-            <i class="fas fa-download"></i> Baixar o pacote 1.0.0
+          <a href="https://github.com/chmulato/caracore-transporte-releases/releases/download/v1.0.0/cso-transporte-1.0.0-windows-setup.exe" class="btn-download-primary" target="_blank" rel="noopener" title="Baixar o instalador do CSO Transportes 1.0.0 para Windows (setup .exe)">
+            <i class="fab fa-windows"></i> Baixar a versão 1.0.0 para Windows
           </a>
+
+          <div class="checksum-box">
+            <div>
+              <span class="hash-label">SHA-256 (Windows — setup .exe)</span>
+              <span class="hash-code">0caddc47a0ad3f05598c39604729ab317da10a21c91b6985839cf94f9c14fb6b</span>
+            </div>
+            <button class="btn-copy-hash" onclick="copyHash('0caddc47a0ad3f05598c39604729ab317da10a21c91b6985839cf94f9c14fb6b', this)" title="Copiar o SHA-256 do instalador Windows (setup .exe)">
+              <i class="fas fa-copy"></i>
+            </button>
+          </div>
+
           <div class="btn-alt-downloads">
+            <a href="https://github.com/chmulato/caracore-transporte-releases/releases/download/v1.0.0/cso-transporte-1.0.0.zip" class="btn-sub-dl" target="_blank" rel="noopener" title="Baixar o ZIP portable 1.0.0 (Windows e Linux)"><i class="fas fa-box-archive"></i> ZIP portable</a>
             <a href="https://cso-transp.caracore.com.br/disponibilidade.html" class="btn-sub-dl" target="_blank" rel="noopener" title="Ver o que vem no pacote do CSO Transportes"><i class="fas fa-eye"></i> O que vem no pacote</a>
-            <a href="https://github.com/chmulato/caracore-transporte-releases/releases/tag/v1.0.0" class="btn-sub-dl" target="_blank" rel="noopener" title="Arquivo oficial de conferência publicado com o pacote 1.0.0"><i class="fas fa-clipboard-check"></i> Arquivo de conferência</a>
+            <a href="https://github.com/chmulato/caracore-transporte-releases/releases/download/v1.0.0/SHA256SUMS.txt" class="btn-sub-dl" target="_blank" rel="noopener" title="Lista de SHA-256 dos arquivos da versão 1.0.0"><i class="fas fa-clipboard-check"></i> Arquivo de conferência</a>
           </div>
         </div>
 
