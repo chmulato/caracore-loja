@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "atualizado": "2026-12-06",
+  "atualizado": "2026-12-08",
   "moeda": "BRL",
   "produtos": [
     {
@@ -276,8 +276,8 @@
     {
       "ancora": "eco",
       "produto": "CaraCore Eco",
-      "versao": "v1.0.1",
-      "rotuloVersao": "v1.0.1 · Android 7.0+ (API 24) · APK assinado",
+      "versao": "v1.0.3",
+      "rotuloVersao": "v1.0.3 · Android 7.0+ (API 24) · APK assinado",
       "estagio": "disponivel",
       "categoria": "satelite",
       "plataformas": ["android"],
@@ -288,20 +288,20 @@
           "rotulo": "APK (Android)",
           "plataforma": "android",
           "principal": true,
-          "url": "eco/caracore-eco-1.0.1.apk",
-          "sha256": "9aded61768708183dc1b8c087036e0a7370617fccebd00da8b183248e930ddfa"
+          "url": "eco/caracore-eco-1.0.3.apk",
+          "sha256": "12608f4bc73e2346040c5b07ec799145ea8fcfa27969fd98512c18256f03c9f4"
         }
       ],
       "sha256": [
         {
-          "rotulo": "SHA-256 (caracore-eco-1.0.1.apk)",
-          "valor": "9aded61768708183dc1b8c087036e0a7370617fccebd00da8b183248e930ddfa"
+          "rotulo": "SHA-256 (caracore-eco-1.0.3.apk)",
+          "valor": "12608f4bc73e2346040c5b07ec799145ea8fcfa27969fd98512c18256f03c9f4"
         }
       ],
       "avisos": [
-        "1.0.1 de 30/11/2026 é o único pacote oferecido nesta central. A 1.0.0, de 29/11/2026, tinha falha ao abrir no aparelho e foi retirada da oferta em 06/12/2026 (a release no GitHub virou rascunho). A mesma chave assina os dois pacotes, e a impressão do certificado dos dois está publicada (eco/CERT-FINGERPRINT-1.0.1.txt e eco/CERT-FINGERPRINT.txt).",
-        "A 1.0.1 entra por cima da 1.0.0 sem desinstalar antes, porque a mesma chave assina os dois pacotes — medido no aparelho de teste (adb install -r = Success). Que os registros já gravados continuam intactos ainda não foi ensaiado em aparelho.",
-        "O aviso de atualização dentro do app ainda está desarmado nesta build: a versão nova continua saindo aqui, na central.",
+        "1.0.3 de 08/12/2026 é o pacote do botão de download. A 1.0.1, de 30/11/2026, segue disponível nesta central como versão anterior (226.192 bytes, 9aded617…), e a 1.0.0, de 29/11/2026, tinha falha ao abrir no aparelho e foi retirada da oferta em 06/12/2026 (a release no GitHub virou rascunho). A mesma chave assina os três pacotes, e a impressão do certificado está publicada (eco/CERT-FINGERPRINT-1.0.3.txt, eco/CERT-FINGERPRINT-1.0.1.txt e eco/CERT-FINGERPRINT.txt).",
+        "A 1.0.3 entra por cima da 1.0.1 (e da 1.0.0) sem desinstalar antes, porque a mesma chave assina os pacotes — medido no aparelho de teste (adb install -r = Success), com os registros anteriores preservados (16 de 16 linhas) e zero falhas fatais na abertura. O banco de cobertura (eco_cobertura.db) nasce na primeira abertura, sem tocar no banco antigo.",
+        "O aviso de atualização dentro do app ainda não está incluído nesta build: a versão nova continua saindo aqui, na central.",
         "Instalar fora da Play Store exige autorizar fontes desconhecidas no aparelho. SmartScreen, Defender e antivírus são avisos do Windows e não se aplicam ao APK.",
         "Gratuito e de código aberto (MIT). A vitrine está em eco.caracore.com.br."
       ]
