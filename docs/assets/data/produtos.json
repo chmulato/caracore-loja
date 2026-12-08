@@ -303,7 +303,8 @@
         "A 1.0.3 entra por cima da 1.0.1 (e da 1.0.0) sem desinstalar antes, porque a mesma chave assina os pacotes — medido no aparelho de teste (adb install -r = Success), com os registros anteriores preservados (16 de 16 linhas) e zero falhas fatais na abertura. O banco de cobertura (eco_cobertura.db) nasce na primeira abertura, sem tocar no banco antigo.",
         "O aviso de atualização dentro do app ainda não está incluído nesta build: a versão nova continua saindo aqui, na central.",
         "Instalar fora da Play Store exige autorizar fontes desconhecidas no aparelho. SmartScreen, Defender e antivírus são avisos do Windows e não se aplicam ao APK.",
-        "Gratuito e de código aberto (MIT). A vitrine está em eco.caracore.com.br."
+        "Gratuito e de código aberto (MIT). A vitrine está em eco.caracore.com.br.",
+        "A próxima versão do CaraCore Eco tem lançamento previsto para 30/12/2026. É data de alvo da linha de trabalho, não pacote publicado: até que o arquivo exista, o que se baixa aqui é a 1.0.3."
       ]
     },
     {
