@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "atualizado": "2026-12-10",
+  "atualizado": "2026-12-11",
   "moeda": "BRL",
   "produtos": [
     {
@@ -276,8 +276,8 @@
     {
       "ancora": "eco",
       "produto": "CaraCore Eco",
-      "versao": "v1.0.6",
-      "rotuloVersao": "v1.0.6 · Android 7.0+ (API 24) · APK assinado",
+      "versao": "v1.0.7",
+      "rotuloVersao": "v1.0.7 · Android 7.0+ (API 24) · APK assinado",
       "estagio": "disponivel",
       "categoria": "satelite",
       "plataformas": ["android"],
@@ -288,23 +288,23 @@
           "rotulo": "APK (Android)",
           "plataforma": "android",
           "principal": true,
-          "url": "eco/caracore-eco-1.0.6.apk",
-          "sha256": "57a04d27d22610d80de65202c377f6290a97ad034fc985941ec4706c992c6b03"
+          "url": "eco/caracore-eco-1.0.7.apk",
+          "sha256": "eb1e3f91e522d12513e7f73c2cb5203f48581d850f27291408e1bebd413fe9a5"
         }
       ],
       "sha256": [
         {
-          "rotulo": "SHA-256 (caracore-eco-1.0.6.apk)",
-          "valor": "57a04d27d22610d80de65202c377f6290a97ad034fc985941ec4706c992c6b03"
+          "rotulo": "SHA-256 (caracore-eco-1.0.7.apk)",
+          "valor": "eb1e3f91e522d12513e7f73c2cb5203f48581d850f27291408e1bebd413fe9a5"
         }
       ],
       "avisos": [
-        "1.0.6 de 09/12/2026 é o único pacote servido nesta central. As anteriores — 1.0.5 (3.413.956 bytes), 1.0.4 (3.411.536 bytes), 1.0.3 (3.388.829 bytes) e 1.0.1 (226.192 bytes) — ficam nas releases do GitHub (github.com/chmulato/caracore-eco/releases), com o SHA-256 de cada arquivo, e a 1.0.0, de 29/11/2026, tinha falha ao abrir no aparelho e foi retirada da oferta em 06/12/2026 (a release no GitHub ficou como rascunho). A mesma chave assina os seis pacotes, e a impressão do certificado está publicada em eco/CERT-FINGERPRINT-1.0.6.txt.",
-        "A 1.0.6 entra por cima da 1.0.5 (e das anteriores) sem desinstalar antes, porque a mesma chave assina os pacotes — o ensaio de instalação por cima mais recente foi o da 1.0.3 sobre a 1.0.1, em 08/12/2026 (adb install -r = Success), com os registros anteriores preservados (16 de 16 linhas) e zero falhas fatais na abertura. A instalação da 1.0.6 por cima da 1.0.5 ainda não foi ensaiada em aparelho. O banco de cobertura sobe de esquema na primeira abertura, sem tocar no banco antigo.",
+        "1.0.7 de 11/12/2026 é o único pacote servido nesta central. As anteriores — 1.0.6 (3.417.188 bytes), 1.0.5 (3.413.956 bytes), 1.0.4 (3.411.536 bytes), 1.0.3 (3.388.829 bytes) e 1.0.1 (226.192 bytes) — ficam nas releases do GitHub (github.com/chmulato/caracore-eco/releases), com o SHA-256 de cada arquivo, e a 1.0.0, de 29/11/2026, tinha falha ao abrir no aparelho e foi retirada da oferta em 06/12/2026 (a release no GitHub ficou como rascunho). A mesma chave assina os sete pacotes, e a impressão do certificado está publicada em eco/CERT-FINGERPRINT-1.0.7.txt.",
+        "A 1.0.7 entra por cima da 1.0.6 (e das anteriores) sem desinstalar antes, porque a mesma chave assina os pacotes — o ensaio de instalação por cima mais recente foi o da 1.0.3 sobre a 1.0.1, em 08/12/2026 (adb install -r = Success), com os registros anteriores preservados (16 de 16 linhas) e zero falhas fatais na abertura. A instalação da 1.0.7 por cima da 1.0.6 ainda não foi ensaiada em aparelho. O banco de cobertura sobe de esquema na primeira abertura, sem tocar no banco antigo.",
         "O cliente de atualização está incluído nesta build, mas o aviso de novidade dentro do app ainda não aparece porque o servidor de versões entrega um manifesto simples, sem o envelope assinado que o app exige. A versão nova continua saindo aqui, na central.",
         "Instalar fora da Play Store exige autorizar fontes desconhecidas no aparelho. SmartScreen, Defender e antivírus são avisos do Windows e não se aplicam ao APK.",
         "Gratuito e de código aberto (MIT). A vitrine está em eco.caracore.com.br.",
-        "A próxima versão do CaraCore Eco tem lançamento previsto para 30/12/2026. É data de alvo da linha de trabalho, não pacote publicado: até que o arquivo exista, o que se baixa aqui é a 1.0.6."
+        "A próxima versão do CaraCore Eco tem lançamento previsto para 30/12/2026. É data de alvo da linha de trabalho, não pacote publicado: até que o arquivo exista, o que se baixa aqui é a 1.0.7."
       ]
     },
     {
