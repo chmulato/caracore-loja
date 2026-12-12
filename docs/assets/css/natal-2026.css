@@ -4,8 +4,8 @@
    Só decoração — nenhuma versão, tamanho, hash, preço, data ou estado de
    disponibilidade muda por este arquivo, e nada aqui carrega recurso externo.
 
-   Opt-in por elemento: recebem `.cc-natal` os cartões #oidc, #circuito e #ete.
-   Os demais, inclusive BioReator 4.0 e A Rebeldia da Mecatrônica, seguem como
+   Opt-in por elemento: recebem `.cc-natal` os cartões #oidc, #circuito, #ete e
+   #bioreator40. Os demais, inclusive A Rebeldia da Mecatrônica, seguem como
    estavam. O arquivo é lido depois de `central-theme.css`, então o seletor de
    tema escuro aqui vence o fundo do cartão sem reescrevê-lo. */
 
