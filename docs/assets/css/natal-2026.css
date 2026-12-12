@@ -295,3 +295,161 @@ html[data-theme="dark"] .cc-presentes-versao {
     display: none;
   }
 }
+
+/* Faixa temporaria de Natal e Ano Novo (12/12/2026 -> 02/01/2027).
+   A vigencia e decidida por assets/js/natal-banner.js; sem JS a faixa
+   nasce com `hidden` e nao aparece. Fora da janela nada sobra: sem
+   margem, sem espaco reservado, sem elemento que ocupe linha.
+   Decorativa: versao, tamanho, hash, preco e estado nao dependem dela. */
+
+.cc-natal-banner[hidden] {
+  display: none;
+}
+
+.cc-natal-banner {
+  width: 100%;
+  background: var(--cc-surface-soft);
+  border-bottom: 1px solid var(--cc-border);
+  position: relative;
+}
+
+.cc-natal-banner::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    rgba(31, 77, 61, 0) 0%,
+    var(--cc-natal-pin) 14%,
+    var(--cc-natal-latao) 50%,
+    var(--cc-natal-pin) 86%,
+    rgba(31, 77, 61, 0) 100%
+  );
+}
+
+.cc-natal-banner-caixa {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0.8rem clamp(1rem, 2.4vw, 1.75rem) 0.9rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 1.25rem;
+}
+
+.cc-natal-banner-eyebrow {
+  margin: 0;
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cc-natal-pin);
+}
+
+.cc-natal-banner-eyebrow::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 999px;
+  background: var(--cc-natal-latao);
+}
+
+.cc-natal-banner-convite {
+  margin: 0;
+  flex: 1 1 22rem;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: var(--cc-ink-soft);
+}
+
+.cc-natal-banner-chips {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.cc-natal-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+  padding: 0.3rem 0.85rem;
+  border: 1px solid var(--cc-natal-pin);
+  border-radius: 999px;
+  color: var(--cc-natal-pin);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.cc-natal-chip:hover {
+  background: var(--cc-natal-pin);
+  color: #ffffff;
+}
+
+.cc-natal-chip:focus-visible {
+  background: var(--cc-natal-pin);
+  color: #ffffff;
+  outline: 2px solid var(--cc-natal-latao);
+  outline-offset: 2px;
+}
+
+html[data-theme="dark"] .cc-natal-banner {
+  background: #111827;
+  border-bottom-color: #1f2937;
+}
+
+html[data-theme="dark"] .cc-natal-banner-eyebrow {
+  color: #7eb89c;
+}
+
+html[data-theme="dark"] .cc-natal-banner-convite {
+  color: #94a3b8;
+}
+
+html[data-theme="dark"] .cc-natal-chip {
+  border-color: #7eb89c;
+  color: #cfe8dc;
+}
+
+html[data-theme="dark"] .cc-natal-chip:hover,
+html[data-theme="dark"] .cc-natal-chip:focus-visible {
+  background: #7eb89c;
+  color: #0f172a;
+}
+
+@media (max-width: 760px) {
+  .cc-natal-banner-caixa {
+    padding-top: 0.75rem;
+    padding-bottom: 0.85rem;
+  }
+
+  .cc-natal-banner-convite {
+    flex-basis: 100%;
+  }
+}
+
+@media print {
+  .cc-natal-banner {
+    display: none;
+  }
+}
+
+/* O cartao alcancado por um atalho da faixa recebe o realce :target que a
+   loja ja tem (central-theme.css); o deslocamento evita que o header fixo
+   cubra o topo do cartao. Vale so para o alvo ancorado. */
+.product-card:target {
+  scroll-margin-top: 6rem;
+}
