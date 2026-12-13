@@ -590,19 +590,19 @@
           "plataforma": "web",
           "principal": false,
           "url": "https://eng.caracore.com.br/romance_instrutivo.pdf",
-          "sha256": "ddb57a9390e465133863035aeb32d3130a42a7d25e1a4a825ba3f78cc7b86358"
+          "sha256": "975618ee90c28555bbaca93fc3030702124443bb96b74bb7f0d2a7e1098a979b"
         }
       ],
       "sha256": [
         {
           "rotulo": "SHA-256 (romance_instrutivo.pdf)",
-          "valor": "ddb57a9390e465133863035aeb32d3130a42a7d25e1a4a825ba3f78cc7b86358"
+          "valor": "975618ee90c28555bbaca93fc3030702124443bb96b74bb7f0d2a7e1098a979b"
         }
       ],
       "avisos": [
         "Romance instrutivo de tecnologia e sociedade: 13 capítulos e 3 apêndices.",
         "Leitura online e PDF abertos; o app Universo Rebeldia está em piloto.",
-        "O PDF tem 19.258.616 bytes e fica no site do livro, não nesta central.",
+        "O PDF tem 19.258.602 bytes e fica no site do livro, não nesta central.",
         "Produto educacional da Cara Core Informática; não consome a cota de Agent."
       ]
     },
