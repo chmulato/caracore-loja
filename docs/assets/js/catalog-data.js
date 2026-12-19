@@ -205,7 +205,7 @@
         loja: 'circuito.caracore.com.br',
         url: 'https://circuito.caracore.com.br/',
         portfolio: 'portfolio.html#circuito-python',
-        nota: 'Executável apenas Windows, sem assinatura digital.'
+        nota: 'Canal principal é o PWA no navegador; o executável é apenas Windows, sem assinatura digital.'
       },
       {
         id: 'rebeldia-mecatronica',
