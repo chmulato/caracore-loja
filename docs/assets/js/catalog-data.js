@@ -149,7 +149,7 @@
         categoria: 'satelite',
         estagio: 'disponivel',
         versao: 'v1.2.3',
-        detalhe: 'Canal público Ouro 4.0. Roda no navegador (PWA); instaladores legados v1.2.3.',
+        detalhe: 'Canal público Ouro 4.0. Roda no navegador (PWA v1.2.4 · build da oficina, sem release publicada); instaladores legados v1.2.3.',
         free: 'Edição Free.',
         pago: 'Módulo mineração Premium.',
         preco: 'R$ 29,90 (módulo Premium)',
