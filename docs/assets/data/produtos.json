@@ -463,8 +463,8 @@
     {
       "ancora": "bioreator40",
       "produto": "BioReator 4.0",
-      "versao": "1.1.1",
-      "rotuloVersao": "Community 1.1.1 · Windows",
+      "versao": "1.1.2",
+      "rotuloVersao": "Community 1.1.2 · Windows",
       "estagio": "disponivel",
       "categoria": "satelite",
       "plataformas": ["windows"],
@@ -475,33 +475,33 @@
           "rotulo": "Windows x64 (.MSI)",
           "plataforma": "windows",
           "principal": true,
-          "url": "https://github.com/chmulato/caracore-ru-releases/releases/download/bioreator-1.1.1/BioReator40-1.1.1.msi",
-          "sha256": "6eb0dd01006304d78c74f185345711bc8d4e135b03443d2ab583379338b04b21"
+          "url": "https://github.com/chmulato/caracore-ru-releases/releases/download/bioreator-1.1.2/BioReator40-1.1.2.msi",
+          "sha256": "6a00a856f766f716d7505813cc1b5e35bb452113c8c582d863ba9600b1ad42d8"
         },
         {
           "rotulo": "Windows x64 (.ZIP)",
           "plataforma": "windows",
           "principal": false,
-          "url": "https://github.com/chmulato/caracore-ru-releases/releases/download/bioreator-1.1.1/BioReator40-1.1.1-windows-x64.zip",
-          "sha256": "b36d18a0fae828f359db3c2a6509ad519849e560487d0ebbfaa3c3c85e09e1d7"
+          "url": "https://github.com/chmulato/caracore-ru-releases/releases/download/bioreator-1.1.2/BioReator40-1.1.2-windows-x64.zip",
+          "sha256": "9ca24c2a7f22dc7dfe7111d1b004df6a23e6ff8fa76d51591484024427dbd346"
         }
       ],
       "sha256": [
         {
           "rotulo": "SHA-256 do MSI",
-          "valor": "6eb0dd01006304d78c74f185345711bc8d4e135b03443d2ab583379338b04b21"
+          "valor": "6a00a856f766f716d7505813cc1b5e35bb452113c8c582d863ba9600b1ad42d8"
         },
         {
           "rotulo": "SHA-256 do ZIP",
-          "valor": "b36d18a0fae828f359db3c2a6509ad519849e560487d0ebbfaa3c3c85e09e1d7"
+          "valor": "9ca24c2a7f22dc7dfe7111d1b004df6a23e6ff8fa76d51591484024427dbd346"
         },
         {
           "rotulo": "SHA-256 do EXE dentro do ZIP",
-          "valor": "88eb22c17b547ded71aed275021bfbbd4121b171cbaba4373dfdca96c11a609a"
+          "valor": "a0f40ae2390627ae68d1664df389a4afb8c2159f99e679785cc9648e0e0f81a7"
         }
       ],
       "avisos": [
-        "Community 1.1.1 publicada em 13/10/2026.",
+        "Community 1.1.2 publicada em 17/12/2026.",
         "Premium em 18/06/2027, sem preço e sem PIX.",
         "MSI, ZIP e EXE sem assinatura digital."
       ]
