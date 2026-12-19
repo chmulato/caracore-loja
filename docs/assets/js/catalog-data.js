@@ -68,8 +68,8 @@
         nome: 'CaraCore PDV Java',
         categoria: 'nucleo',
         estagio: 'disponivel',
-        versao: 'v4.0.0 (lançada em 08/11/2026) · v3.2.12-free (versão anterior)',
-        detalhe: 'A v4.0.0 é a versão indicada para operar desde 08/11/2026, para Windows x64, com o banco da 3.2.12 migrado na primeira abertura; a 3.2.12-free é a versão anterior, última da linha 3.2.x, com manutenção encerrada em 08/11/2026.',
+        versao: 'v4.1.0 (publicada em 19/12/2026) · v3.2.12-free (versão anterior)',
+        detalhe: 'A v4.1.0 é a versão indicada para operar desde 19/12/2026, para Windows x64 (instalador .msi e ZIP portátil) e Linux x64 (.tar.gz), com o banco da 3.2.12 migrado na primeira abertura; a 3.2.12-free é a versão anterior, última da linha 3.2.x, com manutenção encerrada em 08/11/2026.',
         free: 'Até 100 vendas/mês, 100 produtos, 1 operador, 4 vendedores e 1 loja.',
         pago: 'Premium: sem teto de vendas, produtos e operadores.',
         preco: 'R$ 79,90/mês',
@@ -294,7 +294,7 @@
      */
     notas: [
       'Marca: "Cara Core Informática" nomeia a empresa; "CaraCore" é prefixo de produto (CaraCore PDV, CaraCore Hub, CaraCore CSO, CaraCore Seed), como nos instaladores e nas lojas.',
-      'Duas linhas PDV, dois nomes: "CaraCore PDV Java" (web local; v4.0.0 atual e 3.2.12-free anterior) e "CaraCore PDV Rust (piloto)" (desktop). Nenhuma substitui a outra.',
+      'Duas linhas PDV, dois nomes: "CaraCore PDV Java" (web local; v4.1.0 atual e 3.2.12-free anterior) e "CaraCore PDV Rust (piloto)" (desktop). Nenhuma substitui a outra.',
       'Produto educacional e oferta institucional: "Reino OIDC" ensina identidade e login; "Área 51" licencia identidade e acesso institucional.',
       '"Área 51" do catálogo é o produto em area51.caracore.com.br; a área restrita do site (secure/) é outro destino.',
       '"Minerador 4.0" é o único nome público; "ETE" descreve o domínio de aplicação e não é um segundo produto.',

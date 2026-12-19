@@ -48,7 +48,7 @@
       ],
       "avisos": [
         "Versão anterior, última da linha 3.2.x, com os pacotes ainda disponíveis; manutenção de transição encerrada em 08/11/2026.",
-        "A versão indicada para operar hoje é a v4.0.0, para Windows x64.",
+        "A versão indicada para operar hoje é a v4.1.0, para Windows x64 e Linux x64.",
         "Homologação em andamento; ressalvas publicadas na wiki do PDV.",
         "Sem assinatura digital nos três ZIPs.",
         "Requer JDK 25 instalado: o Java não vem embutido."
@@ -57,36 +57,58 @@
     {
       "ancora": "pdv-v4",
       "produto": "CaraCore PDV 4",
-      "versao": "v4.0.0",
-      "rotuloVersao": "v4.0.0 · 06/11/2026 · Windows x64 · lançada em 08/11/2026",
+      "versao": "v4.1.0",
+      "rotuloVersao": "v4.1.0 · 19/12/2026 · Windows x64 e Linux x64",
       "estagio": "disponivel",
       "categoria": "nucleo",
-      "plataformas": ["windows"],
+      "plataformas": ["windows", "linux"],
       "loja": "https://pdv.caracore.com.br",
       "wiki": "https://wiki.caracore.com.br/projeto-pdv.html",
       "downloads": [
         {
-          "rotulo": "Windows x64 (.ZIP)",
+          "rotulo": "Windows x64 (.MSI, instalador por usuário)",
           "plataforma": "windows",
           "principal": true,
-          "url": "https://github.com/chmulato/caracore-pdv4-releases/releases/download/v4.0.0/CaraCore-PDV-4.0.0-qute-portable-windows-x64.zip",
-          "sha256": "9557e0b16d77a85e0bb68971eb0e8710356977261337a8c1c05593e893d81eac"
+          "url": "https://github.com/chmulato/caracore-pdv4-releases/releases/download/v4.1.0/CaraCore-PDV-4.1.0-qute-portable-windows-x64.msi",
+          "sha256": "58a8a6a5c29607cacce064c5e376678648afb1acc529089f0ce0e71ba8f96af5"
+        },
+        {
+          "rotulo": "Windows x64 (.ZIP, portátil)",
+          "plataforma": "windows",
+          "principal": false,
+          "url": "https://github.com/chmulato/caracore-pdv4-releases/releases/download/v4.1.0/CaraCore-PDV-4.1.0-qute-portable-windows-x64.zip",
+          "sha256": "92c33c3565c492886da2eebdca926f736374c102e9ccb48c359daa02760bba85"
+        },
+        {
+          "rotulo": "Linux x64 (.TAR.GZ)",
+          "plataforma": "linux",
+          "principal": false,
+          "url": "https://github.com/chmulato/caracore-pdv4-releases/releases/download/v4.1.0/CaraCore-PDV-4.1.0-qute-portable-linux-x64.tar.gz",
+          "sha256": "ad979b5111ec716b99ddc776d9e88c9ee5b22effb8367a6c9c3abf33b06fc3f7"
         }
       ],
       "sha256": [
         {
-          "rotulo": "SHA-256 (Windows x64)",
-          "valor": "9557e0b16d77a85e0bb68971eb0e8710356977261337a8c1c05593e893d81eac"
+          "rotulo": "SHA-256 (Windows x64, .MSI)",
+          "valor": "58a8a6a5c29607cacce064c5e376678648afb1acc529089f0ce0e71ba8f96af5"
+        },
+        {
+          "rotulo": "SHA-256 (Windows x64, .ZIP)",
+          "valor": "92c33c3565c492886da2eebdca926f736374c102e9ccb48c359daa02760bba85"
+        },
+        {
+          "rotulo": "SHA-256 (Linux x64, .TAR.GZ)",
+          "valor": "ad979b5111ec716b99ddc776d9e88c9ee5b22effb8367a6c9c3abf33b06fc3f7"
         }
       ],
       "avisos": [
-        "Lançada em 08/11/2026; a 3.2.12-free é a versão anterior, com manutenção de transição encerrada na mesma data.",
+        "Publicada em 19/12/2026 pelo canal oficial de atualização do PDV (pdv-v4): o app avisa no dashboard e baixa o arquivo conferido por hash e assinatura. A 3.2.12-free é a versão anterior.",
         "Backup antes de migrar: copie %APPDATA%\\caracore\\caracore-pdv.db para data\\caracore-pdv.db na pasta da v4 antes da primeira abertura; o esquema sobe de 047 para 052 e não volta atrás.",
-        "T032 17/17, matriz 11/11 (a medição de desempenho, M11, não foi feita), banco 3.2.12 migrado 9/9 e sonda de promessas 20 aprovadas, 0 reprovadas, 1 não coberta, 0 bloqueadas — medidos neste ZIP em 06/11/2026. SCA por OSV de 06/11/2026 (275 pacotes, 1 achado alto triado por byte); NVD não medido.",
-        "Sem assinatura Authenticode; o SHA256SUMS.txt tem duas assinaturas Ed25519. Não desative SmartScreen, Defender ou antivírus.",
+        "T032 17/17, matriz 11/11 (a medição de desempenho, M11, não foi feita), banco 3.2.12 migrado 9/9 e sonda de promessas 20 aprovadas, 0 reprovadas, 1 não coberta, 0 bloqueadas — medidos no ZIP da v4.0.0, em 06/11/2026; o corte v4.1.0 não passou desta bateria nesta rodada. SCA por OSV de 06/11/2026 (275 pacotes, 1 achado alto triado por byte); NVD não medido.",
+        "Sem assinatura Authenticode. O SHA256SUMS.txt assinado (duas chaves Ed25519) cobre o corte Windows (.msi e .zip); o hash do .tar.gz do Linux é publicado na release e conferido à parte. Não desative SmartScreen, Defender ou antivírus.",
         "Venda finalizada não pode ser cancelada nem editada; numa loja migrada da 3.2.12 não existe estorno de venda paga.",
-        "A atualização é avisada no dashboard e baixada pelo próprio app; a aplicação do pacote é manual.",
-        "Java 25 vem dentro do ZIP; Windows 10/11 x64 com Microsoft Edge."
+        "A atualização é avisada no dashboard e baixada pelo próprio app; a aplicação do pacote no Windows é manual, e no Linux a instalação é pelo iniciar_pdv.sh.",
+        "Java 25 vem dentro do pacote; Windows 10/11 x64 com Microsoft Edge; o corte Linux x64 é de instalação manual."
       ]
     },
     {
@@ -99,7 +121,7 @@
       "loja": "https://download.caracore.com.br/download.html#gaspar",
       "wiki": "https://wiki.caracore.com.br/gaspar/index.html",
       "avisos": [
-        "Ferramenta do PDV 4 com instalação separada: o PDV 4.0.0 publicado ainda não chama o Gaspar. A chamada é uma possibilidade futura, sem compromisso de inclusão na v4.1.0 e sem data definida.",
+        "Ferramenta do PDV 4 com instalação separada: o PDV 4 publicado ainda não chama o Gaspar — hoje quem chama o envio é você no painel dele. A chamada é uma possibilidade futura, sem compromisso de inclusão na v4.2.0 e sem data definida.",
         "O recado no celular é opcional e chamado por você no painel do Gaspar: só envia com o aplicativo do celular, instalado por cabo, fora da Play Store, pareado na mesma rede Wi-Fi.",
         "O número aparece mascarado na tela e o recado viaja cifrado até o aplicativo do celular. Já vem de fábrica com teto de 20 envios por minuto e 300 por dia, e o botão «Apagar histórico» remove tudo.",
         "Sem assinatura digital nos instaladores: o SmartScreen do Windows pode avisar. Não desative SmartScreen, Defender ou antivírus.",
