@@ -424,7 +424,7 @@
       "ancora": "ete",
       "produto": "Minerador ETE 4.0",
       "versao": "v1.2.3",
-      "rotuloVersao": "v1.2.3 · Web (PWA), Windows, Linux e macOS",
+      "rotuloVersao": "PWA v1.2.4 · instaladores v1.2.3 · Windows, Linux e macOS",
       "estagio": "disponivel",
       "categoria": "satelite",
       "plataformas": ["web", "windows", "linux", "macos"],
