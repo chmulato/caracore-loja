@@ -424,17 +424,23 @@
       "ancora": "ete",
       "produto": "Minerador ETE 4.0",
       "versao": "v1.2.3",
-      "rotuloVersao": "v1.2.3 · Windows, Linux, macOS",
+      "rotuloVersao": "v1.2.3 · Web (PWA), Windows, Linux e macOS",
       "estagio": "disponivel",
       "categoria": "satelite",
-      "plataformas": ["windows", "linux", "macos"],
+      "plataformas": ["web", "windows", "linux", "macos"],
       "loja": "https://ete.caracore.com.br",
       "wiki": "https://wiki.caracore.com.br/projeto-minerador.html",
       "downloads": [
         {
+          "rotulo": "Navegador (PWA)",
+          "plataforma": "web",
+          "principal": true,
+          "url": "https://ete.caracore.com.br/minerador40/"
+        },
+        {
           "rotulo": "Windows (.EXE)",
           "plataforma": "windows",
-          "principal": true,
+          "principal": false,
           "url": "https://github.com/chmulato/caracore-ete-releases/releases/download/v1.2.3/Minerador40-windows-x64.exe",
           "sha256": "20645ab524ea0fa5579fa8f3b89f4b729a1fd32e9bd97c7cc6845cf1993ba791"
         },
@@ -479,24 +485,30 @@
         }
       ],
       "avisos": [
-        "Versão publicada para Windows, Linux e macOS."
+        "Roda no navegador como PWA (ete.caracore.com.br/minerador40/); instaladores legados v1.2.3 para Windows, Linux e macOS."
       ]
     },
     {
       "ancora": "bioreator40",
       "produto": "BioReator 4.0",
       "versao": "1.1.2",
-      "rotuloVersao": "Community 1.1.2 · Windows",
+      "rotuloVersao": "Community 1.1.2 · Web (PWA) e Windows",
       "estagio": "disponivel",
       "categoria": "satelite",
-      "plataformas": ["windows"],
+      "plataformas": ["web", "windows"],
       "loja": "https://ru.caracore.com.br/bioreator.html",
       "wiki": "https://wiki.caracore.com.br/projeto-bioreator.html",
       "downloads": [
         {
+          "rotulo": "Navegador (PWA)",
+          "plataforma": "web",
+          "principal": true,
+          "url": "https://ru.caracore.com.br/reactur/"
+        },
+        {
           "rotulo": "Windows x64 (.MSI)",
           "plataforma": "windows",
-          "principal": true,
+          "principal": false,
           "url": "https://github.com/chmulato/caracore-ru-releases/releases/download/bioreator-1.1.2/BioReator40-1.1.2.msi",
           "sha256": "6a00a856f766f716d7505813cc1b5e35bb452113c8c582d863ba9600b1ad42d8"
         },
@@ -523,6 +535,7 @@
         }
       ],
       "avisos": [
+        "Roda no navegador como PWA (simulador Reactur).",
         "Community 1.1.2 publicada em 17/12/2026.",
         "Premium em 18/06/2027, sem preço e sem PIX.",
         "MSI, ZIP e EXE sem assinatura digital."
@@ -532,17 +545,23 @@
       "ancora": "oidc",
       "produto": "Reino OIDC",
       "versao": "v2.0.2-free",
-      "rotuloVersao": "v2.0.2-free · OAuth 2.1",
+      "rotuloVersao": "v2.0.2-free · Web (PWA) e Windows",
       "estagio": "disponivel",
       "categoria": "educacao",
-      "plataformas": ["windows"],
+      "plataformas": ["web", "windows"],
       "loja": "https://oidc.caracore.com.br",
       "wiki": "https://wiki.caracore.com.br/projeto-reino.html",
       "downloads": [
         {
+          "rotulo": "Navegador (PWA)",
+          "plataforma": "web",
+          "principal": true,
+          "url": "https://oidc.caracore.com.br/"
+        },
+        {
           "rotulo": "Windows (2.0.2)",
           "plataforma": "windows",
-          "principal": true,
+          "principal": false,
           "url": "https://github.com/chmulato/caracore-oidc-releases/releases/download/v2.0.2-free/ReinoOIDC-2.0.2-free.exe",
           "sha256": "d5c6121e921dedab678b056129653870ebb6fbfa28a75b12074f3d4fbc131bcc"
         }
@@ -554,6 +573,7 @@
         }
       ],
       "avisos": [
+        "Roda no navegador como PWA em oidc.caracore.com.br.",
         "Três Eras gratuitas para estudo pessoal.",
         "Edição paga em desenvolvimento; sem pagamento nesta etapa.",
         "Sem SLA, certificação ou consultoria."
@@ -563,17 +583,23 @@
       "ancora": "circuito",
       "produto": "Circuito Ferradura",
       "versao": "v2.0.24",
-      "rotuloVersao": "v2.0.24 · Windows, macOS e HTML",
+      "rotuloVersao": "v2.0.24 · Web (PWA) e Windows",
       "estagio": "disponivel",
       "categoria": "educacao",
-      "plataformas": ["windows", "macos", "web"],
+      "plataformas": ["web", "windows"],
       "loja": "https://circuito.caracore.com.br",
       "wiki": "https://wiki.caracore.com.br/projeto-python.html",
       "downloads": [
         {
+          "rotulo": "Curso online (PWA)",
+          "plataforma": "web",
+          "principal": true,
+          "url": "https://circuito.caracore.com.br/curso/"
+        },
+        {
           "rotulo": "Windows (.EXE)",
           "plataforma": "windows",
-          "principal": true,
+          "principal": false,
           "url": "https://github.com/chmulato/caracore-circuito-releases/releases/download/v2.0.24/CircuitoFerradura.exe",
           "sha256": "eca7027c08d062f1fcbfb529092db53e5f30a3766d286ec448089c2f8734aa12"
         }
@@ -586,7 +612,7 @@
       ],
       "avisos": [
         "Executável Windows sem assinatura digital.",
-        "Pacotes macOS e HTML ficam na loja do produto."
+        "Curso online (PWA) em circuito.caracore.com.br/curso/."
       ]
     },
     {
