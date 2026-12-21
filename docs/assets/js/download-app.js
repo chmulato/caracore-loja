@@ -29,7 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* Grupos do catálogo, na ordem do catálogo canônico da matriz:
      Núcleo (quatro produtos principais) · Ferramenta do PDV 4 ·
-     Caixa em versão anterior e piloto · Produtos verticais · Educação ·
+     Caixa em versão anterior e piloto · Produtos verticais · Caracol Lab ·
      Infraestrutura · Em breve.
      O rótulo da página é comercial; o id vem de catalog-data.js. */
   const catalogGroups = [
@@ -58,15 +58,15 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 'produtos-verticais',
       eyebrow: 'Produtos verticais',
       title: 'Ferramentas de nicho',
-      description: 'Estação de tratamento, bioinsumos e medição de presença no recinto, cada um com sua loja ou pacote próprio.',
-      cards: ['ete', 'bioreator40', 'eco']
+      description: 'Medição de presença, fluxo e tempo de residência no recinto, com loja e pacote próprios.',
+      cards: ['eco']
     },
     {
-      id: 'educacao',
-      eyebrow: 'Educação',
-      title: 'Formação e estudo',
-      description: 'Lógica, identidade e leitura técnica.',
-      cards: ['circuito', 'oidc', 'rebeldia']
+      id: 'caracol-lab',
+      eyebrow: 'Caracol Lab - Ensino e Aprendizagem',
+      title: 'O grupo educacional da casa',
+      description: 'Circuito Ferradura, Reino OIDC, Minerador 4.0, BioReator 4.0 e o livro A Rebeldia da Mecatrônica: ferramentas e material da escola, sob o guarda-chuva Caracol Lab - Ensino e Aprendizagem, fora do catálogo Cara Core.',
+      cards: ['ete', 'oidc', 'circuito', 'rebeldia', 'bioreator40']
     },
     {
       id: 'infraestrutura',

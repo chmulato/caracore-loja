@@ -13,16 +13,12 @@
  *   usar "a definir", "sob proposta" ou "conferir na loja" — nunca estimar.
  * - Versões, datas, limites e ressalvas devem espelhar o AGENTS.md da matriz.
  * - Este arquivo é consumido por assets/js/catalog.js (tabela e legenda).
- *
- * Espelho de caracore-site/assets/js/catalog-data.js na matriz (atualizadoEm
- * 30/10/2026). Ao mudar nome, estágio ou versão no site principal, replique
- * aqui: é daqui que a Central de Downloads lê os selos de maturidade.
  */
 (function (global) {
   'use strict';
 
   var CATALOGO = {
-    atualizadoEm: '09/11/2026',
+    atualizadoEm: '16/12/2026',
 
     /**
      * Quatro estágios canônicos. Toda página da matriz usa estes rótulos.
@@ -56,7 +52,7 @@
      */
     categorias: [
       { id: 'nucleo', rotulo: 'Núcleo', descricao: 'PDV, CSO, Hub e Ink Agenda — os produtos principais.' },
-      { id: 'satelite', rotulo: 'Satélite', descricao: 'Verticais próprias que complementam o núcleo.' },
+      { id: 'complemento', rotulo: 'Complemento', descricao: 'Verticais próprias que complementam o núcleo.' },
       { id: 'educacao', rotulo: 'Educação', descricao: 'Formação, estudo e critério técnico.' },
       { id: 'institucional', rotulo: 'Institucional', descricao: 'Identidade, licenciamento e ferramentas internas.' },
       { id: 'garagem', rotulo: 'Garagem', descricao: 'Lançamento futuro, sem venda antecipada.' }
@@ -68,21 +64,69 @@
         nome: 'CaraCore PDV Java',
         categoria: 'nucleo',
         estagio: 'disponivel',
-        versao: 'v4.1.0 (publicada em 19/12/2026) · v3.2.12-free (versão anterior)',
-        detalhe: 'A v4.1.0 é a versão indicada para operar desde 19/12/2026, para Windows x64 (instalador .msi e ZIP portátil) e Linux x64 (.tar.gz), com o banco da 3.2.12 migrado na primeira abertura; a 3.2.12-free é a versão anterior, última da linha 3.2.x, com manutenção encerrada em 08/11/2026.',
+        versao: 'v4.1.0 (publicada em 19/12/2026, canal pdv-v4) · v3.2.12-free (versão anterior)',
+        detalhe: 'A v4.1.0 foi publicada em 19/12/2026 como release de infraestrutura da linha v4: corte Windows x64 (instalador .msi e ZIP portátil) e Linux x64 (.tar.gz), Java 25 embutido e lista de hashes assinada com duas chaves Ed25519 no canal pdv-v4; a v4.0.0 foi lançada em 08/11/2026 e segue publicada; a 3.2.12-free é a versão anterior, com a manutenção encerrada em 08/11/2026 e os pacotes ainda disponíveis.',
         free: 'Até 100 vendas/mês, 100 produtos, 1 operador, 4 vendedores e 1 loja.',
-        pago: 'Premium: sem teto de vendas, produtos e operadores.',
+        pago: 'Pro: sem os tetos do Free em vendas, produtos, operadores, vendedores e lojas.',
         preco: 'R$ 79,90/mês',
-        pagamento: 'Contratação pela loja; Premium sob demonstração.',
+        pagamento: 'Contratação pela loja; o Pro é apresentado sob demonstração.',
         loja: 'pdv.caracore.com.br',
         url: 'https://pdv.caracore.com.br/',
         portfolio: 'portfolio.html#caracore-pdv',
-        nota: 'Aplicação web local: na v4 o launcher abre no Edge e o banco fica em ./data; na 3.2.12, o navegador em localhost:8080/login. Não inclui PIX integrado nem NF-e/NFC-e no plano Free.'
+        nota: 'Frente de caixa Local-First: aplicação local no Windows, aberta pelo launcher no Edge, com banco em ./data. Sem PIX integrado nem NF-e/NFC-e na v4.1.0 publicada — no Free e no Pro. PIX (Mercado Pago) e NFC-e sob demanda (PlugNotas) são módulos do Plano Pro na v4.2.0, cada um ativado pela credencial do próprio provedor, com meta em 24/03/2027.'
+      },
+      {
+        id: 'cso',
+        nome: 'CaraCore CSO',
+        categoria: 'nucleo',
+        estagio: 'disponivel',
+        versao: 'Frotas em produção · Transportes v1.0.0',
+        detalhe: 'Auditoria operacional da frota; Frotas no ar desde 06/10/2026. Transportes com pacote 1.0.0 publicado em 06/12/2026; Virtual Tracker integrado em desenvolvimento (alvo 08/11/2028).',
+        free: 'Frotas: grátis até 3 veículos, sem cartão no cadastro.',
+        pago: 'Frotas: até 5, até 10 e até 50 veículos, com os mesmos recursos — muda só o limite. No Transportes, preço e condições ainda não estão definidos.',
+        preco: 'R$ 5,00 · R$ 10,00 · R$ 49,00/mês',
+        pagamento: 'Pix no Brasil e transferência internacional fora dele; o plano é liberado pela Cara Core depois da conferência do comprovante.',
+        loja: 'cso-transp.caracore.com.br',
+        url: 'https://cso-transp.caracore.com.br/',
+        portfolio: 'portfolio.html#caracore-cso',
+        nota: 'Não emite nota fiscal. Placa única e histórico por veículo (km, combustível e manutenção) dão lastro operacional à apuração de CBS/IBS. Sem GPS; uso online.'
+      },
+      {
+        id: 'hub',
+        nome: 'CaraCore Hub',
+        categoria: 'nucleo',
+        estagio: 'beta',
+        versao: 'v2.1.0-rc1.10',
+        detalhe: 'Pré-release Windows em ZIP portátil, unsigned, publicada em 07/11/2026; aceite de QA da rc1.10 pendente. GA em 06/04/2027.',
+        free: 'Free (Starter): até 150 pacotes em estoque e 300 pedidos por mês civil, com backup manual.',
+        pago: 'Pro: sem teto de estoque nem de volume, com backup automático.',
+        preco: 'R$ 79,90/mês',
+        pagamento: 'Sem checkout no aplicativo: o convite abre a conversa com a Cara Core e a ativação é um ato local do administrador.',
+        loja: 'hub.caracore.com.br',
+        url: 'https://hub.caracore.com.br/',
+        portfolio: 'portfolio.html#caracore-hub',
+        nota: 'Encomendas de Mercado Livre, Shopee e Temu. Amazon e B2W não são canais operacionais.'
+      },
+      {
+        id: 'ink',
+        nome: 'CaraCore Ink Agenda',
+        categoria: 'nucleo',
+        estagio: 'disponivel',
+        versao: 'v2.2.1',
+        detalhe: 'Desktop Windows e Linux desde 04/11/2026, metamórfico com os perfis Tatuagem, Odontologia e Beleza, equipe com papéis e mensagem por WhatsApp ou Telegram; próxima atualização do Desktop, a 2.3.0, em 29/01/2027; PWA em roadmap, não antes de 2028.',
+        free: 'Ink Individual (v2.2.1): edição gratuita, sem mensalidade e sem prazo.',
+        pago: 'Ink Equipe (Desktop 2.3.0, lançamento em 29/01/2027): assinatura mensal, preço fixo por estabelecimento.',
+        preco: 'Individual: R$ 0 · Equipe: R$ 79,90/mês',
+        pagamento: 'Contratação pelo canal de atendimento da loja; a assinatura inclui suporte, correções de bug e as novas versões da linha Equipe.',
+        loja: 'ink.caracore.com.br',
+        url: 'https://ink.caracore.com.br/',
+        portfolio: 'portfolio.html#caracore-ink-agenda',
+        nota: 'Agenda e financeiro para estúdios, consultórios e espaços de beleza, com os dados no computador. Windows e Linux; macOS sem instalador, pelo navegador na linha 3.0.'
       },
       {
         id: 'pdv-rust',
         nome: 'CaraCore PDV Rust (piloto)',
-        categoria: 'satelite',
+        categoria: 'complemento',
         estagio: 'piloto',
         versao: 'v0.1.4',
         detalhe: 'Piloto Windows; linha independente da Java, nenhuma substitui a outra.',
@@ -96,148 +140,52 @@
         nota: 'Rust + Tauri 2 + React. Não é migração forçada nem substituto do PDV Java.'
       },
       {
-        id: 'cso',
-        nome: 'CaraCore CSO',
-        categoria: 'nucleo',
+        id: 'eco',
+        nome: 'CaraCore Eco',
+        categoria: 'complemento',
         estagio: 'disponivel',
-        versao: 'Frotas em produção',
-        detalhe: 'Frotas no ar desde 06/10/2026; Transportes com pacote 1.0.0 publicado em 06/12/2026; Virtual Tracker em desenvolvimento (alvo 08/11/2028).',
-        free: 'Frotas: grátis até 3 veículos, sem cartão no cadastro.',
-        pago: 'Frotas: planos P5, P10 e Corporate por limite de veículos. No Transportes, preço e condições ainda não estão definidos.',
-        preco: 'R$ 5,00 · R$ 10,00 · R$ 49,00/mês',
-        pagamento: 'Checkout na loja (Pix no Brasil); o plano é liberado depois da conferência do comprovante.',
-        loja: 'cso-transp.caracore.com.br',
-        url: 'https://cso-transp.caracore.com.br/',
-        portfolio: 'portfolio.html#caracore-cso',
-        nota: 'Duas aplicações, uma solução. Sem GPS hoje; gestão e acompanhamento exigem conexão.'
-      },
-      {
-        id: 'hub',
-        nome: 'CaraCore Hub',
-        categoria: 'nucleo',
-        estagio: 'beta',
-        versao: 'v2.1.0-rc1.10',
-        detalhe: 'Pré-release Windows em ZIP portátil, unsigned, publicada em 07/11/2026; aceite de QA da rc1.10 pendente. GA em 06/04/2027.',
-        free: 'Pré-release Windows para avaliação.',
-        pago: 'Edição comercial prevista para o GA.',
-        preco: 'a definir',
-        pagamento: 'Sem checkout público nesta etapa.',
-        loja: 'hub.caracore.com.br',
-        url: 'https://hub.caracore.com.br/',
-        portfolio: 'portfolio.html#caracore-hub',
-        nota: 'Encomendas de Mercado Livre, Shopee e Temu. Amazon e B2W não são canais operacionais.'
-      },
-      {
-        id: 'ink',
-        nome: 'CaraCore Ink Agenda',
-        categoria: 'nucleo',
-        estagio: 'disponivel',
-        versao: 'v2.2.1',
-        detalhe: 'Desktop Windows e Linux desde 04/11/2026, metamórfico com os perfis Tatuagem, Odontologia e Beleza, equipe com papéis e mensagem por WhatsApp ou Telegram; a próxima atualização do Desktop, a 2.3.0, está planejada para 29/01/2027; PWA em roadmap, não antes de 2028.',
-        free: 'Sem edição gratuita publicada.',
-        pago: 'Licença do Desktop v2.x.',
-        preco: 'conferir na loja',
-        pagamento: 'Condições e preço na loja do produto.',
-        loja: 'ink.caracore.com.br',
-        url: 'https://ink.caracore.com.br/',
-        portfolio: 'portfolio.html#caracore-ink-agenda',
-        nota: 'Agenda e financeiro para estúdios, consultórios e espaços de beleza, com os dados no computador. Windows e Linux; macOS sem instalador, pelo navegador na linha 3.0.'
-      },
-      {
-        id: 'minerador',
-        nome: 'Minerador 4.0',
-        categoria: 'satelite',
-        estagio: 'disponivel',
-        versao: 'v1.2.3',
-        detalhe: 'Canal público Ouro 4.0. Roda no navegador (PWA v1.2.4 · build da oficina, sem release publicada); instaladores legados v1.2.3.',
-        free: 'Edição Free.',
-        pago: 'Módulo mineração Premium.',
-        preco: 'R$ 29,90 (módulo Premium)',
-        pagamento: 'Compra na loja do produto.',
-        loja: 'ete.caracore.com.br',
-        url: 'https://ete.caracore.com.br/',
-        portfolio: 'portfolio.html#minerador-ete',
-        nota: '"ETE" é o domínio de aplicação (efluentes), não outro produto. O nome público é Minerador 4.0.'
-      },
-      {
-        id: 'bioreator',
-        nome: 'BioReator 4.0',
-        categoria: 'satelite',
-        estagio: 'disponivel',
-        versao: 'Community 1.1.2',
-        detalhe: 'Community publicada em 17/12/2026; Premium prevista para 18/06/2027.',
-        free: 'Community 1.1.2 (PWA no navegador; instaladores legados MSI e ZIP Windows x64).',
-        pago: 'Premium: catálogo, batelada alimentada, custos e PDF.',
-        preco: 'a definir',
-        pagamento: 'Sem PIX nesta etapa; Premium sem preço publicado.',
-        loja: 'ru.caracore.com.br',
-        url: 'https://ru.caracore.com.br/bioreator.html',
-        portfolio: 'portfolio.html#bioreator40',
-        nota: 'Produto da oficina do RU; a loja do RU hospeda a vitrine. Parâmetros são simulações.'
-      },
-      {
-        id: 'reino',
-        nome: 'Reino OIDC',
-        categoria: 'educacao',
-        estagio: 'disponivel',
-        versao: 'v2.0.2-free',
-        detalhe: 'Três Eras gratuitas para estudo pessoal. Roda no navegador (PWA).',
-        free: 'Currículo completo das três Eras.',
-        pago: 'Edição paga em desenvolvimento.',
-        preco: 'a definir',
-        pagamento: 'Sem PIX nesta etapa.',
-        loja: 'oidc.caracore.com.br',
-        url: 'https://oidc.caracore.com.br/',
-        portfolio: 'portfolio.html#reino-oidc',
-        nota: 'Produto educativo de estudo. A oferta institucional de identidade é a Área 51.'
-      },
-      {
-        id: 'circuito',
-        nome: 'Circuito Ferradura',
-        categoria: 'educacao',
-        estagio: 'disponivel',
-        versao: 'v2.0.24',
-        detalhe: 'Curso e demo de console; PWA no navegador e executável Windows (Legado).',
-        free: 'Gratuito para pessoa física (estudo).',
-        pago: 'Escolas: R$ 5 por aluno/mês.',
-        preco: 'R$ 5/aluno/mês',
-        pagamento: 'Contratação escolar na loja do produto.',
-        loja: 'circuito.caracore.com.br',
-        url: 'https://circuito.caracore.com.br/',
-        portfolio: 'portfolio.html#circuito-python',
-        nota: 'Canal principal é o PWA no navegador; o executável é apenas Windows, sem assinatura digital.'
-      },
-      {
-        id: 'rebeldia-mecatronica',
-        nome: 'A Rebeldia da Mecatrônica',
-        categoria: 'educacao',
-        estagio: 'disponivel',
-        versao: 'Livro publicado · app Universo Rebeldia em piloto',
-        detalhe: 'Romance instrutivo de tecnologia e sociedade: 13 capítulos e 3 apêndices em PDF; app de estudo em piloto.',
-        free: 'Leitura online e PDF abertos; app Universo Rebeldia em piloto.',
+        versao: 'v1.0.6',
+        detalhe: 'Pacote Android publicado em 09/12/2026; a próxima versão tem lançamento previsto para 30/12/2026, ainda sem pacote publicado.',
+        free: 'Gratuito e de código aberto (MIT), baixado na Central de Downloads.',
         pago: 'Sem edição paga publicada.',
-        preco: 'a definir',
-        pagamento: 'Sem checkout',
-        loja: 'eng.caracore.com.br',
-        url: 'https://eng.caracore.com.br/',
-        portfolio: 'portfolio.html#rebeldia-mecatronica',
-        nota: 'Livro e app de estudo do mesmo produto. É material didático, não núcleo: não consome a cota de Agent.'
+        preco: 'R$ 0',
+        pagamento: 'Sem checkout; o download sai da Central de Downloads.',
+        loja: 'eco.caracore.com.br',
+        url: 'https://eco.caracore.com.br/',
+        portfolio: 'portfolio.html#caracore-eco',
+        nota: 'APK de 3.417.188 bytes, SHA-256 57a04d27… (o digest completo está na Central de Downloads), assinado com a chave da casa, Android 7.0+ (API 24). O canal de atualização está publicado e ativo, servindo esta versão; o aviso dentro do app depende do envelope assinado, então a atualização se faz pelo arquivo da Central.'
       },
       {
-        id: 'area51',
-        nome: 'Área 51',
-        categoria: 'institucional',
+        id: 'gaspar',
+        nome: 'Gaspar',
+        categoria: 'complemento',
         estagio: 'disponivel',
-        versao: 'baseline 0.1.0-dev',
-        detalhe: 'Identidade e acesso institucional: pacote licenciado, implantação assistida e suporte.',
-        free: 'Sem edição gratuita publicada.',
-        pago: 'Níveis 1 a 3 (licença, implantação e suporte institucional).',
-        preco: 'sob proposta',
-        pagamento: 'Contratação institucional.',
-        loja: 'area51.caracore.com.br',
-        url: 'https://area51.caracore.com.br/',
-        portfolio: 'portfolio.html#area-51',
-        nota: 'Não confundir com a área restrita do site (secure/), também chamada Área 51 no menu.'
+        versao: 'v1.7.4',
+        detalhe: 'Complemento do PDV: leva o recado do caixa ao celular da própria loja, no chip e no plano já contratados.',
+        free: 'Gratuito e de código aberto; instalador Windows (com BlackBox), Linux (.deb e AppImage) e APK Android.',
+        pago: 'Sem edição paga publicada.',
+        preco: 'R$ 0',
+        pagamento: 'Sem checkout; download na loja do produto.',
+        loja: 'gaspar.caracore.com.br',
+        url: 'https://gaspar.caracore.com.br/',
+        portfolio: '—',
+        nota: 'Sem mensalidade por mensagem. O PDV v4.1.0 publicado ainda não chama o Gaspar, e a chamada automática não tem versão nem data. Tetos de 20 envios por minuto e 300 por dia; instaladores sem assinatura digital e atualização feita à mão, com SHA256SUMS.txt por versão. Sem seção própria no portfolio; aparece em ecosistema.html#nucleo. A linha 2.0 — o Gaspar do computador e o Gasparzinho do celular — está em evolução gradual e contínua, sem data de lançamento marcada; o que se baixa hoje é o Desktop 1.7.4 e o app Android 1.7.'
+      },
+      {
+        id: 'caracol-lab',
+        nome: 'Caracol Lab - Ensino e Aprendizagem',
+        categoria: 'educacao',
+        estagio: 'disponivel',
+        versao: 'Vitrine no ar · livro publicado',
+        detalhe: 'O guarda-chuva educacional da casa: ferramentas e materiais da escola, com acesso 100% gratuito para educação. Reúne o livro da escola (13 capítulos e 3 apêndices) e o app de estudo, ainda em piloto.',
+        free: 'Acesso 100% gratuito para educação; leitura online e PDF do livro abertos.',
+        pago: 'Sem edição paga publicada.',
+        preco: 'R$ 0',
+        pagamento: 'Sem checkout; a vitrine apresenta as frentes da escola.',
+        loja: 'caracol.caracore.com.br',
+        url: 'https://caracol.caracore.com.br/',
+        portfolio: '—',
+        nota: 'Códigos-fonte privados; a vitrine cresce por busca orgânica. As ferramentas da escola vivem na vitrine do Caracol Lab, fora deste catálogo; o livro tem casa própria em eng.caracore.com.br.'
       },
       {
         id: 'seed',
@@ -294,11 +242,9 @@
      */
     notas: [
       'Marca: "Cara Core Informática" nomeia a empresa; "CaraCore" é prefixo de produto (CaraCore PDV, CaraCore Hub, CaraCore CSO, CaraCore Seed), como nos instaladores e nas lojas.',
-      'Duas linhas PDV, dois nomes: "CaraCore PDV Java" (web local; v4.1.0 atual e 3.2.12-free anterior) e "CaraCore PDV Rust (piloto)" (desktop). Nenhuma substitui a outra.',
-      'Produto educacional e oferta institucional: "Reino OIDC" ensina identidade e login; "Área 51" licencia identidade e acesso institucional.',
-      '"Área 51" do catálogo é o produto em area51.caracore.com.br; a área restrita do site (secure/) é outro destino.',
-      '"Minerador 4.0" é o único nome público; "ETE" descreve o domínio de aplicação e não é um segundo produto.',
-      '"A Rebeldia da Mecatrônica" é o livro; "Universo Rebeldia" é o app de estudo do mesmo produto, não um segundo produto do catálogo.',
+      'Duas linhas PDV, dois nomes: "CaraCore PDV Java" (web local, versão anterior) e "CaraCore PDV Rust (piloto)" (desktop). Nenhuma substitui a outra.',
+      'A frente educacional da casa é o guarda-chuva "Caracol Lab - Ensino e Aprendizagem" (caracol.caracore.com.br).',
+      'O catálogo da matriz tem uma entrada só para a frente educacional: o guarda-chuva "Caracol Lab". O livro da escola e o app de estudo são materiais dele, não produtos próprios deste catálogo.',
       'Estágio não é preço: "Free" e "Community" são edições; "Piloto" e "Beta (RC)" são estágios; "Gratuito" é preço.',
       'Planos de desenvolvimento de sites são serviço de engenharia, fora deste catálogo: consulte a página Sites da matriz.'
     ]
@@ -306,4 +252,3 @@
 
   global.CARACORE_CATALOG = CATALOGO;
 })(window);
-
