@@ -187,7 +187,7 @@
       "estagio": "disponivel",
       "categoria": "nucleo",
       "plataformas": ["web"],
-      "loja": "https://cso-transp.caracore.com.br",
+      "loja": "https://cso.caracore.com.br",
       "wiki": "https://wiki.caracore.com.br/projeto-cso.html",
       "downloads": [
         {
@@ -221,78 +221,58 @@
     },
     {
       "ancora": "cso-transportes",
-      "produto": "CaraCore CSO Transportes",
-      "versao": "v1.0.1",
-      "rotuloVersao": "v1.0.1 · publicada em 20/12/2026 · Windows e Linux",
+      "produto": "CaraCore CSO Courier",
+      "versao": "v1.0.2",
+      "rotuloVersao": "v1.0.2 · publicada em 23/12/2026 · instalador só para Windows",
       "estagio": "disponivel",
       "categoria": "nucleo",
-      "plataformas": ["windows", "linux"],
-      "loja": "https://cso-transp.caracore.com.br",
+      "plataformas": ["windows"],
+      "loja": "https://courier.caracore.com.br",
       "wiki": "https://wiki.caracore.com.br/projeto-cso.html",
       "downloads": [
         {
           "rotulo": "Windows — instalador (setup .exe)",
           "plataforma": "windows",
           "principal": true,
-          "url": "https://github.com/chmulato/caracore-transporte-releases/releases/download/v1.0.1/cso-transporte-1.0.1-windows-setup.exe",
-          "sha256": "5a7f2db308545aed77ebcedfd4fe240e50986723996a591008e86666074573c9"
+          "url": "https://github.com/chmulato/caracore-transporte-releases/releases/download/v1.0.2/cso-transporte-1.0.2-windows-setup.exe",
+          "sha256": "4b404610ac26c7f93e10f357530c4c843708ccee7cfa23e5297629d39d6b5910"
         },
         {
-          "rotulo": "ZIP portable (Windows e Linux)",
-          "plataforma": "windows linux",
+          "rotulo": "Windows — instalador (.msi)",
+          "plataforma": "windows",
           "principal": false,
-          "url": "https://github.com/chmulato/caracore-transporte-releases/releases/download/v1.0.1/cso-transporte-1.0.1.zip",
-          "sha256": "f0709301e5f9bfb455c6c1a28f41f9435fdbcee7f954a983bda1fa870489fbc2"
+          "url": "https://github.com/chmulato/caracore-transporte-releases/releases/download/v1.0.2/cso-transporte-1.0.2-windows.msi",
+          "sha256": "3b722e470e567201d453c0b059d6951c84d0b4017d3a5db2750d6e476f81fda0"
         },
         {
           "rotulo": "O que vem no pacote",
           "plataforma": "web",
           "principal": false,
-          "url": "https://cso-transp.caracore.com.br/disponibilidade.html",
+          "url": "https://courier.caracore.com.br/disponibilidade.html",
           "sha256": null
         },
         {
           "rotulo": "Arquivo oficial de conferência",
           "plataforma": "web",
           "principal": false,
-          "url": "https://github.com/chmulato/caracore-transporte-releases/releases/download/v1.0.1/SHA256SUMS.txt",
-          "sha256": "6470573f7965ebbf97d94c7e53d8dc4db1215f3911de550b6444df8f8f991045"
-        },
-        {
-          "rotulo": "Windows — instalador (.msi)",
-          "plataforma": "windows",
-          "principal": false,
-          "url": "https://github.com/chmulato/caracore-transporte-releases/releases/download/v1.0.1/cso-transporte-1.0.1-windows.msi",
-          "sha256": "19a6a2ba7efc88f1376bd1134395a4726ba55a309592ed70a31a9b24ca0b6ad2"
-        },
-        {
-          "rotulo": "Linux — instalador (.deb)",
-          "plataforma": "linux",
-          "principal": false,
-          "url": "https://github.com/chmulato/caracore-transporte-releases/releases/download/v1.0.1/cso-transporte-1.0.1-linux-amd64.deb",
-          "sha256": "dc68263803f9fb5913268fe012b6af28d3076a93595507231528d4190c52d43e"
-        },
-        {
-          "rotulo": "Linux — instalador (.rpm)",
-          "plataforma": "linux",
-          "principal": false,
-          "url": "https://github.com/chmulato/caracore-transporte-releases/releases/download/v1.0.1/cso-transporte-1.0.1-linux-x86_64.rpm",
-          "sha256": "643e8c68e956dbb03ae9c0d6ccb9fbcc3e9923a9f07ebfd6baea5c3c34c55bd8"
+          "url": "https://github.com/chmulato/caracore-transporte-releases/releases/download/v1.0.2/SHA256SUMS.txt",
+          "sha256": "ae01fd24ddde2071e58b951bf69851853c66cda87945f7006cbd3b4dc3681528"
         }
       ],
       "sha256": [
         {
           "rotulo": "SHA-256 (Windows — setup .exe)",
-          "valor": "5a7f2db308545aed77ebcedfd4fe240e50986723996a591008e86666074573c9"
+          "valor": "4b404610ac26c7f93e10f357530c4c843708ccee7cfa23e5297629d39d6b5910"
         }
       ],
       "avisos": [
-        "Publicada em 20/12/2026: há quatro instaladores — Windows: setup .exe e .msi; Linux: .deb e .rpm — e um pacote ZIP, todos com tamanho e SHA-256 na lista assinada da release. O par Windows foi homologado em execução (instalar, executar, desinstalar) e o Linux saiu no runner com a ficha de origem do commit.",
-        "No instalador, o programa já vem montado: o .deb foi aberto aqui na loja e o ambiente de execução vai dentro, sem pedir ferramentas de programador. No ZIP, o ambiente Java não vem embutido e a primeira subida é combinada com a gente.",
-        "A homologação na máquina da empresa ainda não foi feita: baixe, confira o arquivo pelo SHA256SUMS.txt (com assinatura na mesma página) e fale com a gente antes do uso.",
-        "O programa organiza entregas, clientes, entregadores, preços e avisos no dia a dia. Não faz roteirização automática, não mostra mapa e não rastreia o veículo em tempo real. Traz as telas de mensagens, mas o aviso automático ao cliente por WhatsApp ainda não está provado na 1.0.1.",
-        "Localizar o veículo pelo celular do motorista (Virtual Tracker) é frente separada, em desenvolvimento, com alvo em 08/11/2028.",
-        "Os dados ficam no computador da empresa. A vitrine está em cso-transp.caracore.com.br."
+        "Publicada em 23/12/2026: a 1.0.2 sai só para Windows, com setup .exe de 103.520.256 bytes e .msi de 102.925.674 bytes; não existe .zip, .deb nem .rpm neste corte, e não há artefato para macOS. Os dois hashes estão no SHA256SUMS.txt da release (204 bytes, 2 linhas).",
+        "A 1.0.1, publicada em 20/12/2026, foi a última versão com mídia Linux (.deb e .rpm) e ZIP portátil de 4.615.676 bytes. Quem opera Linux continua na 1.0.1; os arquivos seguem baixáveis na mesma lista de releases.",
+        "No instalador, o programa já vem montado: o ambiente de execução vai dentro, sem pedir ferramentas de programador.",
+        "A homologação na máquina da empresa ainda não foi feita: baixe, confira o arquivo pelo SHA256SUMS.txt e fale com a gente antes do uso.",
+        "O programa organiza entregas, clientes, entregadores, preços e avisos no dia a dia. Não faz roteirização automática, não mostra mapa e não rastreia o veículo em tempo real. Traz as telas de mensagens, mas o aviso automático ao cliente por WhatsApp ainda não está provado na 1.0.2.",
+        "A jornada do motorista por QR está no ar como PWA somente online em cso.caracore.com.br/jornada/. Localizar o veículo pelo celular do motorista (Virtual Tracker) é frente separada, em desenvolvimento, com alvo em 08/11/2028.",
+        "Os dados ficam no computador da empresa. A vitrine está em courier.caracore.com.br."
       ]
     },
     {
