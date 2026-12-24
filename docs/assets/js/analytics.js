@@ -29,6 +29,7 @@
     'courier.caracore.com.br',
     'retro.caracore.com.br',
     'oidc.caracore.com.br',
+    'caracol.caracore.com.br',
     'circuito.caracore.com.br',
     'ete.caracore.com.br',
     'ru.caracore.com.br',

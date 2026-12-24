@@ -409,7 +409,7 @@
       "categoria": "satelite",
       "plataformas": ["web", "windows", "linux", "macos"],
       "loja": "https://ete.caracore.com.br",
-      "wiki": "https://wiki.caracore.com.br/projeto-minerador.html",
+      "wiki": "https://caracol.caracore.com.br/wiki/projeto-minerador.html",
       "downloads": [
         {
           "rotulo": "Navegador (PWA)",
@@ -477,7 +477,7 @@
       "categoria": "satelite",
       "plataformas": ["web", "windows"],
       "loja": "https://ru.caracore.com.br/bioreator.html",
-      "wiki": "https://wiki.caracore.com.br/projeto-bioreator.html",
+      "wiki": "https://caracol.caracore.com.br/wiki/projeto-bioreator.html",
       "downloads": [
         {
           "rotulo": "Navegador (PWA)",
@@ -530,7 +530,7 @@
       "categoria": "educacao",
       "plataformas": ["web", "windows"],
       "loja": "https://oidc.caracore.com.br",
-      "wiki": "https://wiki.caracore.com.br/projeto-reino.html",
+      "wiki": "https://caracol.caracore.com.br/wiki/projeto-reino.html",
       "downloads": [
         {
           "rotulo": "Navegador (PWA)",
@@ -568,7 +568,7 @@
       "categoria": "educacao",
       "plataformas": ["web", "windows"],
       "loja": "https://circuito.caracore.com.br",
-      "wiki": "https://wiki.caracore.com.br/projeto-python.html",
+      "wiki": "https://caracol.caracore.com.br/wiki/projeto-python.html",
       "downloads": [
         {
           "rotulo": "Curso online (PWA)",
