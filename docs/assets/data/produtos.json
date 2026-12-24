@@ -345,8 +345,8 @@
     {
       "ancora": "ink",
       "produto": "CaraCore Ink Agenda",
-      "versao": "v2.2.1",
-      "rotuloVersao": "v2.2.1 · 04/11/2026 · Windows e Linux · 3 perfis e equipe · sem assinatura",
+      "versao": "v2.3.0",
+      "rotuloVersao": "v2.3.0 · 24/12/2026 · Windows e Linux · 3 perfis e equipe · sem assinatura",
       "estagio": "disponivel",
       "categoria": "nucleo",
       "plataformas": ["windows", "linux"],
@@ -357,46 +357,49 @@
           "rotulo": "Windows (.ZIP portátil)",
           "plataforma": "windows",
           "principal": true,
-          "url": "https://github.com/chmulato/caracore-ink-releases/releases/download/v2.2.1/AgendaInk-2.2.1-windows.zip",
-          "sha256": "4baf257d5136bb497f93c2927ec8ec536af91c853219bb71d0abe6e1deef98b1"
+          "url": "https://github.com/chmulato/caracore-ink-releases/releases/download/v2.3.0/AgendaInk-2.3.0-windows.zip",
+          "sha256": "bc3ceaaaa05cbb7a2426d397f8b2def4ae0d1c0b638ce0e4cd7d5269315a23e8"
         },
         {
           "rotulo": "Instalador Windows (.EXE)",
           "plataforma": "windows",
           "principal": false,
-          "url": "https://github.com/chmulato/caracore-ink-releases/releases/download/v2.2.1/AgendaInk-2.2.1-windows-setup.exe",
-          "sha256": "39eafa4af39a439cf5c905ad08d4f552fd6cfbe1ef98f54b4c937bfc270c124b"
+          "url": "https://github.com/chmulato/caracore-ink-releases/releases/download/v2.3.0/AgendaInk-2.3.0-windows-setup.exe",
+          "sha256": "7eb02c6c51693abf8bf2f90ca09ebf978e1b92e2330c1766c7c820ee1d44fb57"
         },
         {
           "rotulo": "Linux (.DEB)",
           "plataforma": "linux",
           "principal": false,
-          "url": "https://github.com/chmulato/caracore-ink-releases/releases/download/v2.2.1/agenda-ink-2.2.1-linux.deb",
-          "sha256": "1b89bb7655bf504ab6e19c702e70d78e32683ef3b7653cbfe8227d1f841cef14"
+          "url": "https://github.com/chmulato/caracore-ink-releases/releases/download/v2.3.0/agenda-ink-2.3.0-linux.deb",
+          "sha256": "0a478e46d35fe5303c709a38ea8a2d993a7f008e47b77f1a7033ee5bdfbef9f0"
         }
       ],
       "sha256": [
         {
-          "rotulo": "SHA-256 (v2.2.1 Windows ZIP)",
-          "valor": "4baf257d5136bb497f93c2927ec8ec536af91c853219bb71d0abe6e1deef98b1"
+          "rotulo": "SHA-256 (v2.3.0 Windows ZIP)",
+          "valor": "bc3ceaaaa05cbb7a2426d397f8b2def4ae0d1c0b638ce0e4cd7d5269315a23e8"
         },
         {
-          "rotulo": "SHA-256 (v2.2.1 instalador EXE)",
-          "valor": "39eafa4af39a439cf5c905ad08d4f552fd6cfbe1ef98f54b4c937bfc270c124b"
+          "rotulo": "SHA-256 (v2.3.0 instalador EXE)",
+          "valor": "7eb02c6c51693abf8bf2f90ca09ebf978e1b92e2330c1766c7c820ee1d44fb57"
         },
         {
-          "rotulo": "SHA-256 (v2.2.1 Linux DEB)",
-          "valor": "1b89bb7655bf504ab6e19c702e70d78e32683ef3b7653cbfe8227d1f841cef14"
+          "rotulo": "SHA-256 (v2.3.0 Linux DEB)",
+          "valor": "0a478e46d35fe5303c709a38ea8a2d993a7f008e47b77f1a7033ee5bdfbef9f0"
         }
       ],
       "avisos": [
         "Dados no próprio computador; backup .inkbak protegido por senha.",
         "Um executável, três perfis: Tatuagem, Odontologia e Beleza (troca sem reinstalar).",
-        "Equipe com papéis Administrador, Agenda e Financeiro; mensagem por WhatsApp ou Telegram com envio do operador.",
+        "Equipe com papéis Administrador, Agenda e Financeiro; na 2.3.0 o agendamento pode ficar vinculado a um profissional, com agenda por pessoa.",
+        "Mensagem por WhatsApp ou Telegram com envio do operador.",
         "Java 25 e JavaFX no pacote Windows.",
-        "A v2.2.1 não tem assinatura digital; SmartScreen/antivírus pode avisar ou bloquear.",
-        "Quem está na 2.1.0 ou 2.2.0 baixa a 2.2.1 por aqui uma vez: o botão de atualização dessas versões falhava.",
-        "Próxima atualização do Desktop, a 2.3.0, planejada para 29/01/2027; o conteúdo dela ainda não está publicado.",
+        "A v2.3.0 não tem assinatura digital; SmartScreen/antivírus pode avisar ou bloquear.",
+        "Quem está na 2.1.0 ou 2.2.0 baixa a 2.3.0 por aqui uma vez: o botão de atualização dessas versões falhava, correção trazida na 2.2.1 e mantida na 2.3.0.",
+        "Desktop 2.3.0 publicado em 24/12/2026; as bases de 2.0.1 a 2.2.x migram o esquema (V26 → V30) na primeira abertura, com cópia de segurança antes.",
+        "Limitação declarada do .inkbak: ao restaurar, a migração roda dentro do restauro e não gera cópia extra — guarde o arquivo de origem até conferir o resultado.",
+        "A v2.2.1 fica como versão anterior e os pacotes dela seguem nas tags para rollback.",
         "macOS não tem instalador nesta versão; a linha 3.0 atenderá pelo navegador, não antes de 2028."
       ]
     },
