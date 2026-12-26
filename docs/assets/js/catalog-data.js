@@ -73,15 +73,15 @@
         loja: 'pdv.caracore.com.br',
         url: 'https://pdv.caracore.com.br/',
         portfolio: 'portfolio.html#caracore-pdv',
-nota: 'Frente de caixa Local-First: aplicação local no Windows, aberta pelo launcher no Edge, com banco em ./data. Na v4.1.1 publicada, o PIX entra na tela do caixa por QR Code gerado no próprio computador, a partir da chave da loja gravada no cadastro — sem site, sem servidor e mesmo sem internet; o recibo é digital e não tem valor fiscal. A edição Free não traz PIX, e NF-e/NFC-e não são emitidos em nenhum dos dois planos. Integração com adquirente externa e emissão fiscal são evolução futura opcional, em estudo, sem data garantida.'
+        nota: 'Frente de caixa Local-First: aplicação local no Windows, aberta pelo launcher no Edge, com banco em ./data. Na v4.1.1 publicada, o PIX entra na tela do caixa por QR Code gerado no próprio computador, a partir da chave da loja gravada no cadastro — sem site, sem servidor e mesmo sem internet; o recibo é digital e não tem valor fiscal. A edição Free não traz PIX, e NF-e/NFC-e não são emitidos em nenhum dos dois planos. Integração com adquirente externa e emissão fiscal são evolução futura opcional, em estudo, sem data garantida.'
       },
       {
         id: 'cso',
         nome: 'CaraCore CSO',
         categoria: 'nucleo',
         estagio: 'disponivel',
-versao: 'Frotas em produção · CSO Courier 1.0.2 · jornada no ar',
-detalhe: 'Auditoria operacional da frota; Frotas no ar desde 06/10/2026. No CSO Courier, a jornada do motorista está no ar como PWA somente online e o pacote do computador saiu na 1.0.2 em 23/12/2026, com instalador só para Windows, hashes na lista da release e os dois envelopes do canal assinados; no celular, a posse do veículo entra pela Amarelinha, por etapas e sem GPS contínuo, e a integração desse registro às entregas está em desenvolvimento, com meta planejada em 08/11/2027.',
+        versao: 'Frotas em produção · CSO Courier 1.0.2 · jornada no ar',
+        detalhe: 'Auditoria operacional da frota; Frotas no ar desde 06/10/2026. No CSO Courier, a jornada do motorista está no ar como PWA somente online e o pacote do computador saiu na 1.0.2 em 23/12/2026, com instalador só para Windows, hashes na lista da release e os dois envelopes do canal assinados; no celular, a posse do veículo entra pela Amarelinha, por etapas e sem GPS contínuo, e a integração desse registro às entregas está em desenvolvimento, com meta planejada em 08/11/2027.',
         free: 'Frotas: grátis até 3 veículos, sem cartão no cadastro.',
         pago: 'Frotas: de 3 a 50 veículos conforme o plano, com os mesmos recursos — muda só o limite. No CSO Courier, preço e condições ainda não estão definidos.',
         preco: 'R$ 5,00 · R$ 10,00 · R$ 49,00/mês',
