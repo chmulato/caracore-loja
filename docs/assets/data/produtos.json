@@ -126,7 +126,7 @@
         "O número aparece mascarado na tela e o recado viaja cifrado até o aplicativo do celular. Já vem de fábrica com teto de 20 envios por minuto e 300 por dia, e o botão «Apagar histórico» remove tudo.",
         "Sem assinatura digital nos instaladores: o SmartScreen do Windows pode avisar. Não desative SmartScreen, Defender ou antivírus.",
         "O aviso de versão nova já funciona, mas a instalação automática ainda não é confiável: por enquanto, a atualização é feita à mão.",
-        "Não interfere no pagamento nem na nota fiscal do PDV (Mercado Pago e PlugNotas/Tecnospeed); a única saída de rede é o celular na rede local e o canal de atualização.",
+        "Não interfere no caixa nem no pagamento do PDV — nenhum plano emite NF-e/NFC-e; a única saída de rede é o celular na rede local e o canal de atualização.",
         "Versão publicada e instaladores ficam na loja do Gaspar; cada versão publica o SHA256SUMS.txt, para conferir se o arquivo chegou inteiro."
       ]
     },
@@ -271,7 +271,7 @@
         "No instalador, o programa já vem montado: o ambiente de execução vai dentro, sem pedir ferramentas de programador.",
         "A homologação na máquina da empresa ainda não foi feita: baixe, confira o arquivo pelo SHA256SUMS.txt e fale com a gente antes do uso.",
         "O programa organiza entregas, clientes, entregadores, preços e avisos no dia a dia. Não faz roteirização automática, não mostra mapa e não rastreia o veículo em tempo real. Traz as telas de mensagens, mas o aviso automático ao cliente por WhatsApp ainda não está provado na 1.0.2.",
-        "A jornada do motorista por QR está no ar como PWA somente online em cso.caracore.com.br/jornada/. Localizar o veículo pelo celular do motorista (Virtual Tracker) é frente separada, em desenvolvimento, com alvo em 08/11/2028.",
+        "A jornada do motorista por QR está no ar como PWA somente online em cso.caracore.com.br/jornada/. A integração do registro do celular (a Amarelinha, por etapas e sem GPS contínuo) à gestão de entregas é frente separada, em desenvolvimento, com meta planejada em 08/11/2027.",
         "Os dados ficam no computador da empresa. A vitrine está em courier.caracore.com.br."
       ]
     },

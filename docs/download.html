@@ -403,7 +403,7 @@
           <div class="spec-line"><i class="fas fa-user"></i> <span>1 operador · 1 loja</span></div>
           <div class="spec-line"><i class="fas fa-desktop"></i> <span>UI no navegador em <code>http://localhost:8080/login</code></span></div>
           <div class="spec-line"><i class="fas fa-receipt"></i> <span>Recibo digital por link e PDF, sem valor fiscal</span></div>
-          <div class="spec-line"><i class="fas fa-circle-info"></i> <span>Sem PIX integrado e sem emissão de NF-e/NFC-e</span></div>
+          <div class="spec-line"><i class="fas fa-circle-info"></i> <span>Nesta versão (3.2.12): sem PIX integrado e sem emissão de NF-e/NFC-e</span></div>
         </div>
 
         <div class="card-actions">
@@ -498,6 +498,7 @@
         </dl>
 
         <div class="specs-box">
+          <div class="spec-line"><i class="fas fa-credit-card"></i> <span>Na v4.1.1 publicada, o PIX entra na tela do caixa por QR Code gerado no próprio computador, no plano Pro — a edição Free não traz PIX. O recibo é digital e não tem valor fiscal, e NF-e/NFC-e não são emitidos em nenhum dos dois planos. Integração com adquirente externa e emissão fiscal são evolução futura opcional, em estudo, sem data garantida.</span></div>
           <div class="spec-line"><i class="fas fa-triangle-exclamation"></i> <span>Não precisa instalar Java: ele vem dentro do pacote. Sem assinatura Authenticode — o aviso "editor desconhecido" do Windows é esperado.</span></div>
           <div class="spec-line"><i class="fas fa-clipboard-check"></i> <span>T032 17/17, matriz de homologação com 11 itens, sendo 10 medidos e aprovados (o item M11, de desempenho, não foi medido), "banco 3.2.12 migrado" 9/9 e sonda de promessas 20 aprovadas, 0 reprovadas, 1 não coberta, 0 bloqueadas — medidos no ZIP da v4.0.0 (<code>9557e0b1…</code>), em 06/11/2026; os cortes v4.1.0 e v4.1.1 não passaram desta bateria nesta rodada. SCA por OSV datado de 06/11/2026 (275 pacotes, 1 achado alto triado por byte); NVD não medido.</span></div>
           <div class="spec-line"><i class="fas fa-calendar-check"></i> <span>Publicada em 22/12/2026 como pré-release de propósito. O aviso automático ainda não entrega a linha v4: conferido em 22/12/2026, <code>releases/pdv-v4/latest.json</code> responde <strong>404</strong> e o canal legado <code>releases/pdv/latest.json</code> segue servindo a 3.2.12-free — quem baixa é você, aqui. A 3.2.12-free é a versão anterior, com manutenção de transição encerrada em 08/11/2026.</span></div>
@@ -611,7 +612,7 @@
           <div class="spec-line"><i class="fas fa-shield"></i> <span>O número aparece mascarado na tela e o recado viaja cifrado até o aplicativo do celular. Já vem de fábrica com teto de 20 envios por minuto e 300 por dia, para a operadora não bloquear o chip da loja, e o botão «Apagar histórico» remove tudo.</span></div>
           <div class="spec-line"><i class="fas fa-triangle-exclamation"></i> <span>Instaladores sem assinatura digital: o SmartScreen do Windows pode avisar. Não desative SmartScreen, Defender ou antivírus.</span></div>
           <div class="spec-line"><i class="fas fa-arrows-rotate"></i> <span>O aviso de versão nova já funciona, mas a instalação automática ainda não é confiável: por enquanto, a atualização é feita à mão.</span></div>
-          <div class="spec-line"><i class="fas fa-shield-halved"></i> <span>Não interfere no pagamento nem na nota fiscal do PDV (Mercado Pago e PlugNotas/Tecnospeed); a única saída de rede é o celular na rede local e o canal de atualização.</span></div>
+          <div class="spec-line"><i class="fas fa-shield-halved"></i> <span>Não interfere no caixa nem no pagamento do PDV — nenhum plano emite NF-e/NFC-e; a única saída de rede é o celular na rede local e o canal de atualização.</span></div>
           <div class="spec-line"><i class="fas fa-desktop"></i> <span>Instaladores para Windows e Linux: a versão publicada e os arquivos ficam na loja do Gaspar, que é a fonte única dos instaladores. Cada versão publica o <code>SHA256SUMS.txt</code>, para conferir se o arquivo chegou inteiro.</span></div>
           <div class="spec-line"><i class="fas fa-clock"></i> <span>A linha <strong>2.0</strong> está em evolução gradual, sem data de lançamento marcada. O que se baixa hoje é a <strong>1.7.4</strong>, e nada muda no computador de quem já usa o programa.</span></div>
         </div>
@@ -893,7 +894,7 @@
         <div class="specs-box">
           <div class="spec-line"><i class="fas fa-box-archive"></i> <span><strong>Instaladores</strong> — dois na versão 1.0.2, ambos para Windows: setup .exe (103.520.256 bytes) e .msi (102.925.674 bytes). No instalador, o programa já vem montado: o ambiente de execução vai dentro, sem pedir ferramentas de programador.</span></div>
           <div class="spec-line"><i class="fas fa-desktop"></i> <span><strong>Só Windows</strong> — não existe <code>.zip</code>, <code>.deb</code> nem <code>.rpm</code> da 1.0.2 neste corte, e não há artefato para macOS. A 1.0.1, publicada em 20/12/2026, foi a última versão com mídia Linux (quatro instaladores + ZIP portátil) e continua baixável na lista da release.</span></div>
-          <div class="spec-line"><i class="fas fa-circle-info"></i> <span>O foco é a operação de entregas: não faz roteirização automática, não mostra mapa e não rastreia o veículo em tempo real. Traz as telas de mensagens, mas o aviso automático ao cliente por WhatsApp ainda não está provado na 1.0.2. Localizar a frota pelo celular do motorista é frente separada, em desenvolvimento, com alvo em 08/11/2028.</span></div>
+          <div class="spec-line"><i class="fas fa-circle-info"></i> <span>O foco é a operação de entregas: não faz roteirização automática, não mostra mapa e não rastreia o veículo em tempo real. Traz as telas de mensagens, mas o aviso automático ao cliente por WhatsApp ainda não está provado na 1.0.2. Integrar o registro do celular do motorista (a Amarelinha) às entregas é frente separada, em desenvolvimento, com meta planejada em 08/11/2027.</span></div>
         </div>
 
         <div class="card-actions">
