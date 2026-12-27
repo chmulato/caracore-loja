@@ -83,7 +83,7 @@
         versao: 'Frotas em produção · CSO Courier 1.0.2 · jornada no ar',
         detalhe: 'Auditoria operacional da frota; Frotas no ar desde 06/10/2026. No CSO Courier, a jornada do motorista está no ar como PWA somente online e o pacote do computador saiu na 1.0.2 em 23/12/2026, com instalador só para Windows, hashes na lista da release e os dois envelopes do canal assinados; no celular, a posse do veículo entra pela Amarelinha, por etapas e sem GPS contínuo, e a integração desse registro às entregas está em desenvolvimento, com meta planejada em 08/11/2027.',
         free: 'Frotas: grátis até 3 veículos, sem cartão no cadastro.',
-        pago: 'Frotas: de 3 a 50 veículos conforme o plano, com os mesmos recursos — muda só o limite. No CSO Courier, preço e condições ainda não estão definidos.',
+        pago: 'Frotas: até 5, até 10 e até 50 veículos, com os mesmos recursos — muda só o limite. No CSO Courier, preço e condições ainda não estão definidos.',
         preco: 'R$ 5,00 · R$ 10,00 · R$ 49,00/mês',
         pagamento: 'Pix no Brasil e transferência internacional fora dele; o plano é liberado pela Cara Core depois da conferência do comprovante.',
         loja: 'courier.caracore.com.br',
@@ -169,7 +169,7 @@
         loja: 'gaspar.caracore.com.br',
         url: 'https://gaspar.caracore.com.br/',
         portfolio: '—',
-        nota: 'Sem mensalidade por mensagem. O PDV v4.1.1 publicado ainda não chama o Gaspar, e a chamada automática não tem versão nem data. Tetos de 20 envios por minuto e 300 por dia; instaladores sem assinatura digital e atualização feita à mão, com SHA256SUMS.txt por versão. Sem seção própria no portfolio; aparece em ecosistema.html#nucleo. No celular, o par já provado em aparelho é o Gasparzinho 1.7 com o Gaspar 1.7.4; o Gasparzinho 2.0 tem instalador publicado (android-v2.0), entra por cima de quem vem do 1.5 ao 1.7, e quem está com build de depuração precisa desinstalar e refazer o pareamento. O pacote do celular não anuncia sozinho que há versão nova: o canal de atualização no ar cobre só os instaladores do computador. O pacote conjunto Mascotes 2.0 — Gaspar do computador e Gasparzinho — tem marco em 18/06/2027.'
+        nota: 'Sem mensalidade por mensagem. O PDV v4.1.1 publicado ainda não chama o Gaspar, e a chamada automática não tem versão nem data. Tetos de 20 envios por minuto e 300 por dia; instaladores sem assinatura digital e atualização feita à mão, com SHA256SUMS.txt por versão. Sem seção própria no portfolio; aparece em ecosistema.html#nucleo. No celular, o par já provado em aparelho é o Gasparzinho 1.7 com o Gaspar 1.7.4; o Gasparzinho 2.0 tem instalador publicado (android-v2.0), entra por cima de quem vem do 1.5 ao 1.7, e quem está com build de depuração precisa desinstalar e refazer o pareamento. O pacote do celular não anuncia sozinho que há versão nova: o canal de atualização no ar cobre só os instaladores do computador. O pacote conjunto Mascotes 2.0 — Gaspar do computador e Gasparzinho — segue em banho-maria, sem data de lançamento.'
       },
       {
         id: 'caracol-lab',
