@@ -134,7 +134,7 @@
       "ancora": "gasparzinho",
       "produto": "Gasparzinho — app do celular",
       "versao": "v1.7",
-      "rotuloVersao": "App do celular · v1.7 publicada · linha 2.0 em evolução gradual",
+      "rotuloVersao": "App do celular · v1.7 e v2.0 publicadas · próxima versão em validação final",
       "estagio": "disponivel",
       "categoria": "satelite",
       "plataformas": ["android"],
@@ -146,7 +146,8 @@
         "Comunicação local na rede da loja: o computador entrega o pedido ao app pelo mesmo Wi-Fi e o app envia pelo chip. Sem os dois na mesma rede, o recado não sai.",
         "Nenhum servidor de internet no meio do caminho: o número aparece mascarado e o app não lê as mensagens recebidas. Teto de 300 mensagens por dia no aparelho, para a operadora não bloquear o chip.",
         "Requer Android 7.0 ou mais novo; no Android 13 o app pede também a permissão de notificações.",
-        "A linha 2.0 está em evolução gradual, sem data definida de lançamento e sem pacote publicado. O que se baixa hoje é a 1.7 (tag android-v1.7)."
+        "O que está publicado hoje no celular: o link do cartão abre a release android-v1.7, que funciona com o Gaspar do computador 1.7.1 ou mais novo (o par já exercitado em aparelho é o 1.7 com o 1.7.4). A release android-v2.0, publicada em 13/12/2026, também está no ar e entra por cima de quem vem do 1.5 ao 1.7, sem desinstalar; quem instalou build de depuração precisa desinstalar e refazer o pareamento.",
+        "A próxima versão do app, com o ícone oficial do Gasparzinho e ajustes no menu, está em validação final na bancada, sem etiqueta e sem pacote publicado. A previsão de trabalho é o começo de janeiro de 2027 — previsão de planejamento, não data travada. O pacote conjunto Mascotes 2.0 (o Gaspar do computador e o Gasparzinho) segue em banho-maria, sem data de lançamento."
       ]
     },
     {
