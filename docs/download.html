@@ -222,7 +222,7 @@
           <ul>
             <li><a href="#pdv-v4">CaraCore PDV 4 v4.1.1</a> · pré-release de 22/12/2026 · Windows x64 e Linux x64</li>
             <li><a href="#gaspar">Gaspar</a> · ferramenta do PDV 4 · versão e instaladores na loja do Gaspar</li>
-            <li><a href="#gasparzinho">Gasparzinho</a> · app do celular · 1.7 e 2.0 publicadas, próxima versão em validação final</li>
+            <li><a href="#gasparzinho">Gasparzinho</a> · app do celular · 1.8 publicada em 28/12/2026, ponte para quem está no Gaspar 1.7.4 · validação humana planejada para 02/01–03/01/2027</li>
             <li><a href="#pdv-java">CaraCore PDV Java 3.2.12</a> · versão anterior, com os pacotes ainda disponíveis</li>
             <li><a href="#cso-frotas">CaraCore CSO Frotas</a> · acesso online, sem instalador</li>
             <li><a href="#cso-transportes">CSO Gestão de Transportes (CSO Courier) v1.0.2</a> · publicada em 23/12/2026 · instalador só para Windows</li>
@@ -645,7 +645,7 @@
             </div>
             <div class="product-titles">
               <h3>Gasparzinho</h3>
-              <span class="version-tag">App do celular · v1.7 e v2.0 publicadas · próxima versão em validação final</span>
+              <span class="version-tag">App do celular · v1.8 publicada · validação humana planejada para 02/01–03/01/2027</span>
             </div>
           </div>
           <span class="status-badge status-disponivel">Disponível</span>
@@ -674,7 +674,7 @@
           <figcaption>Esquema do caminho do recado, do balcão ao celular.</figcaption>
         </figure>
         <dl class="trust-metrics">
-          <div><dt>Versão</dt><dd>1.7 e 2.0 publicadas</dd></div>
+          <div><dt>Versão</dt><dd>1.8 publicada (código 10)</dd></div>
           <div><dt>Atualização</dt><dd>manual, pelo arquivo do celular</dd></div>
           <div><dt>Status</dt><dd>Disponível</dd></div>
           <div><dt>Tecnologia</dt><dd>Android (Java)</dd></div>
@@ -685,19 +685,31 @@
           <div class="spec-line"><i class="fas fa-wifi"></i> <span><strong>Comunicação local na rede da loja:</strong> o computador entrega o pedido ao app pelo mesmo Wi-Fi e o app envia pelo chip. Sem os dois na mesma rede, o recado não sai.</span></div>
           <div class="spec-line"><i class="fas fa-shield"></i> <span>Nenhum servidor de internet no meio do caminho: o número aparece mascarado e o app não lê as mensagens recebidas. O comprovante de entrega vem da confirmação da operadora.</span></div>
           <div class="spec-line"><i class="fas fa-triangle-exclamation"></i> <span>Fora da Play Store: o arquivo é o APK publicado na release, e o Android pede permissão para instalar de origem desconhecida. É o caminho normal do app, não um defeito do arquivo.</span></div>
-          <div class="spec-line"><i class="fas fa-circle-info"></i> <span><strong>O que está publicado hoje no celular:</strong> o link deste cartão abre a release <code>android-v1.7</code>, que funciona com o Gaspar do computador 1.7.1 ou mais novo — o par já exercitado em aparelho é o 1.7 com o 1.7.4. A release <code>android-v2.0</code>, publicada em 13/12/2026, também está no ar: entra por cima de quem vem do 1.5 ao 1.7, sem desinstalar, e traz <code>SHA256SUMS.txt</code> e a certidão da chave que assina o pacote. Quem instalou build de depuração precisa desinstalar e refazer o pareamento para receber o pacote assinado.</span></div>
-          <div class="spec-line"><i class="fas fa-clock"></i> <span><strong>Tem versão nova a caminho, ainda sem pacote:</strong> o próximo corte do app traz o <strong>ícone oficial do Gasparzinho</strong> e ajustes no menu, hoje em validação final na bancada — sem etiqueta e sem pacote publicado. A previsão de trabalho é o começo de janeiro de 2027: previsão de planejamento, não data travada. O pacote conjunto <strong>Mascotes 2.0</strong> (o Gaspar do computador e o Gasparzinho) segue em banho-maria, <strong>sem data de lançamento</strong>. Quem instala a 1.7 ou a 2.0 segue usando o app normalmente.</span></div>
+          <div class="spec-line"><i class="fas fa-circle-info"></i> <span><strong>O pacote que este cartão baixa hoje:</strong> <code>pdv-sms-enviar-1.8-release.apk</code> — <strong>2.073.273 bytes</strong>, <code>versionCode 10</code> / <code>versionName 1.8</code>, Android 7.0 ou mais novo, assinado com a chave de release da casa — a mesma das versões anteriores, então entra por cima da 1.7 e da 2.0 sem desinstalar e sem perder o histórico do aparelho. A <strong>1.8</strong> é a ponte para quem está no Gaspar do computador <strong>1.7.4</strong>; o par já exercitado em aparelho continua sendo o 1.7 com o 1.7.4. A release <code>android-v2.0</code> (13/12/2026) segue publicada na outra perna da linha, no repositório do Gaspar.</span></div>
+          <div class="spec-line"><i class="fas fa-clock"></i> <span><strong>Como está homologado, dito com todas as letras:</strong> a rodada U passou em bancada e em automação — 8 classes de teste com 62 casos e 0 falhas, e no aparelho físico (Moto G50) 15/15 ciclos das 5 rotas de fechamento da gaveta, 0 falhas fatais. Falta o <strong>toque real do dono</strong>, planejado para a janela <strong>02/01–03/01/2027</strong>: até lá a 1.8 está <strong>publicada e validada por máquina</strong>, não homologada por humano. O que ela traz de cara nova: <strong>ícone e rótulo próprios do Gasparzinho</strong> (tema grafite), primeira dobra simplificada com «Ler QR do Gaspar» no topo e <strong>gaveta</strong> com o status do vínculo, o pareamento manual e o diagnóstico em linguagem simples.</span></div>
+          <div class="spec-line"><i class="fas fa-triangle-exclamation"></i> <span><strong>Item aberto, declarado pela própria release:</strong> no diagnóstico da gaveta, dois contadores diferentes aparecem sob o mesmo rótulo <code>sessao=</code> (sessão de abertura × sequência de fechamento) — a ordem das linhas está certa, o rótulo é que confunde, e a correção vai no próximo ciclo de código. O pacote conjunto <strong>Mascotes 2.0</strong> (o Gaspar do computador e o Gasparzinho) segue em banho-maria, <strong>sem data de lançamento</strong>.</span></div>
           <div class="spec-line"><i class="fas fa-circle-info"></i> <span>É o celular da dupla: o programa do computador tem cartão próprio logo acima, em <a href="#gaspar">Gaspar</a>. Os dois se pareiam, mas cada um instala separado e tem acesso próprio.</span></div>
         </div>
 
         <div class="card-actions">
-          <a href="https://gaspar.caracore.com.br/" class="btn-download-primary" target="_blank" rel="noopener" title="Abrir a loja do Gaspar">
-            <i class="fas fa-store"></i> Abrir a loja do Gaspar
+          <a href="https://github.com/chmulato/caracore-gasparzinho/releases/download/android-v1.8/pdv-sms-enviar-1.8-release.apk" class="btn-download-primary" target="_blank" rel="noopener" title="Baixar o APK do Gasparzinho 1.8 (2.073.273 bytes)">
+            <i class="fas fa-download"></i> Baixar APK Android 1.8 (.APK)
           </a>
+
+          <div class="checksum-box">
+            <div>
+              <span class="hash-label">SHA-256 (pdv-sms-enviar-1.8-release.apk)</span>
+              <span class="hash-code">c94c7d86b9bc8b7b0bfd295acb306f20e2ea9a835eaeb289c0a6f76c46dabd10</span>
+            </div>
+            <button class="btn-copy-hash" onclick="copyHash('c94c7d86b9bc8b7b0bfd295acb306f20e2ea9a835eaeb289c0a6f76c46dabd10', this)" title="Copiar o SHA-256 do APK 1.8 do Gasparzinho">
+              <i class="fas fa-copy"></i>
+            </button>
+          </div>
         </div>
 
         <div class="card-links-sub">
-          <a href="https://github.com/chmulato/caracore-mascote/releases/tag/android-v1.7" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-box-archive"></i> App 1.7 do celular</a>
+          <a href="https://github.com/chmulato/caracore-gasparzinho/releases/tag/android-v1.8" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-box-archive"></i> Release android-v1.8 no GitHub</a>
+          <a href="https://gaspar.caracore.com.br/" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-store"></i> Loja do Gaspar</a>
           <a href="https://wiki.caracore.com.br/gaspar/sms.html" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-book"></i> Guia do envio por SMS</a>
           <a href="https://wiki.caracore.com.br/gaspar/privacidade.html" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-eye"></i> Privacidade dos dados</a>
         </div>

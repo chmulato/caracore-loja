@@ -133,21 +133,37 @@
     {
       "ancora": "gasparzinho",
       "produto": "Gasparzinho — app do celular",
-      "versao": "v1.7",
-      "rotuloVersao": "App do celular · v1.7 e v2.0 publicadas · próxima versão em validação final",
+      "versao": "v1.8",
+      "rotuloVersao": "App do celular · v1.8 publicada · validação humana planejada para 02/01–03/01/2027",
       "estagio": "disponivel",
       "categoria": "satelite",
       "plataformas": ["android"],
       "loja": "https://download.caracore.com.br/download.html#gasparzinho",
       "wiki": "https://wiki.caracore.com.br/gaspar/index.html",
+      "downloads": [
+        {
+          "rotulo": "APK (Android)",
+          "plataforma": "android",
+          "principal": true,
+          "url": "https://github.com/chmulato/caracore-gasparzinho/releases/download/android-v1.8/pdv-sms-enviar-1.8-release.apk",
+          "sha256": "c94c7d86b9bc8b7b0bfd295acb306f20e2ea9a835eaeb289c0a6f76c46dabd10"
+        }
+      ],
+      "sha256": [
+        {
+          "rotulo": "SHA-256 (pdv-sms-enviar-1.8-release.apk)",
+          "valor": "c94c7d86b9bc8b7b0bfd295acb306f20e2ea9a835eaeb289c0a6f76c46dabd10"
+        }
+      ],
       "avisos": [
         "App do celular da dupla: o programa do computador (Gaspar) tem cartão próprio nesta central. Os dois se pareiam, mas cada um instala separado e tem acesso próprio.",
         "O arquivo é o APK publicado na release, fora da Play Store: o Android pede permissão para instalar de origem desconhecida. É o caminho normal do app, não um defeito do arquivo.",
         "Comunicação local na rede da loja: o computador entrega o pedido ao app pelo mesmo Wi-Fi e o app envia pelo chip. Sem os dois na mesma rede, o recado não sai.",
         "Nenhum servidor de internet no meio do caminho: o número aparece mascarado e o app não lê as mensagens recebidas. Teto de 300 mensagens por dia no aparelho, para a operadora não bloquear o chip.",
         "Requer Android 7.0 ou mais novo; no Android 13 o app pede também a permissão de notificações.",
-        "O que está publicado hoje no celular: o link do cartão abre a release android-v1.7, que funciona com o Gaspar do computador 1.7.1 ou mais novo (o par já exercitado em aparelho é o 1.7 com o 1.7.4). A release android-v2.0, publicada em 13/12/2026, também está no ar e entra por cima de quem vem do 1.5 ao 1.7, sem desinstalar; quem instalou build de depuração precisa desinstalar e refazer o pareamento.",
-        "A próxima versão do app, com o ícone oficial do Gasparzinho e ajustes no menu, está em validação final na bancada, sem etiqueta e sem pacote publicado. A previsão de trabalho é o começo de janeiro de 2027 — previsão de planejamento, não data travada. O pacote conjunto Mascotes 2.0 (o Gaspar do computador e o Gasparzinho) segue em banho-maria, sem data de lançamento."
+        "O pacote que este cartão baixa hoje é o pdv-sms-enviar-1.8-release.apk — 2.073.273 bytes, versionCode 10 / versionName 1.8, Android 7.0 ou mais novo, assinado com a chave de release da casa, a mesma das versões anteriores, então entra por cima da 1.7 e da 2.0 sem desinstalar e sem perder o histórico do aparelho. A 1.8 é a ponte para quem está no Gaspar do computador 1.7.4; o par já exercitado em aparelho continua sendo o 1.7 com o 1.7.4. A release android-v2.0 (13/12/2026) segue publicada na outra perna da linha, no repositório do Gaspar.",
+        "Como está homologado: a rodada U passou em bancada e em automação — 8 classes de teste com 62 casos e 0 falhas, e no aparelho físico (Moto G50) 15/15 ciclos das 5 rotas de fechamento da gaveta, 0 falhas fatais. Falta o toque real do dono, planejado para a janela 02/01–03/01/2027; até lá a 1.8 está publicada e validada por máquina, não homologada por humano. O que ela traz de cara nova: ícone e rótulo próprios do Gasparzinho (tema grafite), primeira dobra simplificada com «Ler QR do Gaspar» no topo e gaveta com o status do vínculo, o pareamento manual e o diagnóstico em linguagem simples.",
+        "Item aberto, declarado pela própria release: no diagnóstico da gaveta, dois contadores diferentes aparecem sob o mesmo rótulo sessao= (sessão de abertura × sequência de fechamento) — a ordem das linhas está certa, o rótulo é que confunde, e a correção vai no próximo ciclo de código. O pacote conjunto Mascotes 2.0 (o Gaspar do computador e o Gasparzinho) segue em banho-maria, sem data de lançamento."
       ]
     },
     {
