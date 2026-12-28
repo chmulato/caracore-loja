@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "atualizado": "2026-12-19",
+  "atualizado": "2026-12-28",
   "moeda": "BRL",
   "produtos": [
     {
@@ -120,6 +120,34 @@
       "plataformas": ["windows", "linux", "android"],
       "loja": "https://download.caracore.com.br/download.html#gaspar",
       "wiki": "https://wiki.caracore.com.br/gaspar/index.html",
+      "laudo": {
+        "id": "smoke-e2e-gaspar-1.7.4-x-gasparzinho-1.8",
+        "titulo": "Smoke test E2E de compatibilidade Gaspar 1.7.4 × Gasparzinho 1.8",
+        "data": "2026-12-28",
+        "par": { "desktop": "Gaspar 1.7.4", "celular": "Gasparzinho 1.8 (versionCode 10)" },
+        "veredito": "sem regressão real de interoperabilidade; bancada e automação aprovadas",
+        "reading": "Teste de 28/12/2026 entre o Gaspar do computador 1.7.4 e o app do celular 1.8, feito em bancada isolada e sem tocar no aparelho da auditoria nem no pacote assinado: o app leu o QR gerado pelo computador, o recado cifrado abriu no app e o recibo do app foi lido pelo computador, que marcou o envio como entregue. Chave errada não abre nada e pedido repetido é barrado, então o resultado verde não veio de distração. Veredito: os dois se entendem como antes. Falta o que só pessoa faz — toque real no Moto G50, câmera lendo o QR físico, a confirmação na tela do celular com o aparelho bloqueado por PIN, o backup de verdade do token e a chave guardada no cofre do Android — planejado para a janela 02/01–03/01/2027. Até lá a 1.8 é publicada e validada por máquina, não homologada por pessoa.",
+        "reading_nerd": "Ponte HTTP real do 1.7.4 na porta 8766 (/api/health respondendo ok e POST /api/sms sem token devolvendo 401); QR CARACORE-SETUP|ip|porta|chave|token parseado pelo SetupPayload do 1.8 com os quatro campos idênticos aos do computador; GatewayCrypto — AES-256-GCM, IV de 12 bytes e etiqueta de 128 bits — nos três tamanhos de segredo (16, 32 e 48 bytes) nos dois sentidos, com controle negativo recusando o blob aberto com a chave errada; requisição assinada em HMAC-SHA256 com carimbo de tempo e nonce, e a repetição do mesmo nonce recusada; chave pública do celular registrada em /api/mobile/key com a impressão digital devolvida e 409 para chave diferente depois do registro; recibo cifrado entregue em /api/mobile/receipt (202) e lido em seguida como pedido enviado com confirmed=true, com 400 para recibo assinado com o segredo errado. Gate de código do corte: 8 classes, 62 casos, 0 falhas, 0 erros, 0 pulados, lidos nos relatórios do Gradle em 28/12/2026. Duas pernas bloqueadas por construção, não por defeito: a tela de confirmação exige o instalador auditado e a tela de bloqueio com o PIN do dono, e o backup do token só existe no aparelho — no computador ele é coberto pela BackupTokenTest, 6 casos.",
+        "gate_codigo": { "classes": 8, "casos": 62, "falhas": 0, "erros": 0, "pulados": 0, "medido_em": "2026-12-28" },
+        "validacao_humana": {
+          "estado": "pendente",
+          "janela": "02/01–03/01/2027",
+          "alcance": ["dedo real no Moto G50", "câmera lendo o QR físico", "confirmação na tela do celular", "backup real do token", "chave no AndroidKeyStore"]
+        },
+        "achados": [
+          { "id": "A-2", "estado": "nao_bloqueante", "resumo": "o dispatchCommand do app 1.8 não lê o campo ts que o Gaspar 1.7.4 manda junto do pedido — a idade do recado não é conferida do lado do celular; não muda o resultado do teste e vai para o próximo ciclo de código" },
+          { "id": "A-1", "estado": "nao_bloqueante", "resumo": "a trilha do diagnóstico da gaveta mostra dois contadores diferentes sob o mesmo rótulo sessao= (sessão de abertura × sequência de fechamento); a ordem das linhas está certa, o rótulo é que confunde — declarado pela própria release android-v1.8" }
+        ],
+        "rastreabilidade": {
+          "release": "https://github.com/chmulato/caracore-gasparzinho/releases/tag/android-v1.8",
+          "branch": "release/gasparzinho-1.8-compat-1.7.4",
+          "ponta": "c833f621618dd4dabc7d58fbee30092587801ecc",
+          "asset": "pdv-sms-enviar-1.8-release.apk",
+          "bytes": 2073273,
+          "sha256": "c94c7d86b9bc8b7b0bfd295acb306f20e2ea9a835eaeb289c0a6f76c46dabd10",
+          "medido_em": "2026-12-28"
+        }
+      },
       "avisos": [
         "Ferramenta do PDV 4 com instalação separada: o PDV 4 publicado ainda não chama o Gaspar — hoje quem chama o envio é você no painel dele. A chamada é uma possibilidade futura, sem compromisso de inclusão na v4.2.0 e sem data definida.",
         "O recado no celular é opcional e chamado por você no painel do Gaspar: só envia com o aplicativo do celular, instalado por cabo, fora da Play Store, pareado na mesma rede Wi-Fi.",
@@ -127,7 +155,8 @@
         "Sem assinatura digital nos instaladores: o SmartScreen do Windows pode avisar. Não desative SmartScreen, Defender ou antivírus.",
         "O aviso de versão nova já funciona, mas a instalação automática ainda não é confiável: por enquanto, a atualização é feita à mão.",
         "Não interfere no caixa nem no pagamento do PDV — nenhum plano emite NF-e/NFC-e; a única saída de rede é o celular na rede local e o canal de atualização.",
-        "Versão publicada e instaladores ficam na loja do Gaspar; cada versão publica o SHA256SUMS.txt, para conferir se o arquivo chegou inteiro."
+        "Versão publicada e instaladores ficam na loja do Gaspar; cada versão publica o SHA256SUMS.txt, para conferir se o arquivo chegou inteiro.",
+        "Teste de compatibilidade com o app do celular: em 28/12/2026 o Gaspar 1.7.4 e o Gasparzinho 1.8 conversaram em bancada isolada, sem tocar no aparelho da auditoria nem no pacote assinado, e o resultado foi sem regressão — o QR abre, o recado cifrado vai e volta, e o computador registra a entrega. Falta o que só pessoa faz: o toque real no aparelho, planejado para a janela 02/01–03/01/2027."
       ]
     },
     {
@@ -155,6 +184,54 @@
           "valor": "c94c7d86b9bc8b7b0bfd295acb306f20e2ea9a835eaeb289c0a6f76c46dabd10"
         }
       ],
+      "changelog": {
+        "versao": "1.8",
+        "versionCode": 10,
+        "publicada_em": "2026-12-28",
+        "base": "feita sobre a linha 1.7.4 do Gaspar do computador",
+        "itens": [
+          "Identidade própria: ícone e rótulo «Gasparzinho» (tema grafite), sem tocar no protocolo da linha 2.0.",
+          "Primeira dobra simplificada: «Ler QR do Gaspar» no topo; pareamento manual e opções técnicas ficam escondidos para quem não precisa deles.",
+          "Menu lateral (gaveta): status do vínculo, parear manualmente, status e diagnóstico em linguagem simples, opções técnicas e ajuda. Fecha pelo X, pelo toque fora, pelo voltar ou arrastando o painel, com a largura limitada à tela.",
+          "Licença de sessão da gaveta: cada fechamento ganha uma licença de uso único, então callback atrasado ou escrita avulsa não esconde mais a gaveta reaberta, e toda tentativa sem licença fica registrada no diagnóstico com o nome de quem tentou."
+        ],
+        "integridade": {
+          "asset": "pdv-sms-enviar-1.8-release.apk",
+          "bytes": 2073273,
+          "sha256": "c94c7d86b9bc8b7b0bfd295acb306f20e2ea9a835eaeb289c0a6f76c46dabd10",
+          "assinatura": "certificado de release da casa, o mesmo das versões anteriores — instala por cima da 1.7.4 ou da 2.0 sem desinstalar",
+          "android": "7.0 ou mais novo"
+        },
+        "fonte": "https://github.com/chmulato/caracore-gasparzinho/releases/tag/android-v1.8"
+      },
+      "laudo": {
+        "id": "smoke-e2e-gaspar-1.7.4-x-gasparzinho-1.8",
+        "titulo": "Smoke test E2E de compatibilidade Gaspar 1.7.4 × Gasparzinho 1.8",
+        "data": "2026-12-28",
+        "par": { "desktop": "Gaspar 1.7.4", "celular": "Gasparzinho 1.8 (versionCode 10)" },
+        "veredito": "sem regressão real de interoperabilidade; bancada e automação aprovadas",
+        "reading": "Teste de 28/12/2026 entre o Gaspar do computador 1.7.4 e o app do celular 1.8, feito em bancada isolada e sem tocar no aparelho da auditoria nem no pacote assinado: o app leu o QR gerado pelo computador, o recado cifrado abriu no app e o recibo do app foi lido pelo computador, que marcou o envio como entregue. Chave errada não abre nada e pedido repetido é barrado, então o resultado verde não veio de distração. Veredito: os dois se entendem como antes. Falta o que só pessoa faz — toque real no Moto G50, câmera lendo o QR físico, a confirmação na tela do celular com o aparelho bloqueado por PIN, o backup de verdade do token e a chave guardada no cofre do Android — planejado para a janela 02/01–03/01/2027. Até lá a 1.8 é publicada e validada por máquina, não homologada por pessoa.",
+        "reading_nerd": "Ponte HTTP real do 1.7.4 na porta 8766 (/api/health respondendo ok e POST /api/sms sem token devolvendo 401); QR CARACORE-SETUP|ip|porta|chave|token parseado pelo SetupPayload do 1.8 com os quatro campos idênticos aos do computador; GatewayCrypto — AES-256-GCM, IV de 12 bytes e etiqueta de 128 bits — nos três tamanhos de segredo (16, 32 e 48 bytes) nos dois sentidos, com controle negativo recusando o blob aberto com a chave errada; requisição assinada em HMAC-SHA256 com carimbo de tempo e nonce, e a repetição do mesmo nonce recusada; chave pública do celular registrada em /api/mobile/key com a impressão digital devolvida e 409 para chave diferente depois do registro; recibo cifrado entregue em /api/mobile/receipt (202) e lido em seguida como pedido enviado com confirmed=true, com 400 para recibo assinado com o segredo errado. Gate de código do corte: 8 classes, 62 casos, 0 falhas, 0 erros, 0 pulados, lidos nos relatórios do Gradle em 28/12/2026. Duas pernas bloqueadas por construção, não por defeito: a tela de confirmação exige o instalador auditado e a tela de bloqueio com o PIN do dono, e o backup do token só existe no aparelho — no computador ele é coberto pela BackupTokenTest, 6 casos.",
+        "gate_codigo": { "classes": 8, "casos": 62, "falhas": 0, "erros": 0, "pulados": 0, "medido_em": "2026-12-28" },
+        "validacao_humana": {
+          "estado": "pendente",
+          "janela": "02/01–03/01/2027",
+          "alcance": ["dedo real no Moto G50", "câmera lendo o QR físico", "confirmação na tela do celular", "backup real do token", "chave no AndroidKeyStore"]
+        },
+        "achados": [
+          { "id": "A-2", "estado": "nao_bloqueante", "resumo": "o dispatchCommand do app 1.8 não lê o campo ts que o Gaspar 1.7.4 manda junto do pedido — a idade do recado não é conferida do lado do celular; não muda o resultado do teste e vai para o próximo ciclo de código" },
+          { "id": "A-1", "estado": "nao_bloqueante", "resumo": "a trilha do diagnóstico da gaveta mostra dois contadores diferentes sob o mesmo rótulo sessao= (sessão de abertura × sequência de fechamento); a ordem das linhas está certa, o rótulo é que confunde — declarado pela própria release android-v1.8" }
+        ],
+        "rastreabilidade": {
+          "release": "https://github.com/chmulato/caracore-gasparzinho/releases/tag/android-v1.8",
+          "branch": "release/gasparzinho-1.8-compat-1.7.4",
+          "ponta": "c833f621618dd4dabc7d58fbee30092587801ecc",
+          "asset": "pdv-sms-enviar-1.8-release.apk",
+          "bytes": 2073273,
+          "sha256": "c94c7d86b9bc8b7b0bfd295acb306f20e2ea9a835eaeb289c0a6f76c46dabd10",
+          "medido_em": "2026-12-28"
+        }
+      },
       "avisos": [
         "App do celular da dupla: o programa do computador (Gaspar) tem cartão próprio nesta central. Os dois se pareiam, mas cada um instala separado e tem acesso próprio.",
         "O arquivo é o APK publicado na release, fora da Play Store: o Android pede permissão para instalar de origem desconhecida. É o caminho normal do app, não um defeito do arquivo.",
@@ -163,7 +240,8 @@
         "Requer Android 7.0 ou mais novo; no Android 13 o app pede também a permissão de notificações.",
         "O pacote que este cartão baixa hoje é o pdv-sms-enviar-1.8-release.apk — 2.073.273 bytes, versionCode 10 / versionName 1.8, Android 7.0 ou mais novo, assinado com a chave de release da casa, a mesma das versões anteriores, então entra por cima da 1.7 e da 2.0 sem desinstalar e sem perder o histórico do aparelho. A 1.8 é a ponte para quem está no Gaspar do computador 1.7.4; o par já exercitado em aparelho continua sendo o 1.7 com o 1.7.4. A release android-v2.0 (13/12/2026) segue publicada na outra perna da linha, no repositório do Gaspar.",
         "Como está homologado: a rodada U passou em bancada e em automação — 8 classes de teste com 62 casos e 0 falhas, e no aparelho físico (Moto G50) 15/15 ciclos das 5 rotas de fechamento da gaveta, 0 falhas fatais. Falta o toque real do dono, planejado para a janela 02/01–03/01/2027; até lá a 1.8 está publicada e validada por máquina, não homologada por humano. O que ela traz de cara nova: ícone e rótulo próprios do Gasparzinho (tema grafite), primeira dobra simplificada com «Ler QR do Gaspar» no topo e gaveta com o status do vínculo, o pareamento manual e o diagnóstico em linguagem simples.",
-        "Item aberto, declarado pela própria release: no diagnóstico da gaveta, dois contadores diferentes aparecem sob o mesmo rótulo sessao= (sessão de abertura × sequência de fechamento) — a ordem das linhas está certa, o rótulo é que confunde, e a correção vai no próximo ciclo de código. O pacote conjunto Mascotes 2.0 (o Gaspar do computador e o Gasparzinho) segue em banho-maria, sem data de lançamento."
+        "Item aberto, declarado pela própria release: no diagnóstico da gaveta, dois contadores diferentes aparecem sob o mesmo rótulo sessao= (sessão de abertura × sequência de fechamento) — a ordem das linhas está certa, o rótulo é que confunde, e a correção vai no próximo ciclo de código. O pacote conjunto Mascotes 2.0 (o Gaspar do computador e o Gasparzinho) segue em banho-maria, sem data de lançamento.",
+        "Smoke E2E de compatibilidade com o Gaspar 1.7.4, rodado em 28/12/2026 em bancada isolada: o app leu o QR gerado pelo computador, a cifra cruzou nos dois sentidos em três tamanhos de segredo com controle de chave errada e de repetição de nonce, e o pedido fechou como enviado com confirmed=true — veredito sem regressão real de interoperabilidade. As duas pernas que só existem no aparelho (a confirmação na tela com o PIN e o backup real do token, guardado no AndroidKeyStore) ficaram bloqueadas por construção, não por defeito, e a validação humana está planejada para a janela 02/01–03/01/2027. Rastreabilidade pública: release android-v1.8 e branch release/gasparzinho-1.8-compat-1.7.4 na ponta c833f62."
       ]
     },
     {
