@@ -514,7 +514,7 @@
         }
       ],
       "avisos": [
-        "A 2.2.0 foi publicada em 30/12/2026 como versão estável (Latest) no GitHub e não é pré-release. O selo «Beta (RC)» vem do catálogo de estágios do ecossistema e precisa de revisão própria.",
+        "A 2.2.0 foi publicada em 30/12/2026 como versão estável (Latest) no GitHub e não é pré-release. O selo «Beta» vem do catálogo de estágios e marca o aceite formal de QA ainda em aberto.",
         "Verificação da build aprovada por máquina em 30/12/2026: 6 etapas, 3.034 testes, 0 falha, banco SQLite real, boot no servidor, 10 cenários de tela e 103 dependências varridas.",
         "O próprio relatório declara não provado: o bloqueio de pedido forjado nas requisições da API, o controle de acesso por perfil fora da área administrativa e a primeira abertura do programa já instalado.",
         "Os três instaladores (.exe, .deb e AppImage) e o SHA256SUMS-instaladores.txt entraram na release depois do ZIP verificado; conferir o SHA-256 de cada arquivo é o caminho de garantia.",

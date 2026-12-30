@@ -173,7 +173,7 @@
         </h1>
         <p class="text-lg md:text-xl text-blue-50 mb-8">
           Comece pelo que você precisa fazer. Cada card mostra o estágio do produto:
-          Disponível, Beta (RC), Piloto ou Em desenvolvimento. Versão, SHA-256 e ressalvas ficam no próprio card.
+          Disponível, Beta, Piloto ou Em desenvolvimento. Versão, SHA-256 e ressalvas ficam no próprio card.
         </p>
         <div class="flex flex-col sm:flex-row gap-3 justify-center">
           <a href="#catalogo" class="hero-cta-primary">
@@ -237,9 +237,9 @@
         </article>
 
         <article class="info-card" id="beta">
-          <p class="card-label"><i class="maturity-dot dot-beta" aria-hidden="true"></i> Beta (RC)</p>
-          <h3>Beta em ciclo de RC</h3>
-          <p>Versão Beta (RC) pública em ciclo de RC. GA só depois dos gates e aceites formais, sem data presumida.</p>
+          <p class="card-label"><i class="maturity-dot dot-beta" aria-hidden="true"></i> Beta</p>
+          <h3>Beta com aceite em aberto</h3>
+          <p>Publicação pública para uso, com aceite formal ainda em aberto. GA só depois dos gates e aceites formais, sem data presumida.</p>
           <ul>
             <li><a href="#hub">CaraCore Hub v2.2.0</a></li>
           </ul>
@@ -280,7 +280,7 @@
           <a href="#pdv-v4" class="core-product-link">Baixar a v4.1.1 <i class="fas fa-arrow-down"></i></a>
         </article>
         <article class="core-product-card">
-          <span class="core-product-status">Beta (RC) · Windows</span>
+          <span class="core-product-status">Beta · Windows e Linux</span>
           <h3>CaraCore Hub</h3>
           <p>Gestão logística interna de um ponto de retirada (PUDO): recebe a encomenda no balcão, define a posição de guarda e confere a retirada, volume por volume. Os canais desta edição são Mercado Livre, Shopee e Temu.</p>
           <a href="#hub" class="core-product-link">Ver o Hub <i class="fas fa-arrow-down"></i></a>
@@ -330,7 +330,7 @@
           <div class="maturity-row" aria-label="Filtrar por estágio">
             <button type="button" class="maturity-btn active" data-maturity="all">Todas</button>
             <button type="button" class="maturity-btn" data-maturity="disponivel"><i class="maturity-dot dot-disponivel"></i> Disponível</button>
-            <button type="button" class="maturity-btn" data-maturity="beta"><i class="maturity-dot dot-beta"></i> Beta (RC)</button>
+            <button type="button" class="maturity-btn" data-maturity="beta"><i class="maturity-dot dot-beta"></i> Beta</button>
             <button type="button" class="maturity-btn" data-maturity="piloto"><i class="maturity-dot dot-piloto"></i> Piloto</button>
             <button type="button" class="maturity-btn" data-maturity="desenvolvimento"><i class="maturity-dot dot-desenvolvimento"></i> Em desenvolvimento</button>
           </div>
@@ -1080,7 +1080,7 @@
               <span class="version-tag">v2.2.0 · 30/12/2026 · Windows x64 e Linux x64 · sem assinatura digital</span>
             </div>
           </div>
-          <span class="status-badge status-beta">Beta (RC)</span>
+          <span class="status-badge status-beta">Beta</span>
         </div>
         <figure class="card-photo">
           <img src="assets/img/hub-produto-v2.png" alt="CaraCore Hub - Caixas de encomenda organizadas por posição no ponto de retirada" width="1024" height="768" loading="lazy" style="display:block;width:100%;height:auto;">
@@ -1122,7 +1122,7 @@
           <div class="spec-line"><i class="fas fa-box-open"></i> <span><strong>Instaladores da 2.2.0</strong> — CaraCore.Hub-2.2.0-win-x64.exe — 187.366.164 bytes · CaraCore.Hub-2.2.0-linux-amd64.deb — 195.810.900 bytes · CaraCore.Hub-2.2.0-linux-x86_64.AppImage — 224.270.955 bytes</span></div>
           <div class="spec-line"><i class="fas fa-file-archive"></i> <span><strong>ZIP portátil </strong> — CaraCore-Hub-2.2.0-windows-x64.zip — 223.363.887 bytes: descompacte a pasta e abra o CaraCore Hub. É o pacote que o próprio programa usa para se atualizar.</span></div>
           <div class="spec-line"><i class="fas fa-clipboard-check"></i> <span><strong>Verificação da build 2.2.0, medida em 30/12/2026:</strong> 6 etapas aprovadas, 3.034 testes automatizados com 0 falha, banco SQLite real, boot no servidor, 10 cenários de tela e as 103 dependências varridas. O próprio relatório declara o que ficou de fora: o bloqueio de pedido forjado nas requisições da API, o controle de acesso por perfil fora da área administrativa e a primeira abertura do programa já instalado. Por isso a edição continua sendo de avaliação.</span></div>
-          <div class="spec-line"><i class="fas fa-circle-info"></i> <span>O selo <strong>«Beta (RC)»</strong> no canto do cartão vem do catálogo de estágios do ecossistema, escrito quando a única build publicada era a pré-release rc1.10. A 2.2.0 não é pré-release: está marcada como <strong>versão estável (Latest)</strong> na release do GitHub.</span></div>
+          <div class="spec-line"><i class="fas fa-circle-info"></i> <span>O selo <strong>«Beta»</strong> no canto do cartão vem do catálogo de estágios do ecossistema: a build esta publicada e pode ser usada, mas o aceite formal de QA ainda nao foi feito. A 2.2.0 nao e pre-release: esta marcada como <strong>versão estável (Latest)</strong> na release do GitHub.</span></div>
           <div class="spec-line"><i class="fas fa-calendar-check"></i> <span>Suporte recorrente pago a partir do <strong>GA planejado para 06/04/2027</strong>. Até lá, usar o programa não custa nada.</span></div>
           <div class="spec-line"><i class="fas fa-credit-card"></i> <span>Free: o produto não tem licença mensal. O suporte opcional tem pagamento recorrente de <strong>R$ 79,90/mês</strong>, a partir do GA, com <strong>primeira resposta em até 24 horas</strong>, e cobre a operação e as integrações. Sem o suporte, a configuração dos canais de encomenda fica por conta da loja. A edição atual é de avaliação e não é cobrada.</span></div>
         </div>
@@ -1893,7 +1893,7 @@
         Escolha o card pelo status e confira o SHA-256 antes de abrir o arquivo. O caminho é o mesmo para todos os produtos desktop.
       </p>
       <ol class="install-steps">
-        <li>Abra o card do produto e leia o estágio: Disponível, Beta (RC), Piloto ou Em desenvolvimento.</li>
+        <li>Abra o card do produto e leia o estágio: Disponível, Beta, Piloto ou Em desenvolvimento.</li>
         <li>Baixe o pacote da plataforma em que você vai usar.</li>
         <li>Confira o SHA-256 do arquivo baixado com as instruções de <a href="#ajuda-integridade">verificação de integridade</a>.</li>
         <li>Extraia o ZIP ou execute o instalador em uma pasta com permissão de escrita. Quando o card exigir JDK 25, instale o Java antes de abrir.</li>
