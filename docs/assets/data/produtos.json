@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "atualizado": "2026-12-28",
+  "atualizado": "2026-12-30",
   "moeda": "BRL",
   "produtos": [
     {
@@ -114,12 +114,51 @@
     {
       "ancora": "gaspar",
       "produto": "Gaspar — ferramenta do PDV 4",
-      "rotuloVersao": "Ferramenta do PDV 4 · versão e instaladores na loja do Gaspar",
+      "versao": "v1.7.6",
+      "rotuloVersao": "Ferramenta do PDV 4 · v1.7.6 publicada em 30/12/2026",
       "estagio": "disponivel",
       "categoria": "satelite",
       "plataformas": ["windows", "linux", "android"],
       "loja": "https://download.caracore.com.br/download.html#gaspar",
       "wiki": "https://wiki.caracore.com.br/gaspar/index.html",
+      "downloads": [
+        {
+          "rotulo": "Instalador Windows (.exe)",
+          "plataforma": "windows",
+          "principal": true,
+          "url": "https://github.com/chmulato/caracore-mascote/releases/download/gaspar-v1.7.6/GasparSetup-1.7.6.exe",
+          "bytes": 32711716,
+          "sha256": "87c6b5e02a0393626f1bacc5d0682b51d7cac400b30febc77b7827e6308f33c6"
+        },
+        {
+          "rotulo": "Instalador Linux (.deb)",
+          "plataforma": "linux",
+          "url": "https://github.com/chmulato/caracore-mascote/releases/download/gaspar-v1.7.6/gaspar_1.7.6_amd64.deb",
+          "bytes": 43284912,
+          "sha256": "1d179c211a9f210433ef70715b2fd84b9c36f7d187731395528f8edfea0dda76"
+        },
+        {
+          "rotulo": "Instalador Linux (AppImage)",
+          "plataforma": "linux",
+          "url": "https://github.com/chmulato/caracore-mascote/releases/download/gaspar-v1.7.6/Gaspar-1.7.6-amd64.AppImage",
+          "bytes": 31582712,
+          "sha256": "c7ccaf79f559aa6b35c40b49c81a53e7871bcf0265cd49c66fc226b2aa42a0ca"
+        }
+      ],
+      "sha256": [
+        {
+          "rotulo": "SHA-256 (GasparSetup-1.7.6.exe)",
+          "valor": "87c6b5e02a0393626f1bacc5d0682b51d7cac400b30febc77b7827e6308f33c6"
+        },
+        {
+          "rotulo": "SHA-256 (gaspar_1.7.6_amd64.deb)",
+          "valor": "1d179c211a9f210433ef70715b2fd84b9c36f7d187731395528f8edfea0dda76"
+        },
+        {
+          "rotulo": "SHA-256 (Gaspar-1.7.6-amd64.AppImage)",
+          "valor": "c7ccaf79f559aa6b35c40b49c81a53e7871bcf0265cd49c66fc226b2aa42a0ca"
+        }
+      ],
       "laudo": {
         "id": "smoke-e2e-gaspar-1.7.4-x-gasparzinho-1.8",
         "titulo": "Smoke test E2E de compatibilidade Gaspar 1.7.4 × Gasparzinho 1.8",
@@ -155,7 +194,8 @@
         "Sem assinatura digital nos instaladores: o SmartScreen do Windows pode avisar. Não desative SmartScreen, Defender ou antivírus.",
         "O aviso de versão nova já funciona, mas a instalação automática ainda não é confiável: por enquanto, a atualização é feita à mão.",
         "Não interfere no caixa nem no pagamento do PDV — nenhum plano emite NF-e/NFC-e; a única saída de rede é o celular na rede local e o canal de atualização.",
-        "Versão publicada e instaladores ficam na loja do Gaspar; cada versão publica o SHA256SUMS.txt, para conferir se o arquivo chegou inteiro.",
+        "Os três instaladores da 1.7.6 (Windows .exe, Linux .deb e Linux AppImage) estão ligados no cartão, direto da release oficial gaspar-v1.7.6; a vitrine do produto é a loja do Gaspar. Cada versão publica o SHA256SUMS.txt junto dos arquivos, para conferir se o download chegou inteiro.",
+        "Instalar não pede terminal nem linha de comando: no Windows o .exe abre com dois cliques; no Linux o .deb entra no aplicativo de pacotes com dois cliques e o AppImage só precisa de permissão para executar, dada com o mouse nas Propriedades do arquivo.",
         "Teste de compatibilidade com o app do celular: em 28/12/2026 o Gaspar 1.7.4 e o Gasparzinho 1.8 conversaram em bancada isolada, sem tocar no aparelho da auditoria nem no pacote assinado, e o resultado foi sem regressão — o QR abre, o recado cifrado vai e volta, e o computador registra a entrega. Falta o que só pessoa faz: o toque real no aparelho, planejado para a janela 02/01–03/01/2027."
       ]
     },

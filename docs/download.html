@@ -221,7 +221,7 @@
           <p>Release pública com download ou acesso ativo na loja do produto. O arquivo de conferência fica no card ou junto do pacote, com a ressalva de homologação quando existe.</p>
           <ul>
             <li><a href="#pdv-v4">CaraCore PDV 4 v4.1.1</a> · pré-release de 22/12/2026 · Windows x64 e Linux x64</li>
-            <li><a href="#gaspar">Gaspar</a> · ferramenta do PDV 4 · versão e instaladores na loja do Gaspar</li>
+            <li><a href="#gaspar">Gaspar</a> · ferramenta do PDV 4 · 1.7.6 publicada em 30/12/2026, com instalador para Windows e dois pacotes para Linux</li>
             <li><a href="#gasparzinho">Gasparzinho</a> · app do celular · 1.8 publicada em 28/12/2026, ponte para quem está no Gaspar 1.7.4 · validação humana planejada para 02/01–03/01/2027</li>
             <li><a href="#pdv-java">CaraCore PDV Java 3.2.12</a> · versão anterior, com os pacotes ainda disponíveis</li>
             <li><a href="#cso-frotas">CaraCore CSO Frotas</a> · acesso online, sem instalador</li>
@@ -570,7 +570,7 @@
             </div>
             <div class="product-titles">
               <h3>Gaspar</h3>
-              <span class="version-tag">Ferramenta do PDV 4 · versão e instaladores na loja do Gaspar</span>
+              <span class="version-tag">Ferramenta do PDV 4 · 1.7.6 publicada em 30/12/2026</span>
             </div>
           </div>
           <span class="status-badge status-disponivel">Disponível</span>
@@ -600,11 +600,12 @@
           <figcaption>Esquema do papel da ferramenta.</figcaption>
         </figure>
         <dl class="trust-metrics">
-          <div><dt>Versão</dt><dd>na loja do Gaspar</dd></div>
+          <div><dt>Versão</dt><dd>1.7.6 publicada em 30/12/2026</dd></div>
           <div><dt>Atualização</dt><dd>aviso automático, instalação manual</dd></div>
           <div><dt>Status</dt><dd>Disponível</dd></div>
           <div><dt>Tecnologia</dt><dd>Python</dd></div>
           <div><dt>Plataforma</dt><dd>Windows e Linux</dd></div>
+          <div><dt>Download</dt><dd>3 pacotes oficiais da 1.7.6 (.exe, .deb e AppImage)</dd></div>
         </dl>
 
         <div class="specs-box">
@@ -614,22 +615,59 @@
           <div class="spec-line"><i class="fas fa-triangle-exclamation"></i> <span>Instaladores sem assinatura digital: o SmartScreen do Windows pode avisar. Não desative SmartScreen, Defender ou antivírus.</span></div>
           <div class="spec-line"><i class="fas fa-arrows-rotate"></i> <span>O aviso de versão nova já funciona, mas a instalação automática ainda não é confiável: por enquanto, a atualização é feita à mão.</span></div>
           <div class="spec-line"><i class="fas fa-shield-halved"></i> <span>Não interfere no caixa nem no pagamento do PDV — nenhum plano emite NF-e/NFC-e; a única saída de rede é o celular na rede local e o canal de atualização.</span></div>
-          <div class="spec-line"><i class="fas fa-desktop"></i> <span>Instaladores para Windows e Linux: a versão publicada e os arquivos ficam na loja do Gaspar, que é a fonte única dos instaladores. Cada versão publica o <code>SHA256SUMS.txt</code>, para conferir se o arquivo chegou inteiro.</span></div>
-          <div class="spec-line"><i class="fas fa-clock"></i> <span>A linha <strong>2.0</strong> está em evolução gradual, sem data de lançamento marcada. O que se baixa hoje é a <strong>1.7.4</strong>, e nada muda no computador de quem já usa o programa.</span></div>
+          <div class="spec-line"><i class="fas fa-desktop"></i> <span>Instaladores para Windows e Linux: os três pacotes da <strong>1.7.6</strong> estão ligados aqui no cartão, baixados direto da release oficial <code>gaspar-v1.7.6</code> no GitHub. A vitrine do produto continua sendo a loja do Gaspar. Cada versão publica o <code>SHA256SUMS.txt</code> junto dos arquivos, para conferir se o download chegou inteiro.</span></div>
+          <div class="spec-line"><i class="fas fa-box-open"></i> <span><strong>Instalar não pede terminal nem linha de comando:</strong> no Windows você baixa o <code>.exe</code> e abre com dois cliques. No Linux, o <code>.deb</code> entra no aplicativo de pacotes com dois cliques; o <code>AppImage</code> pede só uma permissão dada com o mouse — clique com o botão direito, <strong>Propriedades</strong>, <strong>Permissões</strong>, marcar <strong>Permitir executar</strong>.</span></div>
+          <div class="spec-line"><i class="fas fa-clock"></i> <span>A linha <strong>2.0</strong> está em evolução gradual, sem data de lançamento marcada. O que se baixa hoje é a <strong>1.7.6</strong>, publicada em 30/12/2026, e nada muda no computador de quem já usa o programa. A <strong>1.7.5</strong> ficou em rascunho, nunca foi publicada e foi substituída pela 1.7.6 — não tem arquivo para baixar.</span></div>
           <div class="spec-line"><i class="fas fa-clipboard-check"></i> <span><strong>Laudo do teste de compatibilidade com o app do celular — parte leiga:</strong> em 28/12/2026 este programa, na versão <strong>1.7.4</strong>, foi subido numa bancada separada, com pasta de dados de rascunho, e o Gasparzinho <strong>1.8</strong> leu o QR que ele gerou. O recado cifrado saiu do computador e chegou aberto no app, e o recibo do app voltou e foi lido pelo computador, que marcou o envio como entregue. <strong>Sem regressão de compatibilidade:</strong> os dois se entendem como sempre se entenderam. Nada foi reinstalado nem sobrescrito no aparelho da auditoria, e o pacote auditado não foi tocado pelo teste. Falta o que só pessoa faz: o toque real no aparelho, a câmera lendo o QR físico, a confirmação na tela do celular e o backup de verdade do token — <strong>planejados para a janela 02/01–03/01/2027</strong>. O laudo completo, com as duas leituras e o que ficou bloqueado, está no cartão do <a href="#gasparzinho">Gasparzinho</a>.</span></div>
           <div class="spec-line"><i class="fas fa-flask"></i> <span><strong>Laudo do teste de compatibilidade — parte técnica, na perna do computador:</strong> ponte HTTP real na porta <code>8766</code> (<code>/api/health</code> respondendo <code>ok</code> e <code>POST /api/sms</code> sem token devolvendo <code>401</code>); QR <code>CARACORE-SETUP</code> gerado pelo 1.7.4 e lido pelo <code>SetupPayload</code> do 1.8 com ip, porta, chave e token idênticos; cifra cruzada <code>AES-256-GCM</code> nos dois sentidos, em três tamanhos de segredo, com o controle negativo recusando o blob aberto com a chave errada; requisição assinada em HMAC-SHA256 com carimbo de tempo e <code>nonce</code>, e a repetição do mesmo <code>nonce</code> barrada; registro da chave do celular em <code>/api/mobile/key</code> e recibo cifrado em <code>/api/mobile/receipt</code>, fechando o pedido como <code>enviado</code> com <code>confirmed=true</code>. <strong>Achado não bloqueante <code>A-2</code>, medido nesta rodada:</strong> o comando que este programa manda carrega o campo <code>ts</code> e o <code>dispatchCommand</code> do app 1.8 não o consulta — a idade do pedido não é conferida do lado do celular; não muda o resultado do teste e vai para a fila do próximo ciclo de código.</span></div>
         </div>
 
         <div class="card-actions">
-          <a href="https://gaspar.caracore.com.br/" class="btn-download-primary" target="_blank" rel="noopener" title="Abrir a loja do Gaspar">
-            <i class="fas fa-store"></i> Abrir a loja do Gaspar
+          <a href="https://github.com/chmulato/caracore-mascote/releases/download/gaspar-v1.7.6/GasparSetup-1.7.6.exe" class="btn-download-primary" target="_blank" rel="noopener" title="Baixar o instalador do Gaspar 1.7.6 para Windows (32.711.716 bytes)">
+            <i class="fab fa-windows"></i> Baixar instalador Windows 1.7.6 (.exe)
           </a>
+
+          <div class="btn-alt-downloads">
+            <a href="https://github.com/chmulato/caracore-mascote/releases/download/gaspar-v1.7.6/gaspar_1.7.6_amd64.deb" class="btn-sub-dl" target="_blank" rel="noopener" title="Baixar o .deb do Gaspar 1.7.6 para Debian, Ubuntu, Mint e derivados (43.284.912 bytes)"><i class="fab fa-linux"></i> Linux — instalador .deb</a>
+            <a href="https://github.com/chmulato/caracore-mascote/releases/download/gaspar-v1.7.6/Gaspar-1.7.6-amd64.AppImage" class="btn-sub-dl" target="_blank" rel="noopener" title="Baixar o AppImage do Gaspar 1.7.6 para outras distribuições Linux (31.582.712 bytes)"><i class="fas fa-cube"></i> Linux — AppImage</a>
+            <a href="https://github.com/chmulato/caracore-mascote/releases/download/gaspar-v1.7.6/SHA256SUMS.txt" class="btn-sub-dl" target="_blank" rel="noopener" title="Lista de SHA-256 dos três pacotes da 1.7.6 (271 bytes, 3 linhas)"><i class="fas fa-clipboard-check"></i> Arquivo de conferência</a>
+          </div>
+
+          <div class="checksum-box">
+            <div>
+              <span class="hash-label">SHA-256 (GasparSetup-1.7.6.exe)</span>
+              <span class="hash-code">87c6b5e02a0393626f1bacc5d0682b51d7cac400b30febc77b7827e6308f33c6</span>
+            </div>
+            <button class="btn-copy-hash" onclick="copyHash('87c6b5e02a0393626f1bacc5d0682b51d7cac400b30febc77b7827e6308f33c6', this)" title="Copiar o SHA-256 do instalador Windows (.exe) do Gaspar 1.7.6">
+              <i class="fas fa-copy"></i>
+            </button>
+          </div>
+          <div class="checksum-box">
+            <div>
+              <span class="hash-label">SHA-256 (gaspar_1.7.6_amd64.deb)</span>
+              <span class="hash-code">1d179c211a9f210433ef70715b2fd84b9c36f7d187731395528f8edfea0dda76</span>
+            </div>
+            <button class="btn-copy-hash" onclick="copyHash('1d179c211a9f210433ef70715b2fd84b9c36f7d187731395528f8edfea0dda76', this)" title="Copiar o SHA-256 do pacote Linux (.deb) do Gaspar 1.7.6">
+              <i class="fas fa-copy"></i>
+            </button>
+          </div>
+          <div class="checksum-box">
+            <div>
+              <span class="hash-label">SHA-256 (Gaspar-1.7.6-amd64.AppImage)</span>
+              <span class="hash-code">c7ccaf79f559aa6b35c40b49c81a53e7871bcf0265cd49c66fc226b2aa42a0ca</span>
+            </div>
+            <button class="btn-copy-hash" onclick="copyHash('c7ccaf79f559aa6b35c40b49c81a53e7871bcf0265cd49c66fc226b2aa42a0ca', this)" title="Copiar o SHA-256 do AppImage do Linux do Gaspar 1.7.6">
+              <i class="fas fa-copy"></i>
+            </button>
+          </div>
         </div>
 
         <div class="card-links-sub">
           <a href="https://wiki.caracore.com.br/gaspar/instalacao.html" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-book"></i> Instalação e ajuda</a>
           <a href="https://wiki.caracore.com.br/gaspar/index.html" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-circle-question"></i> Dúvidas sobre o Gaspar</a>
-          <a href="https://github.com/chmulato/caracore-mascote/releases" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-file-shield"></i> SHA256SUMS por versão</a>
+          <a href="https://gaspar.caracore.com.br/" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-store"></i> Loja do Gaspar</a>
+          <a href="https://github.com/chmulato/caracore-mascote/releases/tag/gaspar-v1.7.6" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-box-archive"></i> Release gaspar-v1.7.6 no GitHub</a>
+          <a href="https://github.com/chmulato/caracore-mascote/releases" class="card-link-item" target="_blank" rel="noopener"><i class="fas fa-file-shield"></i> Versões anteriores no GitHub</a>
         </div>
       </article>
 
