@@ -43,7 +43,7 @@ Este repositório hospeda a **Central Unificada de Downloads** do ecossistema Ca
 | **A Rebeldia da Mecatrônica** | Livro publicado; app Universo Rebeldia em piloto, fora do catálogo | Disponível (leitura online e PDF) | Leitura online e PDF no site do livro, sem arquivo nesta central · `romance_instrutivo.pdf` 19.258.658 bytes, A5, 179 páginas · SHA-256 `1c078b985d041cc3480a10a157ad8b08ff1d345c4a4a2dedbbe403966c375744` · lançamento em 24/12/2026 · o original não declara licença de redistribuição nem de modificação | https://eng.caracore.com.br/ |
 | **BioReator 4.0** | Community `1.1.1` publicada em 13/10/2026; Premium em 18/06/2027, sem preço e sem PIX | Disponível | Windows x64, sem assinatura. MSI SHA-256 `6eb0dd01006304d78c74f185345711bc8d4e135b03443d2ab583379338b04b21` · ZIP `b36d18a0fae828f359db3c2a6509ad519849e560487d0ebbfaa3c3c85e09e1d7` · EXE dentro do ZIP `88eb22c17b547ded71aed275021bfbbd4121b171cbaba4373dfdca96c11a609a` | https://ru.caracore.com.br |
 | **Cara Core Seed** | `0.1.5` pré-release candidata; `0.1.4` release anterior | Piloto público para avaliação; homologação independente pendente | Windows x64 · EXE unsigned, 216.466.586 bytes · SHA-256 `e449ca2cee74fda135ac098d2333fe674c2c476773a7d4adb60bc016a767db16`; API protegida; documentação local sem CDN; Linux fora desta etapa | https://seed.caracore.com.br |
-| **Helianto Condominium** | GA previsto para 30/12/2029; vitrine no ar | Em desenvolvimento | Sem arquivo nesta central | https://helianto.caracore.com.br/ |
+| **Helianto Condominium** | GA previsto para 29/12/2029; vitrine no ar | Em desenvolvimento | Sem arquivo nesta central | https://helianto.caracore.com.br/ |
 
 ---
 
